@@ -39,6 +39,7 @@ changelog:
 test:
 	npm run test --prefix frontend
 	npm run test --prefix docs
+	npm run test --prefix tools/downtify_link
 	uv run pytest -x -s -v --cov=downtify && uv run coverage html
 
 version:

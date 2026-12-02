@@ -1,0 +1,503 @@
+{
+  "langCode": {
+    "message": "bg"
+  },
+  "extName": {
+    "message": "Downtify Link"
+  },
+  "extDescription": {
+    "message": "Натисни го на страница на Spotify или YouTube Music: Downtify следва изпълнителя или изтегля албума, песента или плейлиста."
+  },
+  "actionTitle": {
+    "message": "Downtify: следвай или изтегли това, което показва тази страница"
+  },
+  "popupWait": {
+    "message": "Момент…"
+  },
+  "workingArtist": {
+    "message": "Downtify започва да следва изпълнителя…"
+  },
+  "workingAlbum": {
+    "message": "Албумът се изпраща към Downtify…"
+  },
+  "workingTrack": {
+    "message": "Песента се изпраща към Downtify…"
+  },
+  "workingPlaylist": {
+    "message": "Плейлистът се изпраща към Downtify…"
+  },
+  "workingWatch": {
+    "message": "Downtify започва да наблюдава плейлиста…"
+  },
+  "followedTitle": {
+    "message": "Вече следваш: $1"
+  },
+  "followedTitleNoName": {
+    "message": "Вече следваш този изпълнител"
+  },
+  "followedDetail": {
+    "message": "Downtify проверява изданията му сега."
+  },
+  "openWatches": {
+    "message": "Отвори Наблюдение"
+  },
+  "alreadyFollowingTitle": {
+    "message": "Вече следваш този изпълнител"
+  },
+  "alreadyFollowingName": {
+    "message": "Вече следваш: $1"
+  },
+  "alreadyFollowingDetail": {
+    "message": "Downtify вече го наблюдава."
+  },
+  "watchingTitle": {
+    "message": "Наблюдава се: $1"
+  },
+  "watchingTitleNoName": {
+    "message": "Този плейлист се наблюдава"
+  },
+  "watchingDetail": {
+    "message": "Downtify изтегля песните му сега, а по-късно и тези, които се добавят."
+  },
+  "alreadyWatchingTitle": {
+    "message": "Този плейлист вече се наблюдава"
+  },
+  "alreadyWatchingName": {
+    "message": "Вече се наблюдава: $1"
+  },
+  "alreadyWatchingDetail": {
+    "message": "Downtify вече го поддържа актуален."
+  },
+  "optionNewOnly": {
+    "message": "Само нови издания"
+  },
+  "optionInterval": {
+    "message": "Проверка"
+  },
+  "every15": {
+    "message": "На всеки 15 минути"
+  },
+  "every30": {
+    "message": "На всеки 30 минути"
+  },
+  "every60": {
+    "message": "Всеки час"
+  },
+  "every180": {
+    "message": "На всеки 3 часа"
+  },
+  "every360": {
+    "message": "На всеки 6 часа"
+  },
+  "every720": {
+    "message": "На всеки 12 часа"
+  },
+  "every1440": {
+    "message": "Всеки ден"
+  },
+  "every4320": {
+    "message": "На всеки 3 дни"
+  },
+  "every10080": {
+    "message": "Всяка седмица"
+  },
+  "every20160": {
+    "message": "На всеки 2 седмици"
+  },
+  "every43200": {
+    "message": "Всеки месец"
+  },
+  "everyMinutes": {
+    "message": "На всеки $1 минути"
+  },
+  "unfollow": {
+    "message": "Спри следването"
+  },
+  "stopWatching": {
+    "message": "Спри наблюдението"
+  },
+  "unfollowedTitle": {
+    "message": "Вече не следваш: $1"
+  },
+  "unfollowedTitleNoName": {
+    "message": "Вече не следваш този изпълнител"
+  },
+  "unwatchedTitle": {
+    "message": "Вече не се наблюдава: $1"
+  },
+  "unwatchedTitleNoName": {
+    "message": "Този плейлист вече не се наблюдава"
+  },
+  "unfollowedDetail": {
+    "message": "Изтегленото остава в библиотеката ти."
+  },
+  "followAgain": {
+    "message": "Следвай отново"
+  },
+  "watchAgain": {
+    "message": "Наблюдавай отново"
+  },
+  "thisAlbum": {
+    "message": "Този албум"
+  },
+  "thisSong": {
+    "message": "Тази песен"
+  },
+  "thisPlaylist": {
+    "message": "Този плейлист"
+  },
+  "inLibraryTitle": {
+    "message": "$1: вече е в библиотеката ти"
+  },
+  "inLibraryDetail": {
+    "message": "Няма какво да се изтегля."
+  },
+  "downloadingTitle": {
+    "message": "Изтегляне: $1"
+  },
+  "downloadingTitleBy": {
+    "message": "Изтегляне: $1 – $2"
+  },
+  "downloadedTitle": {
+    "message": "Изтеглено: $1"
+  },
+  "downloadedTitleBy": {
+    "message": "Изтеглено: $1 – $2"
+  },
+  "queuedCount": {
+    "message": "Песни в опашката: $1"
+  },
+  "ownedCount": {
+    "message": "Вече в библиотеката ти: $1"
+  },
+  "progressLine": {
+    "message": "Готови песни: $1 от $2"
+  },
+  "progressFailed": {
+    "message": "Неуспешни: $1"
+  },
+  "openQueue": {
+    "message": "Отвори опашката"
+  },
+  "unreachableTitle": {
+    "message": "Downtify не е достъпен"
+  },
+  "unreachableDetail": {
+    "message": "Няма отговор от $1. Включен ли е сървърът и вярен ли е адресът?"
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "gateTitle": {
+    "message": "На този адрес отговаря нещо друго"
+  },
+  "gateDetail": {
+    "message": "Прокси пред Downtify (например Pangolin) иска първо собствен вход или адресът пренасочва (http вместо https?). Влез в проксито в този браузър или му дай токен за достъп като допълнителни хедъри в настройките."
+  },
+  "signedOutTitle": {
+    "message": "Първо влез в Downtify"
+  },
+  "signedOutDetail": {
+    "message": "Бутонът използва входа ти в Downtify в този браузър. Влез там и натисни бутона отново."
+  },
+  "openDowntify": {
+    "message": "Отвори Downtify"
+  },
+  "failedTitle": {
+    "message": "Не се получи"
+  },
+  "failedNoReason": {
+    "message": "Downtify не посочи причина."
+  },
+  "failedStatus": {
+    "message": "Downtify отговори с грешка $1."
+  },
+  "noSongs": {
+    "message": "Downtify не намери песни там."
+  },
+  "askFollow": {
+    "message": "Да се следва ли този изпълнител?"
+  },
+  "askAlbum": {
+    "message": "Да се изтегли ли този албум?"
+  },
+  "askTrack": {
+    "message": "Да се изтегли ли тази песен?"
+  },
+  "askPlaylist": {
+    "message": "Да се изтегли или да се наблюдава този плейлист?"
+  },
+  "askPlaylistDetail": {
+    "message": "„Изтегли“ изтегля песните му веднъж. „Наблюдавай“ също ги изтегля, а по-късно и тези, които се добавят."
+  },
+  "askPlaylistDownload": {
+    "message": "Да се изтегли ли този плейлист?"
+  },
+  "askPlaylistWatch": {
+    "message": "Да се наблюдава ли този плейлист?"
+  },
+  "doFollow": {
+    "message": "Следвай"
+  },
+  "doDownload": {
+    "message": "Изтегли"
+  },
+  "doWatch": {
+    "message": "Наблюдавай"
+  },
+  "notMusicTitle": {
+    "message": "Отвори изпълнител, албум, песен или плейлист"
+  },
+  "notMusicDetail": {
+    "message": "На страница на Spotify или YouTube Music този бутон кара Downtify да следва изпълнителя или да изтегли албума, песента или плейлиста."
+  },
+  "whatItDoes": {
+    "message": "Какво прави бутонът"
+  },
+  "menuSend": {
+    "message": "Изпрати към Downtify"
+  },
+  "stateFollowing": {
+    "message": "Downtify вече следва този изпълнител"
+  },
+  "stateWatching": {
+    "message": "Downtify вече наблюдава този плейлист"
+  },
+  "stateInLibrary": {
+    "message": "Вече е в библиотеката ти в Downtify"
+  },
+  "notSetUpTitle": {
+    "message": "Къде е твоят Downtify?"
+  },
+  "notSetUpDetail": {
+    "message": "Въведи веднъж адреса на сървъра си Downtify."
+  },
+  "headerNoName": {
+    "message": "Хедърът трябва да има име."
+  },
+  "headerBadName": {
+    "message": "„$1“ не е име на хедър: само букви, цифри и тирета."
+  },
+  "headerReserved": {
+    "message": "$1 се задава от самия браузър; разширение не може да го промени."
+  },
+  "headerNoValue": {
+    "message": "Дай стойност на $1 или го премахни."
+  },
+  "headerBadValue": {
+    "message": "Стойността на $1 съдържа знаци, които не са позволени в хедър."
+  },
+  "headerTwice": {
+    "message": "$1 е въведен два пъти."
+  },
+  "optionsTitle": {
+    "message": "Downtify Link"
+  },
+  "helpIntro": {
+    "message": "Натисни бутона на това разширение в лентата с инструменти, докато е отворена страница на Spotify (open.spotify.com) или YouTube Music (music.youtube.com). Какво става, зависи от страницата:"
+  },
+  "helpArtistWhere": {
+    "message": "На страница на изпълнител"
+  },
+  "helpArtistWhat": {
+    "message": "Downtify следва изпълнителя: изтегля албумите, синглите и EP-тата му и продължава да търси нови издания. След това в изскачащия прозорец можеш да избереш само нови издания, да зададеш колко често проверява Downtify или да спреш следването. Ще намериш изпълнителя в Downtify в Наблюдение."
+  },
+  "helpAlbumWhere": {
+    "message": "На страница на албум"
+  },
+  "helpAlbumWhat": {
+    "message": "Downtify изтегля албума, а изскачащият прозорец показва докъде е стигнало изтеглянето. Песните, които вече са в библиотеката ти, се пропускат. Ще намериш изтеглянето в Downtify в Опашка."
+  },
+  "helpTrackWhere": {
+    "message": "На страница на песен"
+  },
+  "helpTrackWhat": {
+    "message": "Downtify изтегля песента, освен ако вече е в библиотеката ти."
+  },
+  "helpPlaylistWhere": {
+    "message": "На страница на плейлист"
+  },
+  "helpPlaylistWhat": {
+    "message": "Изскачащият прозорец пита: да се изтеглят песните на плейлиста веднъж, или Downtify да го наблюдава и да изтегля и добавеното по-късно. По-горе, в „Какво става при натискане“, можеш да зададеш едно от двете."
+  },
+  "helpLinkWhere": {
+    "message": "Върху линк, с десен клик"
+  },
+  "helpLinkWhat": {
+    "message": "„Изпрати към Downtify“ в менюто прави същото за линк към изпълнител, албум, песен или плейлист в тези два сайта, без да го отваряш."
+  },
+  "helpOtherWhere": {
+    "message": "На всяка друга страница"
+  },
+  "helpOtherWhat": {
+    "message": "Нищо не става и нищо не се изпраща: при търсене, подкаст или всеки друг уебсайт."
+  },
+  "helpPrivacy": {
+    "message": "Бутонът действа само когато го натиснеш, и изпраща адреса на изпълнителя, албума, песента или плейлиста към твоя сървър Downtify и към никого другиго. Само ако включиш по-горе отбелязването на бутона, разширението пита твоя сървър Downtify за страниците на тези два сайта, когато ги отваряш."
+  },
+  "addressLabel": {
+    "message": "Адрес на Downtify"
+  },
+  "addressHint": {
+    "message": "Използвай адреса, с който отваряш Downtify в този браузър. Бутонът работи с входа ти в Downtify в този браузър, затова няма собствена парола или ключ."
+  },
+  "headersHeading": {
+    "message": "Допълнителни хедъри на заявката (по избор)"
+  },
+  "headersHint": {
+    "message": "Изпращат се с всяка заявка към адреса по-горе и никъде другаде. Те са за прокси пред Downtify, което иска собствен вход: в Pangolin създай линк за споделяне (Shareable Link) за Downtify и въведи тук неговия токен за достъп; при Cloudflare Access – сервизен токен (Service Token). Иначе остави празно."
+  },
+  "headerNamePlaceholder": {
+    "message": "Име"
+  },
+  "headerNameLabel": {
+    "message": "Име на хедъра"
+  },
+  "headerValuePlaceholder": {
+    "message": "Стойност"
+  },
+  "headerValueLabel": {
+    "message": "Стойност на хедъра"
+  },
+  "removeHeader": {
+    "message": "Премахни"
+  },
+  "addHeader": {
+    "message": "Добави хедър"
+  },
+  "presetButton": {
+    "message": "Шаблон: $1"
+  },
+  "showValues": {
+    "message": "Покажи стойностите"
+  },
+  "save": {
+    "message": "Запази"
+  },
+  "saved": {
+    "message": "Запазено"
+  },
+  "notAnAddress": {
+    "message": "Това не е уеб адрес"
+  },
+  "permissionRefused": {
+    "message": "Без това разрешение бутонът не може да стигне до Downtify"
+  },
+  "connectionHeading": {
+    "message": "Връзка"
+  },
+  "stateNotSetUp": {
+    "message": "Още не е настроено"
+  },
+  "stateNeedsSave": {
+    "message": "Натисни „Запази“ и разреши достъпа до този адрес."
+  },
+  "stateChecking": {
+    "message": "Проверка…"
+  },
+  "stateNoAnswer": {
+    "message": "Няма отговор от $1. Включен ли е сървърът?"
+  },
+  "stateGate": {
+    "message": "На $1 отговаря нещо друго: прокси, което иска първо собствен вход, или пренасочване (http вместо https?). Влез в проксито в този браузър или добави по-горе токена му за достъп като допълнителни хедъри."
+  },
+  "stateNotDowntify": {
+    "message": "$1 отговаря, но не като сървър на Downtify."
+  },
+  "stateSignedOut": {
+    "message": "Downtify е там, но този браузър не е влязъл в него. Отвори Downtify, влез и провери отново."
+  },
+  "stateReadyAs": {
+    "message": "Готово, влязъл си като $1."
+  },
+  "stateReady": {
+    "message": "Готово."
+  },
+  "checkAgain": {
+    "message": "Провери отново"
+  },
+  "behaviourHeading": {
+    "message": "Какво става при натискане"
+  },
+  "appliesAtOnce": {
+    "message": "Промените тук важат веднага."
+  },
+  "prefNewOnly": {
+    "message": "Следвай изпълнителите само за нови издания"
+  },
+  "prefNewOnlyHint": {
+    "message": "Пропуска това, което изпълнителят е издал досега. Можеш да го промениш за всеки изпълнител в изскачащия прозорец."
+  },
+  "prefInterval": {
+    "message": "Проверка на изпълнителите и плейлистите"
+  },
+  "prefPlaylist": {
+    "message": "На страница на плейлист"
+  },
+  "prefPlaylistAsk": {
+    "message": "Питай всеки път"
+  },
+  "prefPlaylistDownload": {
+    "message": "Изтегли песните му веднъж"
+  },
+  "prefPlaylistWatch": {
+    "message": "Наблюдавай го: изтегли сега, а по-късно и добавеното"
+  },
+  "prefConfirm": {
+    "message": "Питай, преди бутонът да действа"
+  },
+  "prefConfirmHint": {
+    "message": "Тогава изскачащият прозорец казва какво ще направи и чака да натиснеш."
+  },
+  "prefState": {
+    "message": "Отбелязвай бутона на страници, които Downtify вече има"
+  },
+  "prefStateHint": {
+    "message": "Отметка върху бутона за изпълнител, когото следваш, за плейлист, който наблюдаваш, и за албум или песен, които са в библиотеката ти. За целта разширението пита твоя сървър Downtify за всяка такава страница на Spotify и YouTube Music, която отваряш, затова браузърът ще те помоли да разрешиш на разширението да вижда тези два сайта."
+  },
+  "prefStateRefused": {
+    "message": "Без достъп до тези два сайта бутонът не може да се отбелязва."
+  },
+  "shortcutHeading": {
+    "message": "Клавишна комбинация"
+  },
+  "shortcutCurrent": {
+    "message": "$1 прави същото като натискане на бутона."
+  },
+  "shortcutNone": {
+    "message": "За бутона няма зададена клавишна комбинация."
+  },
+  "shortcutChange": {
+    "message": "Промени комбинацията"
+  },
+  "shortcutWhere": {
+    "message": "Браузърът ти я пази при другите клавишни комбинации на разширенията: потърси ги на страницата му с разширения."
+  },
+  "appearanceHeading": {
+    "message": "Външен вид"
+  },
+  "languageLabel": {
+    "message": "Език"
+  },
+  "languageAuto": {
+    "message": "Езикът на браузъра"
+  },
+  "themeLabel": {
+    "message": "Тема"
+  },
+  "themeAuto": {
+    "message": "Като браузъра или системата"
+  },
+  "themeLight": {
+    "message": "Светла"
+  },
+  "themeDark": {
+    "message": "Тъмна"
+  },
+  "aboutLine": {
+    "message": "Downtify Link $1, помощник за Downtify, самостоятелно хостваната програма за изтегляне на музика."
+  },
+  "aboutLink": {
+    "message": "Downtify в GitHub"
+  }
+}

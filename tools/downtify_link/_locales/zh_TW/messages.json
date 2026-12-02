@@ -1,0 +1,503 @@
+{
+  "langCode": {
+    "message": "zh-TW"
+  },
+  "extName": {
+    "message": "Downtify Link"
+  },
+  "extDescription": {
+    "message": "在 Spotify 或 YouTube Music 頁面上點一下，Downtify 就會追蹤藝人，或下載專輯、歌曲或播放清單。"
+  },
+  "actionTitle": {
+    "message": "Downtify：追蹤或下載這個頁面上的內容"
+  },
+  "popupWait": {
+    "message": "請稍候…"
+  },
+  "workingArtist": {
+    "message": "正在追蹤這位藝人…"
+  },
+  "workingAlbum": {
+    "message": "正在將這張專輯傳送到 Downtify…"
+  },
+  "workingTrack": {
+    "message": "正在將這首歌曲傳送到 Downtify…"
+  },
+  "workingPlaylist": {
+    "message": "正在將這個播放清單傳送到 Downtify…"
+  },
+  "workingWatch": {
+    "message": "正在讓 Downtify 監看這個播放清單…"
+  },
+  "followedTitle": {
+    "message": "已追蹤 $1"
+  },
+  "followedTitleNoName": {
+    "message": "已追蹤這位藝人"
+  },
+  "followedDetail": {
+    "message": "Downtify 正在檢查這位藝人的發行作品。"
+  },
+  "openWatches": {
+    "message": "開啟監控"
+  },
+  "alreadyFollowingTitle": {
+    "message": "你已經在追蹤這位藝人"
+  },
+  "alreadyFollowingName": {
+    "message": "你已經在追蹤 $1"
+  },
+  "alreadyFollowingDetail": {
+    "message": "Downtify 已在監看這位藝人。"
+  },
+  "watchingTitle": {
+    "message": "正在監看 $1"
+  },
+  "watchingTitleNoName": {
+    "message": "正在監看這個播放清單"
+  },
+  "watchingDetail": {
+    "message": "Downtify 現在就會下載其中的歌曲，之後新加入的歌曲也會下載。"
+  },
+  "alreadyWatchingTitle": {
+    "message": "你已經在監看這個播放清單"
+  },
+  "alreadyWatchingName": {
+    "message": "你已經在監看 $1"
+  },
+  "alreadyWatchingDetail": {
+    "message": "Downtify 已在讓它保持最新狀態。"
+  },
+  "optionNewOnly": {
+    "message": "僅限新發行作品"
+  },
+  "optionInterval": {
+    "message": "檢查頻率"
+  },
+  "every15": {
+    "message": "每 15 分鐘"
+  },
+  "every30": {
+    "message": "每 30 分鐘"
+  },
+  "every60": {
+    "message": "每小時"
+  },
+  "every180": {
+    "message": "每 3 小時"
+  },
+  "every360": {
+    "message": "每 6 小時"
+  },
+  "every720": {
+    "message": "每 12 小時"
+  },
+  "every1440": {
+    "message": "每天"
+  },
+  "every4320": {
+    "message": "每 3 天"
+  },
+  "every10080": {
+    "message": "每週"
+  },
+  "every20160": {
+    "message": "每 2 週"
+  },
+  "every43200": {
+    "message": "每月"
+  },
+  "everyMinutes": {
+    "message": "每 $1 分鐘"
+  },
+  "unfollow": {
+    "message": "取消追蹤"
+  },
+  "stopWatching": {
+    "message": "停止監看"
+  },
+  "unfollowedTitle": {
+    "message": "已取消追蹤 $1"
+  },
+  "unfollowedTitleNoName": {
+    "message": "已取消追蹤這位藝人"
+  },
+  "unwatchedTitle": {
+    "message": "已停止監看 $1"
+  },
+  "unwatchedTitleNoName": {
+    "message": "已停止監看這個播放清單"
+  },
+  "unfollowedDetail": {
+    "message": "已下載的內容會留在你的媒體庫中。"
+  },
+  "followAgain": {
+    "message": "重新追蹤"
+  },
+  "watchAgain": {
+    "message": "重新監看"
+  },
+  "thisAlbum": {
+    "message": "這張專輯"
+  },
+  "thisSong": {
+    "message": "這首歌曲"
+  },
+  "thisPlaylist": {
+    "message": "這個播放清單"
+  },
+  "inLibraryTitle": {
+    "message": "$1 已在你的媒體庫中"
+  },
+  "inLibraryDetail": {
+    "message": "沒有需要下載的內容。"
+  },
+  "downloadingTitle": {
+    "message": "正在下載 $1"
+  },
+  "downloadingTitleBy": {
+    "message": "正在下載 $2 的 $1"
+  },
+  "downloadedTitle": {
+    "message": "已下載 $1"
+  },
+  "downloadedTitleBy": {
+    "message": "已下載 $2 的 $1"
+  },
+  "queuedCount": {
+    "message": "已加入佇列的歌曲：$1"
+  },
+  "ownedCount": {
+    "message": "已在媒體庫中：$1"
+  },
+  "progressLine": {
+    "message": "已完成的歌曲：$1 / $2"
+  },
+  "progressFailed": {
+    "message": "失敗：$1"
+  },
+  "openQueue": {
+    "message": "開啟佇列"
+  },
+  "unreachableTitle": {
+    "message": "無法連線到 Downtify"
+  },
+  "unreachableDetail": {
+    "message": "$1 沒有回應。伺服器有開著嗎？網址正確嗎？"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "gateTitle": {
+    "message": "這個網址回應的不是 Downtify"
+  },
+  "gateDetail": {
+    "message": "Downtify 前面的代理伺服器（例如 Pangolin）要求先登入它自己的帳號，或這個網址會重新導向（用了 http 而不是 https？）。請在這個瀏覽器中登入該代理伺服器，或在設定中將存取權杖填為額外標頭。"
+  },
+  "signedOutTitle": {
+    "message": "請先登入 Downtify"
+  },
+  "signedOutDetail": {
+    "message": "這個按鈕會使用你在這個瀏覽器中的 Downtify 登入狀態。請在那裡登入，然後再按一次按鈕。"
+  },
+  "openDowntify": {
+    "message": "開啟 Downtify"
+  },
+  "failedTitle": {
+    "message": "操作失敗"
+  },
+  "failedNoReason": {
+    "message": "Downtify 沒有說明原因。"
+  },
+  "failedStatus": {
+    "message": "Downtify 回應了錯誤 $1。"
+  },
+  "noSongs": {
+    "message": "Downtify 在其中找不到任何歌曲。"
+  },
+  "askFollow": {
+    "message": "要追蹤這位藝人嗎？"
+  },
+  "askAlbum": {
+    "message": "要下載這張專輯嗎？"
+  },
+  "askTrack": {
+    "message": "要下載這首歌曲嗎？"
+  },
+  "askPlaylist": {
+    "message": "要下載還是監看這個播放清單？"
+  },
+  "askPlaylistDetail": {
+    "message": "「下載」只會取得一次其中的歌曲。「監看」同樣會取得這些歌曲，之後還會取得新加入的歌曲。"
+  },
+  "askPlaylistDownload": {
+    "message": "要下載這個播放清單嗎？"
+  },
+  "askPlaylistWatch": {
+    "message": "要監看這個播放清單嗎？"
+  },
+  "doFollow": {
+    "message": "追蹤"
+  },
+  "doDownload": {
+    "message": "下載"
+  },
+  "doWatch": {
+    "message": "監看"
+  },
+  "notMusicTitle": {
+    "message": "請開啟藝人、專輯、歌曲或播放清單頁面"
+  },
+  "notMusicDetail": {
+    "message": "在 Spotify 或 YouTube Music 的頁面上，這個按鈕會讓 Downtify 追蹤藝人，或下載專輯、歌曲或播放清單。"
+  },
+  "whatItDoes": {
+    "message": "按鈕的功能"
+  },
+  "menuSend": {
+    "message": "傳送到 Downtify"
+  },
+  "stateFollowing": {
+    "message": "Downtify 已在追蹤這位藝人"
+  },
+  "stateWatching": {
+    "message": "Downtify 已在監看這個播放清單"
+  },
+  "stateInLibrary": {
+    "message": "已在你的 Downtify 媒體庫中"
+  },
+  "notSetUpTitle": {
+    "message": "告訴我 Downtify 在哪裡"
+  },
+  "notSetUpDetail": {
+    "message": "輸入你的 Downtify 伺服器網址，只需設定一次。"
+  },
+  "headerNoName": {
+    "message": "標頭需要名稱。"
+  },
+  "headerBadName": {
+    "message": "「$1」不是有效的標頭名稱：只能使用字母、數字和連字號。"
+  },
+  "headerReserved": {
+    "message": "$1 由瀏覽器自行設定，擴充功能無法變更。"
+  },
+  "headerNoValue": {
+    "message": "請為 $1 填入值，或將它移除。"
+  },
+  "headerBadValue": {
+    "message": "$1 的值含有標頭不允許的字元。"
+  },
+  "headerTwice": {
+    "message": "$1 出現了兩次。"
+  },
+  "optionsTitle": {
+    "message": "Downtify Link"
+  },
+  "helpIntro": {
+    "message": "開啟 Spotify（open.spotify.com）或 YouTube Music（music.youtube.com）的頁面時，點一下工具列中這個擴充功能的按鈕。會發生什麼取決於頁面："
+  },
+  "helpArtistWhere": {
+    "message": "在藝人頁面"
+  },
+  "helpArtistWhat": {
+    "message": "Downtify 會追蹤這位藝人：下載他的專輯、單曲和 EP，並持續檢查新發行作品。之後你可以在彈出式視窗中選擇「僅限新發行作品」、設定 Downtify 的檢查頻率，或取消追蹤。你可以在 Downtify 的「監控」中找到這位藝人。"
+  },
+  "helpAlbumWhere": {
+    "message": "在專輯頁面"
+  },
+  "helpAlbumWhat": {
+    "message": "Downtify 會下載這張專輯，彈出式視窗會顯示下載進度。媒體庫中已有的歌曲會略過。你可以在 Downtify 的「佇列」中找到這次下載。"
+  },
+  "helpTrackWhere": {
+    "message": "在歌曲頁面"
+  },
+  "helpTrackWhat": {
+    "message": "Downtify 會下載這首歌曲，除非你的媒體庫中已經有這首歌。"
+  },
+  "helpPlaylistWhere": {
+    "message": "在播放清單頁面"
+  },
+  "helpPlaylistWhat": {
+    "message": "彈出式視窗會詢問：只下載一次其中的歌曲，還是讓 Downtify 監看這個播放清單，把之後新加入的歌曲也下載下來。你可以在上方的「點一下時的動作」中固定選擇其中一種。"
+  },
+  "helpLinkWhere": {
+    "message": "在連結上按右鍵"
+  },
+  "helpLinkWhat": {
+    "message": "選單中的「傳送到 Downtify」會對這兩個網站上指向藝人、專輯、歌曲或播放清單的連結執行相同的動作，不必開啟連結。"
+  },
+  "helpOtherWhere": {
+    "message": "在其他頁面"
+  },
+  "helpOtherWhat": {
+    "message": "不會有任何動作，也不會傳送任何內容：包括搜尋、Podcast 或其他任何網站。"
+  },
+  "helpPrivacy": {
+    "message": "只有在你點一下時，按鈕才會動作。它只會把該藝人、專輯、歌曲或播放清單的網址傳送到你的 Downtify 伺服器，不會傳給其他人。只有當你在上方開啟按鈕標記時，擴充功能才會在你開啟這兩個網站的頁面時，向你的 Downtify 伺服器查詢這些頁面。"
+  },
+  "addressLabel": {
+    "message": "Downtify 網址"
+  },
+  "addressHint": {
+    "message": "請使用你在這個瀏覽器中開啟 Downtify 的網址。按鈕會使用你在這個瀏覽器中的 Downtify 登入狀態，因此沒有自己的密碼或金鑰。"
+  },
+  "headersHeading": {
+    "message": "額外的請求標頭（選填）"
+  },
+  "headersHint": {
+    "message": "會隨每個傳送到上方網址的請求一起送出，不會送到其他地方。用於 Downtify 前面需要另外登入的代理伺服器：使用 Pangolin 時，為 Downtify 建立分享連結（Shareable Link），並在這裡輸入它的存取權杖；使用 Cloudflare Access 時，則輸入服務權杖（Service Token）。其他情況請留空。"
+  },
+  "headerNamePlaceholder": {
+    "message": "名稱"
+  },
+  "headerNameLabel": {
+    "message": "標頭名稱"
+  },
+  "headerValuePlaceholder": {
+    "message": "值"
+  },
+  "headerValueLabel": {
+    "message": "標頭值"
+  },
+  "removeHeader": {
+    "message": "移除"
+  },
+  "addHeader": {
+    "message": "新增標頭"
+  },
+  "presetButton": {
+    "message": "範本：$1"
+  },
+  "showValues": {
+    "message": "顯示值"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "saved": {
+    "message": "已儲存"
+  },
+  "notAnAddress": {
+    "message": "這不是有效的網址"
+  },
+  "permissionRefused": {
+    "message": "沒有這項權限，按鈕就無法連線到 Downtify"
+  },
+  "connectionHeading": {
+    "message": "連線"
+  },
+  "stateNotSetUp": {
+    "message": "尚未設定"
+  },
+  "stateNeedsSave": {
+    "message": "請按一下「儲存」，並允許存取這個網址。"
+  },
+  "stateChecking": {
+    "message": "正在檢查…"
+  },
+  "stateNoAnswer": {
+    "message": "$1 沒有回應。伺服器有開著嗎？"
+  },
+  "stateGate": {
+    "message": "$1 回應的是其他服務：可能是要求先另外登入的代理伺服器，或是重新導向（用了 http 而不是 https？）。請在這個瀏覽器中登入該代理伺服器，或在上方將它的存取權杖填為額外標頭。"
+  },
+  "stateNotDowntify": {
+    "message": "$1 有回應，但不像 Downtify 伺服器。"
+  },
+  "stateSignedOut": {
+    "message": "可以連線到 Downtify，但這個瀏覽器尚未登入。請開啟 Downtify 並登入，然後再檢查一次。"
+  },
+  "stateReadyAs": {
+    "message": "已就緒，以 $1 的身分登入。"
+  },
+  "stateReady": {
+    "message": "已就緒。"
+  },
+  "checkAgain": {
+    "message": "重新檢查"
+  },
+  "behaviourHeading": {
+    "message": "點一下時的動作"
+  },
+  "appliesAtOnce": {
+    "message": "這裡的變更會立即生效。"
+  },
+  "prefNewOnly": {
+    "message": "追蹤藝人時只下載新發行作品"
+  },
+  "prefNewOnlyHint": {
+    "message": "略過藝人到目前為止已發行的作品。你可以在彈出式視窗中針對每位藝人個別變更。"
+  },
+  "prefInterval": {
+    "message": "已追蹤藝人和監看中播放清單的檢查頻率"
+  },
+  "prefPlaylist": {
+    "message": "在播放清單頁面"
+  },
+  "prefPlaylistAsk": {
+    "message": "每次都詢問"
+  },
+  "prefPlaylistDownload": {
+    "message": "只下載一次其中的歌曲"
+  },
+  "prefPlaylistWatch": {
+    "message": "監看：立即下載，之後新加入的歌曲也會下載"
+  },
+  "prefConfirm": {
+    "message": "按鈕執行動作前先詢問"
+  },
+  "prefConfirmHint": {
+    "message": "彈出式視窗會先說明即將執行的動作，然後等你點一下。"
+  },
+  "prefState": {
+    "message": "在 Downtify 已有的頁面上標記按鈕"
+  },
+  "prefStateHint": {
+    "message": "遇到你已追蹤的藝人、監看中的播放清單，以及已在媒體庫中的專輯或歌曲時，按鈕上會顯示勾號。為此，每當你開啟 Spotify 和 YouTube Music 的這類頁面時，擴充功能都會向你的 Downtify 伺服器查詢，因此瀏覽器會請你允許擴充功能存取這兩個網站。"
+  },
+  "prefStateRefused": {
+    "message": "沒有這兩個網站的存取權限，就無法標記按鈕。"
+  },
+  "shortcutHeading": {
+    "message": "鍵盤快速鍵"
+  },
+  "shortcutCurrent": {
+    "message": "按 $1 的效果與點一下按鈕相同。"
+  },
+  "shortcutNone": {
+    "message": "尚未為按鈕設定快速鍵。"
+  },
+  "shortcutChange": {
+    "message": "變更快速鍵"
+  },
+  "shortcutWhere": {
+    "message": "瀏覽器會將它與其他擴充功能的快速鍵放在一起管理：請到瀏覽器的擴充功能頁面尋找。"
+  },
+  "appearanceHeading": {
+    "message": "外觀"
+  },
+  "languageLabel": {
+    "message": "語言"
+  },
+  "languageAuto": {
+    "message": "瀏覽器語言"
+  },
+  "themeLabel": {
+    "message": "主題"
+  },
+  "themeAuto": {
+    "message": "跟隨瀏覽器或系統"
+  },
+  "themeLight": {
+    "message": "淺色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "aboutLine": {
+    "message": "Downtify Link $1，自架音樂下載工具 Downtify 的配套擴充功能。"
+  },
+  "aboutLink": {
+    "message": "GitHub 上的 Downtify"
+  }
+}

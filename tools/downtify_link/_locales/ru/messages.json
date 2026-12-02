@@ -1,0 +1,503 @@
+{
+  "langCode": {
+    "message": "ru"
+  },
+  "extName": {
+    "message": "Downtify Link"
+  },
+  "extDescription": {
+    "message": "Нажмите её на странице Spotify или YouTube Music: Downtify начнёт следить за артистом или скачает альбом, трек или плейлист."
+  },
+  "actionTitle": {
+    "message": "Downtify: отслеживать или скачать то, что на этой странице"
+  },
+  "popupWait": {
+    "message": "Минуту…"
+  },
+  "workingArtist": {
+    "message": "Downtify начинает следить за артистом…"
+  },
+  "workingAlbum": {
+    "message": "Отправляем альбом в Downtify…"
+  },
+  "workingTrack": {
+    "message": "Отправляем трек в Downtify…"
+  },
+  "workingPlaylist": {
+    "message": "Отправляем плейлист в Downtify…"
+  },
+  "workingWatch": {
+    "message": "Downtify начинает отслеживать плейлист…"
+  },
+  "followedTitle": {
+    "message": "Теперь отслеживается: $1"
+  },
+  "followedTitleNoName": {
+    "message": "Артист теперь отслеживается"
+  },
+  "followedDetail": {
+    "message": "Downtify уже проверяет его релизы."
+  },
+  "openWatches": {
+    "message": "Открыть Монитор"
+  },
+  "alreadyFollowingTitle": {
+    "message": "Этот артист уже отслеживается"
+  },
+  "alreadyFollowingName": {
+    "message": "Уже отслеживается: $1"
+  },
+  "alreadyFollowingDetail": {
+    "message": "Downtify уже следит за ним."
+  },
+  "watchingTitle": {
+    "message": "Теперь отслеживается: $1"
+  },
+  "watchingTitleNoName": {
+    "message": "Плейлист теперь отслеживается"
+  },
+  "watchingDetail": {
+    "message": "Downtify скачивает его треки сейчас, а позже — те, что будут добавлены."
+  },
+  "alreadyWatchingTitle": {
+    "message": "Этот плейлист уже отслеживается"
+  },
+  "alreadyWatchingName": {
+    "message": "Уже отслеживается: $1"
+  },
+  "alreadyWatchingDetail": {
+    "message": "Downtify уже поддерживает его в актуальном состоянии."
+  },
+  "optionNewOnly": {
+    "message": "Только новые релизы"
+  },
+  "optionInterval": {
+    "message": "Проверять"
+  },
+  "every15": {
+    "message": "Каждые 15 минут"
+  },
+  "every30": {
+    "message": "Каждые 30 минут"
+  },
+  "every60": {
+    "message": "Каждый час"
+  },
+  "every180": {
+    "message": "Каждые 3 часа"
+  },
+  "every360": {
+    "message": "Каждые 6 часов"
+  },
+  "every720": {
+    "message": "Каждые 12 часов"
+  },
+  "every1440": {
+    "message": "Каждый день"
+  },
+  "every4320": {
+    "message": "Каждые 3 дня"
+  },
+  "every10080": {
+    "message": "Каждую неделю"
+  },
+  "every20160": {
+    "message": "Каждые 2 недели"
+  },
+  "every43200": {
+    "message": "Каждый месяц"
+  },
+  "everyMinutes": {
+    "message": "Каждые $1 мин"
+  },
+  "unfollow": {
+    "message": "Перестать следить"
+  },
+  "stopWatching": {
+    "message": "Прекратить отслеживание"
+  },
+  "unfollowedTitle": {
+    "message": "Больше не отслеживается: $1"
+  },
+  "unfollowedTitleNoName": {
+    "message": "Этот артист больше не отслеживается"
+  },
+  "unwatchedTitle": {
+    "message": "Больше не отслеживается: $1"
+  },
+  "unwatchedTitleNoName": {
+    "message": "Этот плейлист больше не отслеживается"
+  },
+  "unfollowedDetail": {
+    "message": "Всё скачанное остаётся в вашей библиотеке."
+  },
+  "followAgain": {
+    "message": "Следить снова"
+  },
+  "watchAgain": {
+    "message": "Отслеживать снова"
+  },
+  "thisAlbum": {
+    "message": "Этот альбом"
+  },
+  "thisSong": {
+    "message": "Этот трек"
+  },
+  "thisPlaylist": {
+    "message": "Этот плейлист"
+  },
+  "inLibraryTitle": {
+    "message": "$1: уже в вашей библиотеке"
+  },
+  "inLibraryDetail": {
+    "message": "Скачивать нечего."
+  },
+  "downloadingTitle": {
+    "message": "Скачивается: $1"
+  },
+  "downloadingTitleBy": {
+    "message": "Скачивается: $1 — $2"
+  },
+  "downloadedTitle": {
+    "message": "Скачано: $1"
+  },
+  "downloadedTitleBy": {
+    "message": "Скачано: $1 — $2"
+  },
+  "queuedCount": {
+    "message": "Треков в очереди: $1"
+  },
+  "ownedCount": {
+    "message": "Уже в вашей библиотеке: $1"
+  },
+  "progressLine": {
+    "message": "Готово треков: $1 из $2"
+  },
+  "progressFailed": {
+    "message": "Не удалось скачать: $1"
+  },
+  "openQueue": {
+    "message": "Открыть очередь"
+  },
+  "unreachableTitle": {
+    "message": "Downtify недоступен"
+  },
+  "unreachableDetail": {
+    "message": "Нет ответа от $1. Сервер включён и адрес верный?"
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "gateTitle": {
+    "message": "По этому адресу отвечает что-то другое"
+  },
+  "gateDetail": {
+    "message": "Прокси перед Downtify (например, Pangolin) сначала требует собственный вход, или адрес перенаправляет (http вместо https?). Войдите в прокси в этом браузере или передайте ему токен доступа как дополнительные заголовки в настройках."
+  },
+  "signedOutTitle": {
+    "message": "Сначала войдите в Downtify"
+  },
+  "signedOutDetail": {
+    "message": "Кнопка использует ваш вход в Downtify в этом браузере. Войдите там и нажмите кнопку ещё раз."
+  },
+  "openDowntify": {
+    "message": "Открыть Downtify"
+  },
+  "failedTitle": {
+    "message": "Не получилось"
+  },
+  "failedNoReason": {
+    "message": "Downtify не сообщил причину."
+  },
+  "failedStatus": {
+    "message": "Downtify ответил ошибкой $1."
+  },
+  "noSongs": {
+    "message": "Downtify не нашёл там треков."
+  },
+  "askFollow": {
+    "message": "Следить за этим артистом?"
+  },
+  "askAlbum": {
+    "message": "Скачать этот альбом?"
+  },
+  "askTrack": {
+    "message": "Скачать этот трек?"
+  },
+  "askPlaylist": {
+    "message": "Скачать этот плейлист или отслеживать его?"
+  },
+  "askPlaylistDetail": {
+    "message": "«Скачать» — треки плейлиста скачиваются один раз. «Отслеживать» — они тоже скачиваются, а позже и те, что будут добавлены."
+  },
+  "askPlaylistDownload": {
+    "message": "Скачать этот плейлист?"
+  },
+  "askPlaylistWatch": {
+    "message": "Отслеживать этот плейлист?"
+  },
+  "doFollow": {
+    "message": "Следить"
+  },
+  "doDownload": {
+    "message": "Скачать"
+  },
+  "doWatch": {
+    "message": "Отслеживать"
+  },
+  "notMusicTitle": {
+    "message": "Откройте артиста, альбом, трек или плейлист"
+  },
+  "notMusicDetail": {
+    "message": "На странице Spotify или YouTube Music эта кнопка заставляет Downtify следить за артистом или скачать альбом, трек или плейлист."
+  },
+  "whatItDoes": {
+    "message": "Что делает кнопка"
+  },
+  "menuSend": {
+    "message": "Отправить в Downtify"
+  },
+  "stateFollowing": {
+    "message": "Downtify уже следит за этим артистом"
+  },
+  "stateWatching": {
+    "message": "Downtify уже отслеживает этот плейлист"
+  },
+  "stateInLibrary": {
+    "message": "Уже в вашей библиотеке Downtify"
+  },
+  "notSetUpTitle": {
+    "message": "Где ваш Downtify?"
+  },
+  "notSetUpDetail": {
+    "message": "Один раз введите адрес вашего сервера Downtify."
+  },
+  "headerNoName": {
+    "message": "У заголовка должно быть имя."
+  },
+  "headerBadName": {
+    "message": "«$1» — не имя заголовка: только буквы, цифры и дефисы."
+  },
+  "headerReserved": {
+    "message": "$1 задаёт сам браузер; расширение не может его изменить."
+  },
+  "headerNoValue": {
+    "message": "Укажите значение для $1 или удалите его."
+  },
+  "headerBadValue": {
+    "message": "Значение $1 содержит символы, недопустимые в заголовке."
+  },
+  "headerTwice": {
+    "message": "$1 указан дважды."
+  },
+  "optionsTitle": {
+    "message": "Downtify Link"
+  },
+  "helpIntro": {
+    "message": "Нажмите кнопку этого расширения на панели инструментов, когда открыта страница Spotify (open.spotify.com) или YouTube Music (music.youtube.com). Что произойдёт, зависит от страницы:"
+  },
+  "helpArtistWhere": {
+    "message": "На странице артиста"
+  },
+  "helpArtistWhat": {
+    "message": "Downtify начинает следить за артистом: скачивает его альбомы, синглы и EP и продолжает искать новые релизы. Затем во всплывающем окне можно выбрать только новые релизы, задать, как часто Downtify проверяет, или перестать следить. Артист появится в Downtify в разделе «Монитор»."
+  },
+  "helpAlbumWhere": {
+    "message": "На странице альбома"
+  },
+  "helpAlbumWhat": {
+    "message": "Downtify скачивает альбом, а всплывающее окно показывает ход загрузки. Треки, которые уже есть в вашей библиотеке, пропускаются. Загрузка появится в Downtify в разделе «Очередь»."
+  },
+  "helpTrackWhere": {
+    "message": "На странице трека"
+  },
+  "helpTrackWhat": {
+    "message": "Downtify скачивает трек, если его ещё нет в вашей библиотеке."
+  },
+  "helpPlaylistWhere": {
+    "message": "На странице плейлиста"
+  },
+  "helpPlaylistWhat": {
+    "message": "Всплывающее окно спрашивает: скачать треки плейлиста один раз или поручить Downtify отслеживать его и скачивать также то, что добавят позже. Выше, в разделе «Что происходит при нажатии», можно закрепить один из двух вариантов."
+  },
+  "helpLinkWhere": {
+    "message": "На ссылке, правым кликом"
+  },
+  "helpLinkWhat": {
+    "message": "Пункт «Отправить в Downtify» в меню делает то же самое для ссылки на артиста, альбом, трек или плейлист на этих двух сайтах, не открывая её."
+  },
+  "helpOtherWhere": {
+    "message": "На любой другой странице"
+  },
+  "helpOtherWhat": {
+    "message": "Ничего не происходит и ничего не отправляется: на странице поиска, подкаста или любого другого сайта."
+  },
+  "helpPrivacy": {
+    "message": "Кнопка срабатывает только по нажатию и отправляет адрес этого артиста, альбома, трека или плейлиста на ваш сервер Downtify и больше никуда. Только если вы включите выше отметку на кнопке, расширение спрашивает ваш сервер Downtify о страницах этих двух сайтов, когда вы их открываете."
+  },
+  "addressLabel": {
+    "message": "Адрес Downtify"
+  },
+  "addressHint": {
+    "message": "Укажите адрес, по которому вы открываете Downtify в этом браузере. Кнопка использует ваш вход в Downtify в этом браузере, поэтому у неё нет своего пароля или ключа."
+  },
+  "headersHeading": {
+    "message": "Дополнительные заголовки запроса (необязательно)"
+  },
+  "headersHint": {
+    "message": "Отправляются с каждым запросом на адрес выше и больше никуда. Они нужны для прокси перед Downtify, который требует собственный вход: в Pangolin создайте ссылку для общего доступа (Shareable Link) для Downtify и введите здесь её токен доступа; для Cloudflare Access — сервисный токен (Service Token). Иначе оставьте пустым."
+  },
+  "headerNamePlaceholder": {
+    "message": "Имя"
+  },
+  "headerNameLabel": {
+    "message": "Имя заголовка"
+  },
+  "headerValuePlaceholder": {
+    "message": "Значение"
+  },
+  "headerValueLabel": {
+    "message": "Значение заголовка"
+  },
+  "removeHeader": {
+    "message": "Удалить"
+  },
+  "addHeader": {
+    "message": "Добавить заголовок"
+  },
+  "presetButton": {
+    "message": "Шаблон: $1"
+  },
+  "showValues": {
+    "message": "Показать значения"
+  },
+  "save": {
+    "message": "Сохранить"
+  },
+  "saved": {
+    "message": "Сохранено"
+  },
+  "notAnAddress": {
+    "message": "Это не веб-адрес"
+  },
+  "permissionRefused": {
+    "message": "Без этого разрешения кнопка не сможет связаться с Downtify"
+  },
+  "connectionHeading": {
+    "message": "Подключение"
+  },
+  "stateNotSetUp": {
+    "message": "Ещё не настроено"
+  },
+  "stateNeedsSave": {
+    "message": "Нажмите «Сохранить» и разрешите доступ к этому адресу."
+  },
+  "stateChecking": {
+    "message": "Проверка…"
+  },
+  "stateNoAnswer": {
+    "message": "Нет ответа от $1. Сервер включён?"
+  },
+  "stateGate": {
+    "message": "По адресу $1 отвечает что-то другое: прокси, который сначала требует собственный вход, или перенаправление (http вместо https?). Войдите в прокси в этом браузере или добавьте его токен доступа выше как дополнительные заголовки."
+  },
+  "stateNotDowntify": {
+    "message": "$1 отвечает, но не как сервер Downtify."
+  },
+  "stateSignedOut": {
+    "message": "Downtify на месте, но в этом браузере вы в него не вошли. Откройте Downtify, войдите и проверьте ещё раз."
+  },
+  "stateReadyAs": {
+    "message": "Готово, вход выполнен как $1."
+  },
+  "stateReady": {
+    "message": "Готово."
+  },
+  "checkAgain": {
+    "message": "Проверить снова"
+  },
+  "behaviourHeading": {
+    "message": "Что происходит при нажатии"
+  },
+  "appliesAtOnce": {
+    "message": "Изменения здесь применяются сразу."
+  },
+  "prefNewOnly": {
+    "message": "Следить только за новыми релизами артистов"
+  },
+  "prefNewOnlyHint": {
+    "message": "Пропускает всё, что артист выпустил до сих пор. Это можно изменить для каждого артиста во всплывающем окне."
+  },
+  "prefInterval": {
+    "message": "Проверять артистов и плейлисты"
+  },
+  "prefPlaylist": {
+    "message": "На странице плейлиста"
+  },
+  "prefPlaylistAsk": {
+    "message": "Спрашивать каждый раз"
+  },
+  "prefPlaylistDownload": {
+    "message": "Скачать его треки один раз"
+  },
+  "prefPlaylistWatch": {
+    "message": "Отслеживать: скачать сейчас, а позже — то, что добавят"
+  },
+  "prefConfirm": {
+    "message": "Спрашивать, прежде чем кнопка сработает"
+  },
+  "prefConfirmHint": {
+    "message": "Тогда всплывающее окно сообщает, что собирается сделать, и ждёт вашего нажатия."
+  },
+  "prefState": {
+    "message": "Отмечать кнопку на страницах, которые уже есть в Downtify"
+  },
+  "prefStateHint": {
+    "message": "Галочка на кнопке для артиста, за которым вы следите, плейлиста, который вы отслеживаете, и альбома или трека, который есть в вашей библиотеке. Для этого расширение спрашивает ваш сервер Downtify о каждой такой странице Spotify и YouTube Music, которую вы открываете, поэтому браузер попросит разрешить расширению доступ к этим двум сайтам."
+  },
+  "prefStateRefused": {
+    "message": "Без доступа к этим двум сайтам отмечать кнопку не получится."
+  },
+  "shortcutHeading": {
+    "message": "Горячие клавиши"
+  },
+  "shortcutCurrent": {
+    "message": "$1 делает то же, что и нажатие на кнопку."
+  },
+  "shortcutNone": {
+    "message": "Для кнопки не заданы горячие клавиши."
+  },
+  "shortcutChange": {
+    "message": "Изменить горячие клавиши"
+  },
+  "shortcutWhere": {
+    "message": "Браузер хранит их вместе с горячими клавишами других расширений: ищите их на его странице расширений."
+  },
+  "appearanceHeading": {
+    "message": "Оформление"
+  },
+  "languageLabel": {
+    "message": "Язык"
+  },
+  "languageAuto": {
+    "message": "Язык браузера"
+  },
+  "themeLabel": {
+    "message": "Тема"
+  },
+  "themeAuto": {
+    "message": "Как в браузере или системе"
+  },
+  "themeLight": {
+    "message": "Светлая"
+  },
+  "themeDark": {
+    "message": "Тёмная"
+  },
+  "aboutLine": {
+    "message": "Downtify Link $1 — дополнение к Downtify, загрузчику музыки на вашем собственном сервере."
+  },
+  "aboutLink": {
+    "message": "Downtify на GitHub"
+  }
+}

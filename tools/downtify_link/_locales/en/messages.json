@@ -1,0 +1,670 @@
+{
+  "langCode": {
+    "message": "en",
+    "description": "The BCP 47 code of this file's language, for the pages' lang attribute. Not shown."
+  },
+  "extName": {
+    "message": "Downtify Link",
+    "description": "The extension's name in the browser. At most 45 characters."
+  },
+  "extDescription": {
+    "message": "Click it on a page of Spotify or YouTube Music: Downtify follows the artist or downloads the album, song or playlist.",
+    "description": "The extension's description in the browser. At most 132 characters."
+  },
+  "actionTitle": {
+    "message": "Downtify: follow or download what this page shows",
+    "description": "Tooltip of the toolbar button."
+  },
+  "popupWait": {
+    "message": "One moment…",
+    "description": "Popup, before anything is known."
+  },
+  "workingArtist": {
+    "message": "Following this artist…",
+    "description": "Popup, while Downtify is asked to follow the artist."
+  },
+  "workingAlbum": {
+    "message": "Sending this album to Downtify…",
+    "description": "Popup, while the album is sent."
+  },
+  "workingTrack": {
+    "message": "Sending this song to Downtify…",
+    "description": "Popup, while a single song is sent."
+  },
+  "workingPlaylist": {
+    "message": "Sending this playlist to Downtify…",
+    "description": "Popup, while a playlist is sent for download."
+  },
+  "workingWatch": {
+    "message": "Having Downtify watch this playlist…",
+    "description": "Popup, while Downtify is asked to watch a playlist."
+  },
+  "followedTitle": {
+    "message": "Following $1",
+    "description": "Popup title. $1 is the artist's name."
+  },
+  "followedTitleNoName": {
+    "message": "Following this artist",
+    "description": "Popup title when the artist's name is not known."
+  },
+  "followedDetail": {
+    "message": "Downtify is checking their releases now.",
+    "description": "Popup, under \"Following …\"."
+  },
+  "openWatches": {
+    "message": "Open Monitor",
+    "description": "Link in the popup to Downtify's Monitor page. Use Downtify's own name for that page (nav.monitor)."
+  },
+  "alreadyFollowingTitle": {
+    "message": "Already following this artist",
+    "description": "Popup title."
+  },
+  "alreadyFollowingName": {
+    "message": "Already following $1",
+    "description": "Popup title. $1 is the artist's name."
+  },
+  "alreadyFollowingDetail": {
+    "message": "Downtify already watches them.",
+    "description": "Popup, under \"Already following this artist\"."
+  },
+  "watchingTitle": {
+    "message": "Watching $1",
+    "description": "Popup title after a playlist watch was added. $1 is the playlist's name. Use the wording of Downtify's Monitor page for watching a playlist."
+  },
+  "watchingTitleNoName": {
+    "message": "Watching this playlist",
+    "description": "Popup title when the playlist's name is not known."
+  },
+  "watchingDetail": {
+    "message": "Downtify downloads its songs now, and later the ones that are added.",
+    "description": "Popup, under \"Watching …\"."
+  },
+  "alreadyWatchingTitle": {
+    "message": "Already watching this playlist",
+    "description": "Popup title."
+  },
+  "alreadyWatchingName": {
+    "message": "Already watching $1",
+    "description": "Popup title. $1 is the playlist's name."
+  },
+  "alreadyWatchingDetail": {
+    "message": "Downtify already keeps it up to date.",
+    "description": "Popup, under \"Already watching …\"."
+  },
+  "optionNewOnly": {
+    "message": "New releases only",
+    "description": "Popup, checkbox under a followed artist: download only what the artist releases from now on. Use Downtify's own wording for this option of an artist watch."
+  },
+  "optionInterval": {
+    "message": "Check",
+    "description": "Popup, label in front of a list of intervals such as \"Every 6 hours\": how often Downtify checks the artist or playlist."
+  },
+  "every15": {
+    "message": "Every 15 minutes",
+    "description": "An interval, in the popup and the settings."
+  },
+  "every30": {
+    "message": "Every 30 minutes",
+    "description": "An interval."
+  },
+  "every60": {
+    "message": "Every hour",
+    "description": "An interval."
+  },
+  "every180": {
+    "message": "Every 3 hours",
+    "description": "An interval."
+  },
+  "every360": {
+    "message": "Every 6 hours",
+    "description": "An interval."
+  },
+  "every720": {
+    "message": "Every 12 hours",
+    "description": "An interval."
+  },
+  "every1440": {
+    "message": "Every day",
+    "description": "An interval."
+  },
+  "every4320": {
+    "message": "Every 3 days",
+    "description": "An interval."
+  },
+  "every10080": {
+    "message": "Every week",
+    "description": "An interval."
+  },
+  "every20160": {
+    "message": "Every 2 weeks",
+    "description": "An interval."
+  },
+  "every43200": {
+    "message": "Every month",
+    "description": "An interval."
+  },
+  "everyMinutes": {
+    "message": "Every $1 minutes",
+    "description": "An interval that is none of the usual ones. $1 is a number of minutes, never 1."
+  },
+  "unfollow": {
+    "message": "Unfollow",
+    "description": "Popup, button: stop following the artist."
+  },
+  "stopWatching": {
+    "message": "Stop watching",
+    "description": "Popup, button: stop watching the playlist."
+  },
+  "unfollowedTitle": {
+    "message": "No longer following $1",
+    "description": "Popup title after Unfollow. $1 is the artist's name."
+  },
+  "unfollowedTitleNoName": {
+    "message": "No longer following this artist",
+    "description": "Popup title after Unfollow."
+  },
+  "unwatchedTitle": {
+    "message": "No longer watching $1",
+    "description": "Popup title after Stop watching. $1 is the playlist's name."
+  },
+  "unwatchedTitleNoName": {
+    "message": "No longer watching this playlist",
+    "description": "Popup title after Stop watching."
+  },
+  "unfollowedDetail": {
+    "message": "What was downloaded stays in your library.",
+    "description": "Popup, under \"No longer following/watching …\"."
+  },
+  "followAgain": {
+    "message": "Follow again",
+    "description": "Popup, button that undoes Unfollow."
+  },
+  "watchAgain": {
+    "message": "Watch again",
+    "description": "Popup, button that undoes Stop watching."
+  },
+  "thisAlbum": {
+    "message": "This album",
+    "description": "Stands in for an album's name that is not known, as $1 of the album titles."
+  },
+  "thisSong": {
+    "message": "This song",
+    "description": "Stands in for a song's name that is not known, as $1 of the download titles."
+  },
+  "thisPlaylist": {
+    "message": "This playlist",
+    "description": "Stands in for a playlist's name that is not known, as $1 of the download titles."
+  },
+  "inLibraryTitle": {
+    "message": "$1 is already in your library",
+    "description": "Popup title. $1 is the name of an album or a song."
+  },
+  "inLibraryDetail": {
+    "message": "Nothing to download.",
+    "description": "Popup, under \"… is already in your library\"."
+  },
+  "downloadingTitle": {
+    "message": "Downloading $1",
+    "description": "Popup title. $1 is the name of an album, a song or a playlist."
+  },
+  "downloadingTitleBy": {
+    "message": "Downloading $1 by $2",
+    "description": "Popup title. $1 is the name of an album or a song, $2 the artist's."
+  },
+  "downloadedTitle": {
+    "message": "Downloaded $1",
+    "description": "Popup title once the download is through. $1 is the name of an album, a song or a playlist."
+  },
+  "downloadedTitleBy": {
+    "message": "Downloaded $1 by $2",
+    "description": "Popup title once the download is through. $1 is the name of an album or a song, $2 the artist's."
+  },
+  "queuedCount": {
+    "message": "Songs queued: $1",
+    "description": "Popup. $1 is a number. Keep the \"label: number\" form, so no plural form is needed."
+  },
+  "ownedCount": {
+    "message": "Already in your library: $1",
+    "description": "Popup, on its own line under \"Songs queued\". $1 is a number of songs."
+  },
+  "progressLine": {
+    "message": "Songs done: $1 of $2",
+    "description": "Popup, under a download that is under way. $1 and $2 are numbers. Keep the \"label: numbers\" form, so no plural form is needed."
+  },
+  "progressFailed": {
+    "message": "Failed: $1",
+    "description": "Popup, on its own line under \"Songs done\". $1 is a number of songs."
+  },
+  "openQueue": {
+    "message": "Open queue",
+    "description": "Link in the popup to Downtify's Queue page (nav.queue)."
+  },
+  "unreachableTitle": {
+    "message": "Can't reach Downtify",
+    "description": "Popup title."
+  },
+  "unreachableDetail": {
+    "message": "No answer from $1. Is the server on, and is this the right address?",
+    "description": "Popup. $1 is the server's address."
+  },
+  "settings": {
+    "message": "Settings",
+    "description": "Link in the popup to this extension's settings page."
+  },
+  "gateTitle": {
+    "message": "Something else answers at this address",
+    "description": "Popup title: a proxy's sign-in page or a redirect came back instead of Downtify."
+  },
+  "gateDetail": {
+    "message": "A proxy in front of Downtify (Pangolin, for one) wants its own sign-in first, or the address redirects (http instead of https?). Sign in at the proxy in this browser, or give it an access token as extra headers in the settings.",
+    "description": "Popup. \"Extra headers\" is the settings section named by headersHeading."
+  },
+  "signedOutTitle": {
+    "message": "Sign in to Downtify first",
+    "description": "Popup title."
+  },
+  "signedOutDetail": {
+    "message": "This button uses your Downtify sign-in in this browser. Sign in there, then click the button again.",
+    "description": "Popup."
+  },
+  "openDowntify": {
+    "message": "Open Downtify",
+    "description": "Link or button that opens the Downtify web page."
+  },
+  "failedTitle": {
+    "message": "That didn't work",
+    "description": "Popup title for an error."
+  },
+  "failedNoReason": {
+    "message": "Downtify gave no reason.",
+    "description": "Popup, when the server sent no error text."
+  },
+  "failedStatus": {
+    "message": "Downtify answered with error $1.",
+    "description": "Popup. $1 is an HTTP status code such as 500."
+  },
+  "noSongs": {
+    "message": "Downtify found no songs there.",
+    "description": "Popup: the album or playlist came back empty."
+  },
+  "askFollow": {
+    "message": "Follow this artist?",
+    "description": "Popup title when the settings say to ask before acting."
+  },
+  "askAlbum": {
+    "message": "Download this album?",
+    "description": "Popup title when the settings say to ask before acting."
+  },
+  "askTrack": {
+    "message": "Download this song?",
+    "description": "Popup title when the settings say to ask before acting."
+  },
+  "askPlaylist": {
+    "message": "Download or watch this playlist?",
+    "description": "Popup title on a playlist page: the two buttons under it are \"Download\" and \"Watch\"."
+  },
+  "askPlaylistDetail": {
+    "message": "Download gets its songs once. Watch gets them too, and later the ones that are added.",
+    "description": "Popup, under \"Download or watch this playlist?\". \"Download\" and \"Watch\" are the two buttons (doDownload, doWatch)."
+  },
+  "askPlaylistDownload": {
+    "message": "Download this playlist?",
+    "description": "Popup title when the settings say to ask before acting."
+  },
+  "askPlaylistWatch": {
+    "message": "Watch this playlist?",
+    "description": "Popup title when the settings say to ask before acting."
+  },
+  "doFollow": {
+    "message": "Follow",
+    "description": "Popup, button."
+  },
+  "doDownload": {
+    "message": "Download",
+    "description": "Popup, button."
+  },
+  "doWatch": {
+    "message": "Watch",
+    "description": "Popup, button: have Downtify watch the playlist."
+  },
+  "notMusicTitle": {
+    "message": "Open an artist, album, song or playlist",
+    "description": "Popup title on a page the button does nothing for."
+  },
+  "notMusicDetail": {
+    "message": "On a page of Spotify or YouTube Music this button has Downtify follow the artist, or download the album, song or playlist.",
+    "description": "Popup."
+  },
+  "whatItDoes": {
+    "message": "What the button does",
+    "description": "Heading on the settings page, and the popup's link to it."
+  },
+  "menuSend": {
+    "message": "Send to Downtify",
+    "description": "Entry in the right-click menu of a link to Spotify or YouTube Music."
+  },
+  "stateFollowing": {
+    "message": "Downtify already follows this artist",
+    "description": "Tooltip of the toolbar button when it carries a check mark."
+  },
+  "stateWatching": {
+    "message": "Downtify already watches this playlist",
+    "description": "Tooltip of the toolbar button when it carries a check mark."
+  },
+  "stateInLibrary": {
+    "message": "Already in your Downtify library",
+    "description": "Tooltip of the toolbar button when it carries a check mark: the album or song of this page."
+  },
+  "notSetUpTitle": {
+    "message": "Tell me where Downtify is",
+    "description": "Popup title before the server address was entered."
+  },
+  "notSetUpDetail": {
+    "message": "Enter the address of your Downtify server once.",
+    "description": "Popup."
+  },
+  "headerNoName": {
+    "message": "A header needs a name.",
+    "description": "Settings, error. A header is an HTTP request header."
+  },
+  "headerBadName": {
+    "message": "\"$1\" is not a header name: letters, digits and hyphens only.",
+    "description": "Settings, error. $1 is what was typed."
+  },
+  "headerReserved": {
+    "message": "$1 is set by the browser itself; an extension can't change it.",
+    "description": "Settings, error. $1 is a header name such as Cookie."
+  },
+  "headerNoValue": {
+    "message": "Give $1 a value, or remove it.",
+    "description": "Settings, error. $1 is a header name."
+  },
+  "headerBadValue": {
+    "message": "The value of $1 has characters a header can't carry.",
+    "description": "Settings, error. $1 is a header name."
+  },
+  "headerTwice": {
+    "message": "$1 is there twice.",
+    "description": "Settings, error. $1 is a header name."
+  },
+  "optionsTitle": {
+    "message": "Downtify Link",
+    "description": "Title of the settings page."
+  },
+  "helpIntro": {
+    "message": "Click the button of this extension in the toolbar while a page of Spotify (open.spotify.com) or YouTube Music (music.youtube.com) is open. What happens depends on the page:",
+    "description": "Settings, under \"What the button does\"."
+  },
+  "helpArtistWhere": {
+    "message": "On an artist's page",
+    "description": "Settings, first cell of a row: where the button is clicked."
+  },
+  "helpArtistWhat": {
+    "message": "Downtify follows the artist: it downloads their albums, singles and EPs and keeps looking for new releases. The popup then lets you choose new releases only, set how often Downtify checks, or unfollow. You find the artist in Downtify under Monitor.",
+    "description": "Settings: what the click does. \"Monitor\" is Downtify's page of that name (nav.monitor)."
+  },
+  "helpAlbumWhere": {
+    "message": "On an album's page",
+    "description": "Settings, first cell of a row."
+  },
+  "helpAlbumWhat": {
+    "message": "Downtify downloads the album, and the popup shows how far it is. Songs your library already has are left out. You find the download in Downtify under Queue.",
+    "description": "Settings. \"Queue\" is Downtify's page of that name (nav.queue)."
+  },
+  "helpTrackWhere": {
+    "message": "On a song's page",
+    "description": "Settings, first cell of a row."
+  },
+  "helpTrackWhat": {
+    "message": "Downtify downloads the song, unless your library already has it.",
+    "description": "Settings."
+  },
+  "helpPlaylistWhere": {
+    "message": "On a playlist's page",
+    "description": "Settings, first cell of a row."
+  },
+  "helpPlaylistWhat": {
+    "message": "The popup asks: download its songs once, or have Downtify watch the playlist and also download what is added later. Under \"What a click does\" above you can settle on one of the two.",
+    "description": "Settings. \"What a click does\" is the heading named by behaviourHeading."
+  },
+  "helpLinkWhere": {
+    "message": "On a link, with a right-click",
+    "description": "Settings, first cell of a row."
+  },
+  "helpLinkWhat": {
+    "message": "\"Send to Downtify\" in the menu does the same for a link to an artist, album, song or playlist on these two sites, without opening it.",
+    "description": "Settings. \"Send to Downtify\" is the menu entry named by menuSend."
+  },
+  "helpOtherWhere": {
+    "message": "On any other page",
+    "description": "Settings, first cell of a row."
+  },
+  "helpOtherWhat": {
+    "message": "Nothing happens and nothing is sent: a search, a podcast, or any other website.",
+    "description": "Settings."
+  },
+  "helpPrivacy": {
+    "message": "The button acts only when you click it, and sends the address of that artist, album, song or playlist to your Downtify server and to no one else. Only if you turn on the mark on the button above does the extension ask your Downtify server about pages of these two sites as you open them.",
+    "description": "Settings, closing note of \"What the button does\". \"The mark on the button\" is the setting named by prefState."
+  },
+  "addressLabel": {
+    "message": "Downtify address",
+    "description": "Settings, label of the field for the server address."
+  },
+  "addressHint": {
+    "message": "Use the address you open Downtify with in this browser. The button works with your Downtify sign-in in this browser, so it has no password or key of its own.",
+    "description": "Settings."
+  },
+  "headersHeading": {
+    "message": "Extra request headers (optional)",
+    "description": "Settings, heading. HTTP request headers."
+  },
+  "headersHint": {
+    "message": "Sent with every request to the address above, and nowhere else. They are for a proxy in front of Downtify that wants its own sign-in: with Pangolin, make a shareable link for Downtify and enter its access token here; with Cloudflare Access, a service token. Leave this empty otherwise.",
+    "description": "Settings. \"Shareable link\" is a Pangolin feature, \"service token\" a Cloudflare Access one."
+  },
+  "headerNamePlaceholder": {
+    "message": "Name",
+    "description": "Settings, placeholder of a header's name field."
+  },
+  "headerNameLabel": {
+    "message": "Header name",
+    "description": "Settings, screen reader label of a header's name field."
+  },
+  "headerValuePlaceholder": {
+    "message": "Value",
+    "description": "Settings, placeholder of a header's value field."
+  },
+  "headerValueLabel": {
+    "message": "Header value",
+    "description": "Settings, screen reader label of a header's value field."
+  },
+  "removeHeader": {
+    "message": "Remove",
+    "description": "Settings, button that removes one header row."
+  },
+  "addHeader": {
+    "message": "Add a header",
+    "description": "Settings, button."
+  },
+  "presetButton": {
+    "message": "Preset: $1",
+    "description": "Settings, button that fills in a known proxy's header names. $1 is a product name such as Pangolin."
+  },
+  "showValues": {
+    "message": "Show values",
+    "description": "Settings, checkbox: show the header values instead of dots."
+  },
+  "save": {
+    "message": "Save",
+    "description": "Settings, button."
+  },
+  "saved": {
+    "message": "Saved",
+    "description": "Settings, shown after saving."
+  },
+  "notAnAddress": {
+    "message": "That is not a web address",
+    "description": "Settings, error."
+  },
+  "permissionRefused": {
+    "message": "Without that permission it cannot reach Downtify",
+    "description": "Settings, shown when the browser's permission question was answered with no."
+  },
+  "connectionHeading": {
+    "message": "Connection",
+    "description": "Settings, heading."
+  },
+  "stateNotSetUp": {
+    "message": "Not set up yet",
+    "description": "Settings, connection state."
+  },
+  "stateNeedsSave": {
+    "message": "Click Save and allow access to this address.",
+    "description": "Settings, connection state. \"Save\" is the button named by the key save."
+  },
+  "stateChecking": {
+    "message": "Checking…",
+    "description": "Settings, connection state."
+  },
+  "stateNoAnswer": {
+    "message": "No answer from $1. Is the server on?",
+    "description": "Settings, connection state. $1 is the server's address."
+  },
+  "stateGate": {
+    "message": "Something else answers at $1: a proxy that wants its own sign-in first, or a redirect (http instead of https?). Sign in at the proxy in this browser, or add its access token as extra headers above.",
+    "description": "Settings, connection state. $1 is the server's address."
+  },
+  "stateNotDowntify": {
+    "message": "$1 answers, but not like a Downtify server.",
+    "description": "Settings, connection state. $1 is the server's address."
+  },
+  "stateSignedOut": {
+    "message": "Downtify is there, but this browser is not signed in to it. Open Downtify, sign in, then check again.",
+    "description": "Settings, connection state."
+  },
+  "stateReadyAs": {
+    "message": "Ready, signed in as $1.",
+    "description": "Settings, connection state. $1 is a user name."
+  },
+  "stateReady": {
+    "message": "Ready.",
+    "description": "Settings, connection state."
+  },
+  "checkAgain": {
+    "message": "Check again",
+    "description": "Settings, button."
+  },
+  "behaviourHeading": {
+    "message": "What a click does",
+    "description": "Settings, heading of the section about how the button behaves."
+  },
+  "appliesAtOnce": {
+    "message": "Changes here apply at once.",
+    "description": "Settings, under a heading: these settings need no Save."
+  },
+  "prefNewOnly": {
+    "message": "Follow artists for new releases only",
+    "description": "Settings, checkbox."
+  },
+  "prefNewOnlyHint": {
+    "message": "Leaves out what an artist has released so far. You can change it for each artist in the popup.",
+    "description": "Settings, under the checkbox."
+  },
+  "prefInterval": {
+    "message": "Check followed artists and watched playlists",
+    "description": "Settings, label in front of a list of intervals such as \"Every 6 hours\"."
+  },
+  "prefPlaylist": {
+    "message": "On a playlist's page",
+    "description": "Settings, label of a choice of three."
+  },
+  "prefPlaylistAsk": {
+    "message": "Ask each time",
+    "description": "Settings, choice."
+  },
+  "prefPlaylistDownload": {
+    "message": "Download its songs once",
+    "description": "Settings, choice."
+  },
+  "prefPlaylistWatch": {
+    "message": "Watch it: download now, and later what is added",
+    "description": "Settings, choice."
+  },
+  "prefConfirm": {
+    "message": "Ask before the button acts",
+    "description": "Settings, checkbox."
+  },
+  "prefConfirmHint": {
+    "message": "The popup then says what it is about to do and waits for your click.",
+    "description": "Settings, under the checkbox."
+  },
+  "prefState": {
+    "message": "Mark the button on pages Downtify already has",
+    "description": "Settings, checkbox."
+  },
+  "prefStateHint": {
+    "message": "A check mark on the button for an artist you follow, a playlist you watch, and an album or song that is in your library. For this the extension asks your Downtify server about each such page of Spotify and YouTube Music you open, so the browser will ask you to let it see these two sites.",
+    "description": "Settings, under the checkbox."
+  },
+  "prefStateRefused": {
+    "message": "Without access to these two sites the button can't be marked.",
+    "description": "Settings, shown when the browser's permission question was answered with no."
+  },
+  "shortcutHeading": {
+    "message": "Keyboard shortcut",
+    "description": "Settings, small heading."
+  },
+  "shortcutCurrent": {
+    "message": "$1 does the same as a click on the button.",
+    "description": "Settings. $1 is a key combination such as Alt+Shift+D."
+  },
+  "shortcutNone": {
+    "message": "No shortcut is set for the button.",
+    "description": "Settings."
+  },
+  "shortcutChange": {
+    "message": "Change shortcut",
+    "description": "Settings, button."
+  },
+  "shortcutWhere": {
+    "message": "Your browser keeps this with its other extension shortcuts: look for them on its extensions page.",
+    "description": "Settings, shown when the button could not open that place."
+  },
+  "appearanceHeading": {
+    "message": "Appearance",
+    "description": "Settings, heading of the section with language and theme."
+  },
+  "languageLabel": {
+    "message": "Language",
+    "description": "Settings, label of the language list."
+  },
+  "languageAuto": {
+    "message": "The browser's language",
+    "description": "Settings, first entry of the language list."
+  },
+  "themeLabel": {
+    "message": "Theme",
+    "description": "Settings, label of the choice between light and dark. Use Downtify's own word for it."
+  },
+  "themeAuto": {
+    "message": "As the browser or the system",
+    "description": "Settings, theme choice: follow the light or dark mode of the browser or the operating system."
+  },
+  "themeLight": {
+    "message": "Light",
+    "description": "Settings, theme choice."
+  },
+  "themeDark": {
+    "message": "Dark",
+    "description": "Settings, theme choice."
+  },
+  "aboutLine": {
+    "message": "Downtify Link $1, a companion to the self-hosted music downloader Downtify.",
+    "description": "Settings, last line. $1 is a version number such as 1.2.0."
+  },
+  "aboutLink": {
+    "message": "Downtify on GitHub",
+    "description": "Settings, link to the project."
+  }
+}

@@ -239,6 +239,8 @@ This runs:
 
 ```bash
 npm run test --prefix frontend     # Vitest (frontend)
+npm run test --prefix docs         # Vitest (docs site)
+npm run test --prefix tools/downtify_link   # node --test (browser extension)
 uv run pytest -x -s -v             # pytest (backend)
 ```
 

@@ -107,6 +107,7 @@ export default {
       'features/navidrome-ratings.md': 'Βαθμολογίες από το Deezer',
       'features/aurral.md': 'Aurral',
       'features/spotify-companion.md': 'Συνοδευτικό Spotify',
+      'features/downtify-link.md': 'Downtify Link',
       'features/deemix.md': 'Deemix',
       'features/soundcloud.md': 'SoundCloud',
       'features/library-catalog.md': 'Κατάλογος βιβλιοθήκης',

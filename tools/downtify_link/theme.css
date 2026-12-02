@@ -1,0 +1,54 @@
+/* Downtify Link: the colours of its pages, light and dark.
+ *
+ * Light or dark follows the browser (its own setting for how websites
+ * look, or the system's) unless the settings name one: `data-theme` on
+ * the page is then `light` or `dark` (see early.js and i18n.js). */
+:root {
+  color-scheme: light dark;
+  --page: #f6f7f8;
+  --card: #ffffff;
+  --text: #17191c;
+  --faint: #626a73;
+  --line: #d9dde1;
+  --accent: #1db954;
+  --on-accent: #06210f;
+  --link: #0b6b2f;
+  --good: #14803c;
+  --warn: #9a5b00;
+  --bad: #c8382e;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --page: #111315;
+    --card: #1a1d20;
+    --text: #eef0f2;
+    --faint: #9aa3ab;
+    --line: #2c3136;
+    --link: #1db954;
+    --good: #1db954;
+    --warn: #f0b232;
+    --bad: #ff7b72;
+  }
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --page: #111315;
+  --card: #1a1d20;
+  --text: #eef0f2;
+  --faint: #9aa3ab;
+  --line: #2c3136;
+  --link: #1db954;
+  --good: #1db954;
+  --warn: #f0b232;
+  --bad: #ff7b72;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+/* A page shows itself once its texts are in the right language. */
+html:not([data-ready]) body {
+  visibility: hidden;
+}
+[hidden] {
+  display: none !important;
+}

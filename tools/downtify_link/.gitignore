@@ -1,0 +1,2 @@
+# What `node pack.mjs` writes: the packed extension and its signing key.
+dist/

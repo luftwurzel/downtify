@@ -1,0 +1,503 @@
+{
+  "langCode": {
+    "message": "ko"
+  },
+  "extName": {
+    "message": "Downtify Link"
+  },
+  "extDescription": {
+    "message": "Spotify나 YouTube Music 페이지에서 누르면 Downtify가 아티스트를 팔로우하거나 앨범, 곡, 재생목록을 다운로드합니다."
+  },
+  "actionTitle": {
+    "message": "Downtify: 이 페이지의 항목 팔로우 또는 다운로드"
+  },
+  "popupWait": {
+    "message": "잠시만 기다려 주세요…"
+  },
+  "workingArtist": {
+    "message": "이 아티스트를 팔로우하는 중…"
+  },
+  "workingAlbum": {
+    "message": "이 앨범을 Downtify로 보내는 중…"
+  },
+  "workingTrack": {
+    "message": "이 곡을 Downtify로 보내는 중…"
+  },
+  "workingPlaylist": {
+    "message": "이 재생목록을 Downtify로 보내는 중…"
+  },
+  "workingWatch": {
+    "message": "Downtify에 이 재생목록 모니터링을 요청하는 중…"
+  },
+  "followedTitle": {
+    "message": "팔로우 중: $1"
+  },
+  "followedTitleNoName": {
+    "message": "이 아티스트를 팔로우하고 있습니다"
+  },
+  "followedDetail": {
+    "message": "Downtify가 지금 발매작을 확인하고 있습니다."
+  },
+  "openWatches": {
+    "message": "모니터링 열기"
+  },
+  "alreadyFollowingTitle": {
+    "message": "이미 팔로우 중인 아티스트입니다"
+  },
+  "alreadyFollowingName": {
+    "message": "이미 팔로우 중: $1"
+  },
+  "alreadyFollowingDetail": {
+    "message": "Downtify가 이미 모니터링하고 있습니다."
+  },
+  "watchingTitle": {
+    "message": "모니터링 중: $1"
+  },
+  "watchingTitleNoName": {
+    "message": "이 재생목록을 모니터링하고 있습니다"
+  },
+  "watchingDetail": {
+    "message": "Downtify가 지금 이 재생목록의 곡을 다운로드하고, 나중에 추가되는 곡도 다운로드합니다."
+  },
+  "alreadyWatchingTitle": {
+    "message": "이미 모니터링 중인 재생목록입니다"
+  },
+  "alreadyWatchingName": {
+    "message": "이미 모니터링 중: $1"
+  },
+  "alreadyWatchingDetail": {
+    "message": "Downtify가 이미 최신 상태로 유지하고 있습니다."
+  },
+  "optionNewOnly": {
+    "message": "새 발매작만"
+  },
+  "optionInterval": {
+    "message": "확인 주기"
+  },
+  "every15": {
+    "message": "15분마다"
+  },
+  "every30": {
+    "message": "30분마다"
+  },
+  "every60": {
+    "message": "매시간"
+  },
+  "every180": {
+    "message": "3시간마다"
+  },
+  "every360": {
+    "message": "6시간마다"
+  },
+  "every720": {
+    "message": "12시간마다"
+  },
+  "every1440": {
+    "message": "매일"
+  },
+  "every4320": {
+    "message": "3일마다"
+  },
+  "every10080": {
+    "message": "매주"
+  },
+  "every20160": {
+    "message": "2주마다"
+  },
+  "every43200": {
+    "message": "매달"
+  },
+  "everyMinutes": {
+    "message": "$1분마다"
+  },
+  "unfollow": {
+    "message": "팔로우 취소"
+  },
+  "stopWatching": {
+    "message": "모니터링 중지"
+  },
+  "unfollowedTitle": {
+    "message": "팔로우 취소됨: $1"
+  },
+  "unfollowedTitleNoName": {
+    "message": "이 아티스트를 더 이상 팔로우하지 않습니다"
+  },
+  "unwatchedTitle": {
+    "message": "모니터링 중지됨: $1"
+  },
+  "unwatchedTitleNoName": {
+    "message": "이 재생목록을 더 이상 모니터링하지 않습니다"
+  },
+  "unfollowedDetail": {
+    "message": "이미 다운로드한 곡은 라이브러리에 그대로 남습니다."
+  },
+  "followAgain": {
+    "message": "다시 팔로우"
+  },
+  "watchAgain": {
+    "message": "다시 모니터링"
+  },
+  "thisAlbum": {
+    "message": "이 앨범"
+  },
+  "thisSong": {
+    "message": "이 곡"
+  },
+  "thisPlaylist": {
+    "message": "이 재생목록"
+  },
+  "inLibraryTitle": {
+    "message": "이미 라이브러리에 있습니다: $1"
+  },
+  "inLibraryDetail": {
+    "message": "다운로드할 곡이 없습니다."
+  },
+  "downloadingTitle": {
+    "message": "다운로드 중: $1"
+  },
+  "downloadingTitleBy": {
+    "message": "다운로드 중: $1 ($2)"
+  },
+  "downloadedTitle": {
+    "message": "다운로드 완료: $1"
+  },
+  "downloadedTitleBy": {
+    "message": "다운로드 완료: $1 ($2)"
+  },
+  "queuedCount": {
+    "message": "대기열에 추가된 곡: $1"
+  },
+  "ownedCount": {
+    "message": "이미 라이브러리에 있음: $1"
+  },
+  "progressLine": {
+    "message": "완료된 곡: $1/$2"
+  },
+  "progressFailed": {
+    "message": "실패: $1"
+  },
+  "openQueue": {
+    "message": "대기열 열기"
+  },
+  "unreachableTitle": {
+    "message": "Downtify에 연결할 수 없습니다"
+  },
+  "unreachableDetail": {
+    "message": "$1에서 응답이 없습니다. 서버가 켜져 있는지, 주소가 맞는지 확인하세요."
+  },
+  "settings": {
+    "message": "설정"
+  },
+  "gateTitle": {
+    "message": "이 주소에서 다른 서비스가 응답합니다"
+  },
+  "gateDetail": {
+    "message": "Downtify 앞의 프록시(예: Pangolin)가 먼저 자체 로그인을 요구하거나, 주소가 리디렉션됩니다(https 대신 http?). 이 브라우저에서 프록시에 로그인하거나, 설정의 추가 헤더에 액세스 토큰을 입력하세요."
+  },
+  "signedOutTitle": {
+    "message": "먼저 Downtify에 로그인하세요"
+  },
+  "signedOutDetail": {
+    "message": "이 버튼은 이 브라우저의 Downtify 로그인을 사용합니다. 거기서 로그인한 뒤 버튼을 다시 누르세요."
+  },
+  "openDowntify": {
+    "message": "Downtify 열기"
+  },
+  "failedTitle": {
+    "message": "실패했습니다"
+  },
+  "failedNoReason": {
+    "message": "Downtify가 이유를 알려 주지 않았습니다."
+  },
+  "failedStatus": {
+    "message": "Downtify 응답 오류: $1."
+  },
+  "noSongs": {
+    "message": "Downtify가 여기서 곡을 찾지 못했습니다."
+  },
+  "askFollow": {
+    "message": "이 아티스트를 팔로우할까요?"
+  },
+  "askAlbum": {
+    "message": "이 앨범을 다운로드할까요?"
+  },
+  "askTrack": {
+    "message": "이 곡을 다운로드할까요?"
+  },
+  "askPlaylist": {
+    "message": "이 재생목록을 다운로드할까요, 모니터링할까요?"
+  },
+  "askPlaylistDetail": {
+    "message": "“다운로드”는 곡을 한 번만 받습니다. “모니터링”은 곡을 받고, 나중에 추가되는 곡도 받습니다."
+  },
+  "askPlaylistDownload": {
+    "message": "이 재생목록을 다운로드할까요?"
+  },
+  "askPlaylistWatch": {
+    "message": "이 재생목록을 모니터링할까요?"
+  },
+  "doFollow": {
+    "message": "팔로우"
+  },
+  "doDownload": {
+    "message": "다운로드"
+  },
+  "doWatch": {
+    "message": "모니터링"
+  },
+  "notMusicTitle": {
+    "message": "아티스트, 앨범, 곡 또는 재생목록을 여세요"
+  },
+  "notMusicDetail": {
+    "message": "Spotify나 YouTube Music 페이지에서 이 버튼을 누르면 Downtify가 아티스트를 팔로우하거나 앨범, 곡, 재생목록을 다운로드합니다."
+  },
+  "whatItDoes": {
+    "message": "버튼이 하는 일"
+  },
+  "menuSend": {
+    "message": "Downtify로 보내기"
+  },
+  "stateFollowing": {
+    "message": "Downtify가 이 아티스트를 이미 팔로우하고 있습니다"
+  },
+  "stateWatching": {
+    "message": "Downtify가 이 재생목록을 이미 모니터링하고 있습니다"
+  },
+  "stateInLibrary": {
+    "message": "이미 Downtify 라이브러리에 있습니다"
+  },
+  "notSetUpTitle": {
+    "message": "Downtify 주소를 알려 주세요"
+  },
+  "notSetUpDetail": {
+    "message": "Downtify 서버 주소를 한 번만 입력하세요."
+  },
+  "headerNoName": {
+    "message": "헤더에는 이름이 필요합니다."
+  },
+  "headerBadName": {
+    "message": "헤더 이름으로 쓸 수 없음: “$1”. 문자, 숫자, 하이픈만 쓸 수 있습니다."
+  },
+  "headerReserved": {
+    "message": "$1 헤더는 브라우저가 직접 설정하므로 확장 프로그램이 바꿀 수 없습니다."
+  },
+  "headerNoValue": {
+    "message": "$1 헤더에 값을 입력하거나 헤더를 제거하세요."
+  },
+  "headerBadValue": {
+    "message": "$1 헤더의 값에 헤더에 쓸 수 없는 문자가 있습니다."
+  },
+  "headerTwice": {
+    "message": "$1 헤더가 두 번 있습니다."
+  },
+  "optionsTitle": {
+    "message": "Downtify Link"
+  },
+  "helpIntro": {
+    "message": "Spotify(open.spotify.com)나 YouTube Music(music.youtube.com) 페이지가 열려 있을 때 도구 모음에서 이 확장 프로그램의 버튼을 누르세요. 페이지에 따라 동작이 다릅니다:"
+  },
+  "helpArtistWhere": {
+    "message": "아티스트 페이지"
+  },
+  "helpArtistWhat": {
+    "message": "Downtify가 아티스트를 팔로우합니다. 앨범, 싱글, EP를 다운로드하고 새 발매작을 계속 확인합니다. 그런 다음 팝업에서 새 발매작만 받도록 선택하거나, Downtify의 확인 주기를 정하거나, 팔로우를 취소할 수 있습니다. 아티스트는 Downtify의 모니터링에서 볼 수 있습니다."
+  },
+  "helpAlbumWhere": {
+    "message": "앨범 페이지"
+  },
+  "helpAlbumWhat": {
+    "message": "Downtify가 앨범을 다운로드하고, 팝업에 진행 상황이 표시됩니다. 라이브러리에 이미 있는 곡은 건너뜁니다. 다운로드는 Downtify의 대기열에서 볼 수 있습니다."
+  },
+  "helpTrackWhere": {
+    "message": "곡 페이지"
+  },
+  "helpTrackWhat": {
+    "message": "Downtify가 곡을 다운로드합니다. 라이브러리에 이미 있으면 다운로드하지 않습니다."
+  },
+  "helpPlaylistWhere": {
+    "message": "재생목록 페이지"
+  },
+  "helpPlaylistWhat": {
+    "message": "곡을 한 번만 다운로드할지, 아니면 Downtify가 재생목록을 모니터링하면서 나중에 추가되는 곡도 다운로드할지 팝업에서 묻습니다. 위의 “버튼을 눌렀을 때의 동작”에서 둘 중 하나로 정해 둘 수 있습니다."
+  },
+  "helpLinkWhere": {
+    "message": "링크를 오른쪽 클릭"
+  },
+  "helpLinkWhat": {
+    "message": "메뉴의 “Downtify로 보내기”를 누르면 이 두 사이트의 아티스트, 앨범, 곡, 재생목록 링크를 열지 않고도 같은 동작을 합니다."
+  },
+  "helpOtherWhere": {
+    "message": "그 밖의 페이지"
+  },
+  "helpOtherWhat": {
+    "message": "검색 결과, 팟캐스트, 다른 웹사이트 등에서는 아무 일도 일어나지 않고 아무것도 전송되지 않습니다."
+  },
+  "helpPrivacy": {
+    "message": "버튼은 누를 때만 동작합니다. 해당 아티스트, 앨범, 곡 또는 재생목록의 주소를 내 Downtify 서버로만 보내고, 다른 곳에는 아무것도 보내지 않습니다. 위의 버튼 체크 표시 설정을 켠 경우에만, 이 두 사이트의 페이지를 열 때 확장 프로그램이 그 페이지에 대해 내 Downtify 서버에 물어봅니다."
+  },
+  "addressLabel": {
+    "message": "Downtify 주소"
+  },
+  "addressHint": {
+    "message": "이 브라우저에서 Downtify를 열 때 쓰는 주소를 입력하세요. 버튼은 이 브라우저의 Downtify 로그인을 사용하므로 별도의 비밀번호나 키가 없습니다."
+  },
+  "headersHeading": {
+    "message": "추가 요청 헤더(선택 사항)"
+  },
+  "headersHint": {
+    "message": "위 주소로 보내는 모든 요청에만 함께 전송됩니다. 자체 로그인을 요구하는 Downtify 앞의 프록시를 위한 것입니다. Pangolin에서는 Downtify용 공유 링크(Shareable Link)를 만들고 그 액세스 토큰을 여기에 입력하세요. Cloudflare Access에서는 서비스 토큰(Service Token)을 입력하세요. 그 밖의 경우에는 비워 두세요."
+  },
+  "headerNamePlaceholder": {
+    "message": "이름"
+  },
+  "headerNameLabel": {
+    "message": "헤더 이름"
+  },
+  "headerValuePlaceholder": {
+    "message": "값"
+  },
+  "headerValueLabel": {
+    "message": "헤더 값"
+  },
+  "removeHeader": {
+    "message": "제거"
+  },
+  "addHeader": {
+    "message": "헤더 추가"
+  },
+  "presetButton": {
+    "message": "프리셋: $1"
+  },
+  "showValues": {
+    "message": "값 표시"
+  },
+  "save": {
+    "message": "저장"
+  },
+  "saved": {
+    "message": "저장됨"
+  },
+  "notAnAddress": {
+    "message": "올바른 웹 주소가 아닙니다"
+  },
+  "permissionRefused": {
+    "message": "이 권한이 없으면 Downtify에 연결할 수 없습니다"
+  },
+  "connectionHeading": {
+    "message": "연결"
+  },
+  "stateNotSetUp": {
+    "message": "아직 설정되지 않음"
+  },
+  "stateNeedsSave": {
+    "message": "저장을 누르고 이 주소에 대한 접근을 허용하세요."
+  },
+  "stateChecking": {
+    "message": "확인 중…"
+  },
+  "stateNoAnswer": {
+    "message": "$1에서 응답이 없습니다. 서버가 켜져 있나요?"
+  },
+  "stateGate": {
+    "message": "$1에서 다른 서비스가 응답합니다. 먼저 자체 로그인을 요구하는 프록시이거나 리디렉션(https 대신 http?)입니다. 이 브라우저에서 프록시에 로그인하거나, 위의 추가 헤더에 프록시의 액세스 토큰을 입력하세요."
+  },
+  "stateNotDowntify": {
+    "message": "$1에서 응답했지만 Downtify 서버의 응답이 아닙니다."
+  },
+  "stateSignedOut": {
+    "message": "Downtify에 연결되었지만 이 브라우저는 로그인되어 있지 않습니다. Downtify를 열어 로그인한 뒤 다시 확인하세요."
+  },
+  "stateReadyAs": {
+    "message": "준비 완료. 로그인 계정: $1."
+  },
+  "stateReady": {
+    "message": "준비 완료."
+  },
+  "checkAgain": {
+    "message": "다시 확인"
+  },
+  "behaviourHeading": {
+    "message": "버튼을 눌렀을 때의 동작"
+  },
+  "appliesAtOnce": {
+    "message": "여기서 변경한 내용은 바로 적용됩니다."
+  },
+  "prefNewOnly": {
+    "message": "아티스트를 팔로우할 때 새 발매작만 받기"
+  },
+  "prefNewOnlyHint": {
+    "message": "아티스트가 지금까지 발매한 작품은 건너뜁니다. 팝업에서 아티스트마다 바꿀 수 있습니다."
+  },
+  "prefInterval": {
+    "message": "팔로우한 아티스트와 모니터링 중인 재생목록 확인 주기"
+  },
+  "prefPlaylist": {
+    "message": "재생목록 페이지에서"
+  },
+  "prefPlaylistAsk": {
+    "message": "매번 묻기"
+  },
+  "prefPlaylistDownload": {
+    "message": "곡을 한 번만 다운로드"
+  },
+  "prefPlaylistWatch": {
+    "message": "모니터링: 지금 다운로드하고 나중에 추가되는 곡도 다운로드"
+  },
+  "prefConfirm": {
+    "message": "버튼이 동작하기 전에 묻기"
+  },
+  "prefConfirmHint": {
+    "message": "팝업이 무엇을 할지 먼저 알려 주고, 버튼을 누를 때까지 기다립니다."
+  },
+  "prefState": {
+    "message": "Downtify에 이미 있는 페이지에서는 버튼에 체크 표시하기"
+  },
+  "prefStateHint": {
+    "message": "팔로우 중인 아티스트, 모니터링 중인 재생목록, 라이브러리에 있는 앨범이나 곡의 페이지에서는 버튼에 체크 표시가 붙습니다. 이를 위해 확장 프로그램은 Spotify와 YouTube Music에서 이런 페이지를 열 때마다 내 Downtify 서버에 물어보므로, 브라우저가 이 두 사이트를 볼 수 있게 허용할지 묻습니다."
+  },
+  "prefStateRefused": {
+    "message": "이 두 사이트에 접근할 수 없으면 버튼에 체크 표시를 할 수 없습니다."
+  },
+  "shortcutHeading": {
+    "message": "키보드 단축키"
+  },
+  "shortcutCurrent": {
+    "message": "$1 키를 누르면 버튼을 누른 것과 똑같이 동작합니다."
+  },
+  "shortcutNone": {
+    "message": "버튼에 지정된 단축키가 없습니다."
+  },
+  "shortcutChange": {
+    "message": "단축키 변경"
+  },
+  "shortcutWhere": {
+    "message": "이 단축키는 브라우저가 다른 확장 프로그램 단축키와 함께 관리합니다. 브라우저의 확장 프로그램 페이지에서 찾아보세요."
+  },
+  "appearanceHeading": {
+    "message": "화면 테마"
+  },
+  "languageLabel": {
+    "message": "언어"
+  },
+  "languageAuto": {
+    "message": "브라우저 언어"
+  },
+  "themeLabel": {
+    "message": "테마"
+  },
+  "themeAuto": {
+    "message": "브라우저 또는 시스템 기본값"
+  },
+  "themeLight": {
+    "message": "라이트"
+  },
+  "themeDark": {
+    "message": "다크"
+  },
+  "aboutLine": {
+    "message": "Downtify Link $1. 셀프 호스팅 음악 다운로더 Downtify와 함께 쓰는 확장 프로그램입니다."
+  },
+  "aboutLink": {
+    "message": "GitHub의 Downtify"
+  }
+}

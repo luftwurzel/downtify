@@ -138,6 +138,7 @@ export const NAV = [
         title: 'Spotify companion',
         page: 'features/spotify-companion.md',
       },
+      { title: 'Downtify Link', page: 'features/downtify-link.md' },
     ],
   },
   {

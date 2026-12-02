@@ -1,0 +1,503 @@
+{
+  "langCode": {
+    "message": "zh-CN"
+  },
+  "extName": {
+    "message": "Downtify Link"
+  },
+  "extDescription": {
+    "message": "在 Spotify 或 YouTube Music 页面上点击，Downtify 就会关注艺人，或下载专辑、歌曲或播放列表。"
+  },
+  "actionTitle": {
+    "message": "Downtify：关注或下载此页面上的内容"
+  },
+  "popupWait": {
+    "message": "请稍候…"
+  },
+  "workingArtist": {
+    "message": "正在关注这位艺人…"
+  },
+  "workingAlbum": {
+    "message": "正在将这张专辑发送到 Downtify…"
+  },
+  "workingTrack": {
+    "message": "正在将这首歌曲发送到 Downtify…"
+  },
+  "workingPlaylist": {
+    "message": "正在将这个播放列表发送到 Downtify…"
+  },
+  "workingWatch": {
+    "message": "正在让 Downtify 监控这个播放列表…"
+  },
+  "followedTitle": {
+    "message": "已关注 $1"
+  },
+  "followedTitleNoName": {
+    "message": "已关注这位艺人"
+  },
+  "followedDetail": {
+    "message": "Downtify 正在检查其发行作品。"
+  },
+  "openWatches": {
+    "message": "打开监控"
+  },
+  "alreadyFollowingTitle": {
+    "message": "已经关注了这位艺人"
+  },
+  "alreadyFollowingName": {
+    "message": "已经关注了 $1"
+  },
+  "alreadyFollowingDetail": {
+    "message": "Downtify 已在监控这位艺人。"
+  },
+  "watchingTitle": {
+    "message": "正在监控 $1"
+  },
+  "watchingTitleNoName": {
+    "message": "正在监控这个播放列表"
+  },
+  "watchingDetail": {
+    "message": "Downtify 现在就会下载其中的歌曲，以后新增的歌曲也会下载。"
+  },
+  "alreadyWatchingTitle": {
+    "message": "已经在监控这个播放列表"
+  },
+  "alreadyWatchingName": {
+    "message": "已经在监控 $1"
+  },
+  "alreadyWatchingDetail": {
+    "message": "Downtify 已在让它保持最新状态。"
+  },
+  "optionNewOnly": {
+    "message": "仅新发行作品"
+  },
+  "optionInterval": {
+    "message": "检查间隔"
+  },
+  "every15": {
+    "message": "每 15 分钟"
+  },
+  "every30": {
+    "message": "每 30 分钟"
+  },
+  "every60": {
+    "message": "每小时"
+  },
+  "every180": {
+    "message": "每 3 小时"
+  },
+  "every360": {
+    "message": "每 6 小时"
+  },
+  "every720": {
+    "message": "每 12 小时"
+  },
+  "every1440": {
+    "message": "每天"
+  },
+  "every4320": {
+    "message": "每 3 天"
+  },
+  "every10080": {
+    "message": "每周"
+  },
+  "every20160": {
+    "message": "每 2 周"
+  },
+  "every43200": {
+    "message": "每月"
+  },
+  "everyMinutes": {
+    "message": "每 $1 分钟"
+  },
+  "unfollow": {
+    "message": "取消关注"
+  },
+  "stopWatching": {
+    "message": "停止监控"
+  },
+  "unfollowedTitle": {
+    "message": "已取消关注 $1"
+  },
+  "unfollowedTitleNoName": {
+    "message": "已取消关注这位艺人"
+  },
+  "unwatchedTitle": {
+    "message": "已停止监控 $1"
+  },
+  "unwatchedTitleNoName": {
+    "message": "已停止监控这个播放列表"
+  },
+  "unfollowedDetail": {
+    "message": "已下载的内容会保留在你的音乐库中。"
+  },
+  "followAgain": {
+    "message": "重新关注"
+  },
+  "watchAgain": {
+    "message": "重新监控"
+  },
+  "thisAlbum": {
+    "message": "这张专辑"
+  },
+  "thisSong": {
+    "message": "这首歌曲"
+  },
+  "thisPlaylist": {
+    "message": "这个播放列表"
+  },
+  "inLibraryTitle": {
+    "message": "$1 已在你的音乐库中"
+  },
+  "inLibraryDetail": {
+    "message": "没有需要下载的内容。"
+  },
+  "downloadingTitle": {
+    "message": "正在下载 $1"
+  },
+  "downloadingTitleBy": {
+    "message": "正在下载 $2 的 $1"
+  },
+  "downloadedTitle": {
+    "message": "已下载 $1"
+  },
+  "downloadedTitleBy": {
+    "message": "已下载 $2 的 $1"
+  },
+  "queuedCount": {
+    "message": "已加入队列的歌曲：$1"
+  },
+  "ownedCount": {
+    "message": "已在音乐库中：$1"
+  },
+  "progressLine": {
+    "message": "已完成的歌曲：$1 / $2"
+  },
+  "progressFailed": {
+    "message": "失败：$1"
+  },
+  "openQueue": {
+    "message": "打开队列"
+  },
+  "unreachableTitle": {
+    "message": "无法连接 Downtify"
+  },
+  "unreachableDetail": {
+    "message": "$1 没有响应。服务器是否已开启，地址是否正确？"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "gateTitle": {
+    "message": "此地址上响应的不是 Downtify"
+  },
+  "gateDetail": {
+    "message": "Downtify 前面的代理（例如 Pangolin）要求先登录它自己的账号，或者该地址发生了重定向（用了 http 而不是 https？）。请在此浏览器中登录该代理，或在设置中把访问令牌填为额外请求头。"
+  },
+  "signedOutTitle": {
+    "message": "请先登录 Downtify"
+  },
+  "signedOutDetail": {
+    "message": "此按钮使用你在此浏览器中的 Downtify 登录状态。请在那里登录，然后再次点击按钮。"
+  },
+  "openDowntify": {
+    "message": "打开 Downtify"
+  },
+  "failedTitle": {
+    "message": "操作失败"
+  },
+  "failedNoReason": {
+    "message": "Downtify 未说明原因。"
+  },
+  "failedStatus": {
+    "message": "Downtify 返回了错误 $1。"
+  },
+  "noSongs": {
+    "message": "Downtify 没有在其中找到任何歌曲。"
+  },
+  "askFollow": {
+    "message": "关注这位艺人？"
+  },
+  "askAlbum": {
+    "message": "下载这张专辑？"
+  },
+  "askTrack": {
+    "message": "下载这首歌曲？"
+  },
+  "askPlaylist": {
+    "message": "下载还是监控这个播放列表？"
+  },
+  "askPlaylistDetail": {
+    "message": "“下载”只获取一次其中的歌曲。“监控”同样会获取这些歌曲，之后还会获取新增的歌曲。"
+  },
+  "askPlaylistDownload": {
+    "message": "下载这个播放列表？"
+  },
+  "askPlaylistWatch": {
+    "message": "监控这个播放列表？"
+  },
+  "doFollow": {
+    "message": "关注"
+  },
+  "doDownload": {
+    "message": "下载"
+  },
+  "doWatch": {
+    "message": "监控"
+  },
+  "notMusicTitle": {
+    "message": "请打开艺人、专辑、歌曲或播放列表页面"
+  },
+  "notMusicDetail": {
+    "message": "在 Spotify 或 YouTube Music 的页面上，此按钮会让 Downtify 关注艺人，或下载专辑、歌曲或播放列表。"
+  },
+  "whatItDoes": {
+    "message": "按钮的作用"
+  },
+  "menuSend": {
+    "message": "发送到 Downtify"
+  },
+  "stateFollowing": {
+    "message": "Downtify 已关注这位艺人"
+  },
+  "stateWatching": {
+    "message": "Downtify 已在监控这个播放列表"
+  },
+  "stateInLibrary": {
+    "message": "已在你的 Downtify 音乐库中"
+  },
+  "notSetUpTitle": {
+    "message": "告诉我 Downtify 在哪里"
+  },
+  "notSetUpDetail": {
+    "message": "输入你的 Downtify 服务器地址，只需一次。"
+  },
+  "headerNoName": {
+    "message": "请求头需要名称。"
+  },
+  "headerBadName": {
+    "message": "“$1”不是有效的请求头名称：只能包含字母、数字和连字符。"
+  },
+  "headerReserved": {
+    "message": "$1 由浏览器自行设置，扩展无法更改。"
+  },
+  "headerNoValue": {
+    "message": "请为 $1 填写值，或将其移除。"
+  },
+  "headerBadValue": {
+    "message": "$1 的值包含请求头不允许的字符。"
+  },
+  "headerTwice": {
+    "message": "$1 出现了两次。"
+  },
+  "optionsTitle": {
+    "message": "Downtify Link"
+  },
+  "helpIntro": {
+    "message": "打开 Spotify（open.spotify.com）或 YouTube Music（music.youtube.com）的页面时，点击工具栏中此扩展的按钮。具体效果取决于页面："
+  },
+  "helpArtistWhere": {
+    "message": "在艺人页面"
+  },
+  "helpArtistWhat": {
+    "message": "Downtify 会关注该艺人：下载其专辑、单曲和 EP，并持续查找新发行作品。之后你可以在弹出窗口中选择“仅新发行作品”、设置 Downtify 的检查间隔，或取消关注。你可以在 Downtify 的“监控”中找到该艺人。"
+  },
+  "helpAlbumWhere": {
+    "message": "在专辑页面"
+  },
+  "helpAlbumWhat": {
+    "message": "Downtify 会下载该专辑，弹出窗口会显示下载进度。音乐库中已有的歌曲会被跳过。你可以在 Downtify 的“队列”中找到这次下载。"
+  },
+  "helpTrackWhere": {
+    "message": "在歌曲页面"
+  },
+  "helpTrackWhat": {
+    "message": "Downtify 会下载该歌曲，除非你的音乐库中已有这首歌。"
+  },
+  "helpPlaylistWhere": {
+    "message": "在播放列表页面"
+  },
+  "helpPlaylistWhat": {
+    "message": "弹出窗口会询问：是只下载一次其中的歌曲，还是让 Downtify 监控该播放列表，把以后新增的歌曲也下载下来。你可以在上方的“点击时的操作”中固定选择其中一种。"
+  },
+  "helpLinkWhere": {
+    "message": "在链接上点击右键"
+  },
+  "helpLinkWhat": {
+    "message": "菜单中的“发送到 Downtify”会对这两个网站上指向艺人、专辑、歌曲或播放列表的链接执行同样的操作，无需打开链接。"
+  },
+  "helpOtherWhere": {
+    "message": "在其他页面"
+  },
+  "helpOtherWhat": {
+    "message": "不会执行任何操作，也不会发送任何内容：无论是搜索、播客还是其他任何网站。"
+  },
+  "helpPrivacy": {
+    "message": "只有在你点击时，按钮才会工作。它只把该艺人、专辑、歌曲或播放列表的地址发送到你的 Downtify 服务器，不会发送给其他任何人。只有当你在上方开启按钮标记时，扩展才会在你打开这两个网站的页面时，向你的 Downtify 服务器查询这些页面。"
+  },
+  "addressLabel": {
+    "message": "Downtify 地址"
+  },
+  "addressHint": {
+    "message": "使用你在此浏览器中打开 Downtify 的地址。按钮使用你在此浏览器中的 Downtify 登录状态，因此没有单独的密码或密钥。"
+  },
+  "headersHeading": {
+    "message": "额外请求头（可选）"
+  },
+  "headersHint": {
+    "message": "随每个发往上述地址的请求一起发送，不会发往其他地方。用于 Downtify 前面需要单独登录的代理：使用 Pangolin 时，为 Downtify 创建一个可分享链接（Shareable Link），并在此填写其访问令牌；使用 Cloudflare Access 时，填写服务令牌（Service Token）。其他情况请留空。"
+  },
+  "headerNamePlaceholder": {
+    "message": "名称"
+  },
+  "headerNameLabel": {
+    "message": "请求头名称"
+  },
+  "headerValuePlaceholder": {
+    "message": "值"
+  },
+  "headerValueLabel": {
+    "message": "请求头值"
+  },
+  "removeHeader": {
+    "message": "移除"
+  },
+  "addHeader": {
+    "message": "添加请求头"
+  },
+  "presetButton": {
+    "message": "预设：$1"
+  },
+  "showValues": {
+    "message": "显示值"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "saved": {
+    "message": "已保存"
+  },
+  "notAnAddress": {
+    "message": "这不是有效的网址"
+  },
+  "permissionRefused": {
+    "message": "没有该权限，按钮就无法连接 Downtify"
+  },
+  "connectionHeading": {
+    "message": "连接"
+  },
+  "stateNotSetUp": {
+    "message": "尚未设置"
+  },
+  "stateNeedsSave": {
+    "message": "请点击“保存”，并允许访问此地址。"
+  },
+  "stateChecking": {
+    "message": "正在检查…"
+  },
+  "stateNoAnswer": {
+    "message": "$1 没有响应。服务器是否已开启？"
+  },
+  "stateGate": {
+    "message": "$1 上响应的是其他服务：可能是需要先单独登录的代理，也可能是重定向（用了 http 而不是 https？）。请在此浏览器中登录该代理，或在上方把它的访问令牌填为额外请求头。"
+  },
+  "stateNotDowntify": {
+    "message": "$1 有响应，但不像 Downtify 服务器。"
+  },
+  "stateSignedOut": {
+    "message": "可以访问 Downtify，但此浏览器尚未登录。请打开 Downtify 登录，然后重新检查。"
+  },
+  "stateReadyAs": {
+    "message": "已就绪，当前登录用户：$1。"
+  },
+  "stateReady": {
+    "message": "已就绪。"
+  },
+  "checkAgain": {
+    "message": "重新检查"
+  },
+  "behaviourHeading": {
+    "message": "点击时的操作"
+  },
+  "appliesAtOnce": {
+    "message": "此处的更改会立即生效。"
+  },
+  "prefNewOnly": {
+    "message": "关注艺人时仅下载新发行作品"
+  },
+  "prefNewOnlyHint": {
+    "message": "跳过艺人此前已发行的作品。你可以在弹出窗口中为每位艺人单独更改。"
+  },
+  "prefInterval": {
+    "message": "已关注艺人和已监控播放列表的检查间隔"
+  },
+  "prefPlaylist": {
+    "message": "在播放列表页面"
+  },
+  "prefPlaylistAsk": {
+    "message": "每次询问"
+  },
+  "prefPlaylistDownload": {
+    "message": "只下载一次其中的歌曲"
+  },
+  "prefPlaylistWatch": {
+    "message": "监控：立即下载，以后新增的歌曲也下载"
+  },
+  "prefConfirm": {
+    "message": "按钮执行操作前先询问"
+  },
+  "prefConfirmHint": {
+    "message": "弹出窗口会先说明即将执行的操作，然后等待你点击。"
+  },
+  "prefState": {
+    "message": "在 Downtify 已有的页面上标记按钮"
+  },
+  "prefStateHint": {
+    "message": "对于你已关注的艺人、已监控的播放列表，以及已在音乐库中的专辑或歌曲，按钮上会显示对勾。为此，每当你打开 Spotify 和 YouTube Music 的这类页面时，扩展都会向你的 Downtify 服务器查询，因此浏览器会请求你允许扩展访问这两个网站。"
+  },
+  "prefStateRefused": {
+    "message": "没有这两个网站的访问权限，就无法标记按钮。"
+  },
+  "shortcutHeading": {
+    "message": "键盘快捷键"
+  },
+  "shortcutCurrent": {
+    "message": "按 $1 的效果与点击按钮相同。"
+  },
+  "shortcutNone": {
+    "message": "尚未为按钮设置快捷键。"
+  },
+  "shortcutChange": {
+    "message": "更改快捷键"
+  },
+  "shortcutWhere": {
+    "message": "浏览器把它和其他扩展的快捷键放在一起管理：请在浏览器的扩展页面中查找。"
+  },
+  "appearanceHeading": {
+    "message": "外观"
+  },
+  "languageLabel": {
+    "message": "语言"
+  },
+  "languageAuto": {
+    "message": "浏览器语言"
+  },
+  "themeLabel": {
+    "message": "主题"
+  },
+  "themeAuto": {
+    "message": "跟随浏览器或系统"
+  },
+  "themeLight": {
+    "message": "浅色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "aboutLine": {
+    "message": "Downtify Link $1，自托管音乐下载器 Downtify 的配套扩展。"
+  },
+  "aboutLink": {
+    "message": "GitHub 上的 Downtify"
+  }
+}

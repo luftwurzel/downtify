@@ -1,0 +1,503 @@
+{
+  "langCode": {
+    "message": "tr"
+  },
+  "extName": {
+    "message": "Downtify Link"
+  },
+  "extDescription": {
+    "message": "Spotify veya YouTube Music sayfasında tıklayın: Downtify sanatçıyı takip eder ya da albümü, parçayı veya çalma listesini indirir."
+  },
+  "actionTitle": {
+    "message": "Downtify: bu sayfadakini takip et veya indir"
+  },
+  "popupWait": {
+    "message": "Bir saniye…"
+  },
+  "workingArtist": {
+    "message": "Sanatçı takip ediliyor…"
+  },
+  "workingAlbum": {
+    "message": "Albüm Downtify’a gönderiliyor…"
+  },
+  "workingTrack": {
+    "message": "Parça Downtify’a gönderiliyor…"
+  },
+  "workingPlaylist": {
+    "message": "Çalma listesi Downtify’a gönderiliyor…"
+  },
+  "workingWatch": {
+    "message": "Çalma listesi izlemeye alınıyor…"
+  },
+  "followedTitle": {
+    "message": "Takip ediliyor: $1"
+  },
+  "followedTitleNoName": {
+    "message": "Bu sanatçı takip ediliyor"
+  },
+  "followedDetail": {
+    "message": "Downtify şimdi sanatçının yayınlarını kontrol ediyor."
+  },
+  "openWatches": {
+    "message": "İzleyici’yi aç"
+  },
+  "alreadyFollowingTitle": {
+    "message": "Bu sanatçı zaten takip ediliyor"
+  },
+  "alreadyFollowingName": {
+    "message": "Zaten takip ediliyor: $1"
+  },
+  "alreadyFollowingDetail": {
+    "message": "Downtify onu zaten izliyor."
+  },
+  "watchingTitle": {
+    "message": "İzleniyor: $1"
+  },
+  "watchingTitleNoName": {
+    "message": "Bu çalma listesi izleniyor"
+  },
+  "watchingDetail": {
+    "message": "Downtify şimdi parçalarını indiriyor, sonradan eklenenleri de indirecek."
+  },
+  "alreadyWatchingTitle": {
+    "message": "Bu çalma listesi zaten izleniyor"
+  },
+  "alreadyWatchingName": {
+    "message": "Zaten izleniyor: $1"
+  },
+  "alreadyWatchingDetail": {
+    "message": "Downtify onu zaten güncel tutuyor."
+  },
+  "optionNewOnly": {
+    "message": "Yalnızca yeni yayınlar"
+  },
+  "optionInterval": {
+    "message": "Kontrol sıklığı"
+  },
+  "every15": {
+    "message": "Her 15 dakikada"
+  },
+  "every30": {
+    "message": "Her 30 dakikada"
+  },
+  "every60": {
+    "message": "Her saat"
+  },
+  "every180": {
+    "message": "Her 3 saatte"
+  },
+  "every360": {
+    "message": "Her 6 saatte"
+  },
+  "every720": {
+    "message": "Her 12 saatte"
+  },
+  "every1440": {
+    "message": "Her gün"
+  },
+  "every4320": {
+    "message": "Her 3 günde"
+  },
+  "every10080": {
+    "message": "Her hafta"
+  },
+  "every20160": {
+    "message": "Her 2 haftada"
+  },
+  "every43200": {
+    "message": "Her ay"
+  },
+  "everyMinutes": {
+    "message": "Her $1 dakikada"
+  },
+  "unfollow": {
+    "message": "Takibi bırak"
+  },
+  "stopWatching": {
+    "message": "İzlemeyi bırak"
+  },
+  "unfollowedTitle": {
+    "message": "Artık takip edilmiyor: $1"
+  },
+  "unfollowedTitleNoName": {
+    "message": "Bu sanatçı artık takip edilmiyor"
+  },
+  "unwatchedTitle": {
+    "message": "Artık izlenmiyor: $1"
+  },
+  "unwatchedTitleNoName": {
+    "message": "Bu çalma listesi artık izlenmiyor"
+  },
+  "unfollowedDetail": {
+    "message": "İndirilenler kitaplığınızda kalır."
+  },
+  "followAgain": {
+    "message": "Yeniden takip et"
+  },
+  "watchAgain": {
+    "message": "Yeniden izle"
+  },
+  "thisAlbum": {
+    "message": "Bu albüm"
+  },
+  "thisSong": {
+    "message": "Bu parça"
+  },
+  "thisPlaylist": {
+    "message": "Bu çalma listesi"
+  },
+  "inLibraryTitle": {
+    "message": "$1 zaten kitaplığınızda"
+  },
+  "inLibraryDetail": {
+    "message": "İndirilecek bir şey yok."
+  },
+  "downloadingTitle": {
+    "message": "İndiriliyor: $1"
+  },
+  "downloadingTitleBy": {
+    "message": "İndiriliyor: $2 – $1"
+  },
+  "downloadedTitle": {
+    "message": "İndirildi: $1"
+  },
+  "downloadedTitleBy": {
+    "message": "İndirildi: $2 – $1"
+  },
+  "queuedCount": {
+    "message": "Kuyruğa alınan parça: $1"
+  },
+  "ownedCount": {
+    "message": "Zaten kitaplığınızda: $1"
+  },
+  "progressLine": {
+    "message": "Tamamlanan parça: $1/$2"
+  },
+  "progressFailed": {
+    "message": "Başarısız: $1"
+  },
+  "openQueue": {
+    "message": "Kuyruğu aç"
+  },
+  "unreachableTitle": {
+    "message": "Downtify’a ulaşılamıyor"
+  },
+  "unreachableDetail": {
+    "message": "$1 yanıt vermiyor. Sunucu açık mı, adres doğru mu?"
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "gateTitle": {
+    "message": "Bu adreste başka bir şey yanıt veriyor"
+  },
+  "gateDetail": {
+    "message": "Downtify’ın önündeki bir proxy (örneğin Pangolin) önce kendi girişini istiyor ya da adres yönlendiriyor (https yerine http mi?). Bu tarayıcıda proxy’ye giriş yapın veya ayarlarda erişim token’ını ek başlık olarak girin."
+  },
+  "signedOutTitle": {
+    "message": "Önce Downtify’a giriş yapın"
+  },
+  "signedOutDetail": {
+    "message": "Bu düğme, bu tarayıcıdaki Downtify oturumunuzu kullanır. Orada giriş yapın, sonra düğmeye yeniden tıklayın."
+  },
+  "openDowntify": {
+    "message": "Downtify’ı aç"
+  },
+  "failedTitle": {
+    "message": "Bu işe yaramadı"
+  },
+  "failedNoReason": {
+    "message": "Downtify bir neden belirtmedi."
+  },
+  "failedStatus": {
+    "message": "Downtify $1 hatasıyla yanıt verdi."
+  },
+  "noSongs": {
+    "message": "Downtify orada parça bulamadı."
+  },
+  "askFollow": {
+    "message": "Bu sanatçı takip edilsin mi?"
+  },
+  "askAlbum": {
+    "message": "Bu albüm indirilsin mi?"
+  },
+  "askTrack": {
+    "message": "Bu parça indirilsin mi?"
+  },
+  "askPlaylist": {
+    "message": "Bu çalma listesi indirilsin mi, izlensin mi?"
+  },
+  "askPlaylistDetail": {
+    "message": "“İndir” parçalarını bir kez indirir. “İzle” de aynısını yapar, ayrıca sonradan eklenenleri de indirir."
+  },
+  "askPlaylistDownload": {
+    "message": "Bu çalma listesi indirilsin mi?"
+  },
+  "askPlaylistWatch": {
+    "message": "Bu çalma listesi izlensin mi?"
+  },
+  "doFollow": {
+    "message": "Takip et"
+  },
+  "doDownload": {
+    "message": "İndir"
+  },
+  "doWatch": {
+    "message": "İzle"
+  },
+  "notMusicTitle": {
+    "message": "Bir sanatçı, albüm, parça veya çalma listesi açın"
+  },
+  "notMusicDetail": {
+    "message": "Spotify veya YouTube Music sayfalarında bu düğme, Downtify’ın sanatçıyı takip etmesini ya da albümü, parçayı veya çalma listesini indirmesini sağlar."
+  },
+  "whatItDoes": {
+    "message": "Düğme ne yapar"
+  },
+  "menuSend": {
+    "message": "Downtify’a gönder"
+  },
+  "stateFollowing": {
+    "message": "Downtify bu sanatçıyı zaten takip ediyor"
+  },
+  "stateWatching": {
+    "message": "Downtify bu çalma listesini zaten izliyor"
+  },
+  "stateInLibrary": {
+    "message": "Zaten Downtify kitaplığınızda"
+  },
+  "notSetUpTitle": {
+    "message": "Downtify nerede?"
+  },
+  "notSetUpDetail": {
+    "message": "Downtify sunucunuzun adresini bir kez girin."
+  },
+  "headerNoName": {
+    "message": "Bir başlığın adı olmalı."
+  },
+  "headerBadName": {
+    "message": "“$1” bir başlık adı değil: yalnızca harf, rakam ve kısa çizgi kullanılabilir."
+  },
+  "headerReserved": {
+    "message": "$1 tarayıcının kendisi tarafından ayarlanır; bir eklenti bunu değiştiremez."
+  },
+  "headerNoValue": {
+    "message": "$1 için bir değer girin veya satırı kaldırın."
+  },
+  "headerBadValue": {
+    "message": "$1 değeri, bir başlıkta kullanılamayan karakterler içeriyor."
+  },
+  "headerTwice": {
+    "message": "$1 iki kez var."
+  },
+  "optionsTitle": {
+    "message": "Downtify Link"
+  },
+  "helpIntro": {
+    "message": "Spotify (open.spotify.com) veya YouTube Music (music.youtube.com) sayfası açıkken araç çubuğunda bu eklentinin düğmesine tıklayın. Ne olacağı sayfaya bağlıdır:"
+  },
+  "helpArtistWhere": {
+    "message": "Bir sanatçının sayfasında"
+  },
+  "helpArtistWhat": {
+    "message": "Downtify sanatçıyı takip eder: albümlerini, single’larını ve EP’lerini indirir ve yeni yayınlara bakmayı sürdürür. Ardından açılır pencerede yalnızca yeni yayınları seçebilir, Downtify’ın ne sıklıkla kontrol edeceğini ayarlayabilir veya takibi bırakabilirsiniz. Sanatçıyı Downtify’da “İzleyici” sayfasında bulursunuz."
+  },
+  "helpAlbumWhere": {
+    "message": "Bir albümün sayfasında"
+  },
+  "helpAlbumWhat": {
+    "message": "Downtify albümü indirir, açılır pencere de indirmenin ne kadar ilerlediğini gösterir. Kitaplığınızda zaten olan parçalar atlanır. İndirmeyi Downtify’da “Kuyruk” sayfasında bulursunuz."
+  },
+  "helpTrackWhere": {
+    "message": "Bir parçanın sayfasında"
+  },
+  "helpTrackWhat": {
+    "message": "Downtify parçayı indirir; kitaplığınızda zaten varsa indirmez."
+  },
+  "helpPlaylistWhere": {
+    "message": "Bir çalma listesinin sayfasında"
+  },
+  "helpPlaylistWhat": {
+    "message": "Açılır pencere sorar: parçaları bir kez mi indirilsin, yoksa Downtify çalma listesini izleyip sonradan eklenenleri de mi indirsin? Yukarıdaki “Tıklayınca ne olur” bölümünde ikisinden birini kalıcı olarak seçebilirsiniz."
+  },
+  "helpLinkWhere": {
+    "message": "Bir bağlantıda, sağ tıklayarak"
+  },
+  "helpLinkWhat": {
+    "message": "Menüdeki “Downtify’a gönder”, bu iki sitedeki bir sanatçının, albümün, parçanın veya çalma listesinin bağlantısı için aynısını yapar; bağlantıyı açmanız gerekmez."
+  },
+  "helpOtherWhere": {
+    "message": "Diğer tüm sayfalarda"
+  },
+  "helpOtherWhat": {
+    "message": "Hiçbir şey olmaz ve hiçbir şey gönderilmez: bir arama, bir podcast ya da başka herhangi bir web sitesi."
+  },
+  "helpPrivacy": {
+    "message": "Düğme yalnızca ona tıkladığınızda çalışır; o sanatçının, albümün, parçanın veya çalma listesinin adresini Downtify sunucunuza gönderir, başka hiç kimseye göndermez. Eklenti, yalnızca yukarıda düğmenin işaretlenmesini açarsanız, bu iki sitenin sayfalarını siz açtıkça Downtify sunucunuza sorar."
+  },
+  "addressLabel": {
+    "message": "Downtify adresi"
+  },
+  "addressHint": {
+    "message": "Downtify’ı bu tarayıcıda hangi adresle açıyorsanız onu kullanın. Düğme bu tarayıcıdaki Downtify oturumunuzla çalışır; bu yüzden kendine ait bir parolası veya anahtarı yoktur."
+  },
+  "headersHeading": {
+    "message": "Ek istek başlıkları (isteğe bağlı)"
+  },
+  "headersHint": {
+    "message": "Yukarıdaki adrese giden her istekle gönderilir, başka hiçbir yere gönderilmez. Downtify’ın önünde kendi girişini isteyen bir proxy içindir: Pangolin’de Downtify için paylaşılabilir bir bağlantı (shareable link) oluşturun ve erişim token’ını buraya girin; Cloudflare Access’te ise bir hizmet token’ı (service token) girin. Aksi halde boş bırakın."
+  },
+  "headerNamePlaceholder": {
+    "message": "Ad"
+  },
+  "headerNameLabel": {
+    "message": "Başlık adı"
+  },
+  "headerValuePlaceholder": {
+    "message": "Değer"
+  },
+  "headerValueLabel": {
+    "message": "Başlık değeri"
+  },
+  "removeHeader": {
+    "message": "Kaldır"
+  },
+  "addHeader": {
+    "message": "Başlık ekle"
+  },
+  "presetButton": {
+    "message": "Hazır ayar: $1"
+  },
+  "showValues": {
+    "message": "Değerleri göster"
+  },
+  "save": {
+    "message": "Kaydet"
+  },
+  "saved": {
+    "message": "Kaydedildi"
+  },
+  "notAnAddress": {
+    "message": "Bu bir web adresi değil"
+  },
+  "permissionRefused": {
+    "message": "Bu izin olmadan düğme Downtify’a ulaşamaz"
+  },
+  "connectionHeading": {
+    "message": "Bağlantı"
+  },
+  "stateNotSetUp": {
+    "message": "Henüz ayarlanmadı"
+  },
+  "stateNeedsSave": {
+    "message": "“Kaydet” düğmesine tıklayın ve bu adrese erişime izin verin."
+  },
+  "stateChecking": {
+    "message": "Kontrol ediliyor…"
+  },
+  "stateNoAnswer": {
+    "message": "$1 yanıt vermiyor. Sunucu açık mı?"
+  },
+  "stateGate": {
+    "message": "$1 adresinde başka bir şey yanıt veriyor: önce kendi girişini isteyen bir proxy ya da bir yönlendirme (https yerine http mi?). Bu tarayıcıda proxy’ye giriş yapın veya erişim token’ını yukarıda ek başlık olarak ekleyin."
+  },
+  "stateNotDowntify": {
+    "message": "$1 yanıt veriyor, ama bir Downtify sunucusu gibi değil."
+  },
+  "stateSignedOut": {
+    "message": "Downtify erişilebilir, ama bu tarayıcıda oturum açılmamış. Downtify’ı açın, giriş yapın, sonra yeniden kontrol edin."
+  },
+  "stateReadyAs": {
+    "message": "Hazır. Giriş yapılan hesap: $1."
+  },
+  "stateReady": {
+    "message": "Hazır."
+  },
+  "checkAgain": {
+    "message": "Yeniden kontrol et"
+  },
+  "behaviourHeading": {
+    "message": "Tıklayınca ne olur"
+  },
+  "appliesAtOnce": {
+    "message": "Buradaki değişiklikler hemen uygulanır."
+  },
+  "prefNewOnly": {
+    "message": "Sanatçıları yalnızca yeni yayınlar için takip et"
+  },
+  "prefNewOnlyHint": {
+    "message": "Sanatçının şimdiye kadar yayınladıkları atlanır. Bunu açılır pencerede her sanatçı için ayrı ayrı değiştirebilirsiniz."
+  },
+  "prefInterval": {
+    "message": "Takip edilen sanatçılar ve izlenen çalma listeleri için kontrol sıklığı"
+  },
+  "prefPlaylist": {
+    "message": "Bir çalma listesinin sayfasında"
+  },
+  "prefPlaylistAsk": {
+    "message": "Her seferinde sor"
+  },
+  "prefPlaylistDownload": {
+    "message": "Parçalarını bir kez indir"
+  },
+  "prefPlaylistWatch": {
+    "message": "İzle: şimdi indir, sonradan eklenenleri de indir"
+  },
+  "prefConfirm": {
+    "message": "Düğme bir şey yapmadan önce sor"
+  },
+  "prefConfirmHint": {
+    "message": "Açılır pencere o zaman ne yapacağını söyler ve tıklamanızı bekler."
+  },
+  "prefState": {
+    "message": "Downtify’da zaten olan sayfalarda düğmeyi işaretle"
+  },
+  "prefStateHint": {
+    "message": "Takip ettiğiniz bir sanatçıda, izlediğiniz bir çalma listesinde ve kitaplığınızda bulunan bir albümde veya parçada düğmede bir onay işareti görünür. Bunun için eklenti, açtığınız bu tür her Spotify ve YouTube Music sayfasını Downtify sunucunuza sorar; bu yüzden tarayıcı, eklentinin bu iki siteyi görmesine izin vermenizi isteyecektir."
+  },
+  "prefStateRefused": {
+    "message": "Bu iki siteye erişim olmadan düğme işaretlenemez."
+  },
+  "shortcutHeading": {
+    "message": "Klavye kısayolu"
+  },
+  "shortcutCurrent": {
+    "message": "$1, düğmeye tıklamakla aynı işi yapar."
+  },
+  "shortcutNone": {
+    "message": "Düğme için bir kısayol ayarlanmamış."
+  },
+  "shortcutChange": {
+    "message": "Kısayolu değiştir"
+  },
+  "shortcutWhere": {
+    "message": "Tarayıcınız bunu diğer eklenti kısayollarıyla birlikte tutar: onlara tarayıcının eklentiler sayfasından ulaşabilirsiniz."
+  },
+  "appearanceHeading": {
+    "message": "Görünüm"
+  },
+  "languageLabel": {
+    "message": "Dil"
+  },
+  "languageAuto": {
+    "message": "Tarayıcının dili"
+  },
+  "themeLabel": {
+    "message": "Tema"
+  },
+  "themeAuto": {
+    "message": "Tarayıcı veya sistemle aynı"
+  },
+  "themeLight": {
+    "message": "Açık"
+  },
+  "themeDark": {
+    "message": "Koyu"
+  },
+  "aboutLine": {
+    "message": "Downtify Link $1: kendi sunucunuzda çalışan müzik indiricisi Downtify için bir yardımcı."
+  },
+  "aboutLink": {
+    "message": "GitHub’da Downtify"
+  }
+}

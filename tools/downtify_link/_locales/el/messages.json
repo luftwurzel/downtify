@@ -1,0 +1,503 @@
+{
+  "langCode": {
+    "message": "el"
+  },
+  "extName": {
+    "message": "Downtify Link"
+  },
+  "extDescription": {
+    "message": "Πάτησέ το σε σελίδα του Spotify ή του YouTube Music: το Downtify ακολουθεί τον καλλιτέχνη ή κατεβάζει άλμπουμ, τραγούδι ή λίστα."
+  },
+  "actionTitle": {
+    "message": "Downtify: ακολούθησε ή κατέβασε ό,τι δείχνει αυτή η σελίδα"
+  },
+  "popupWait": {
+    "message": "Μια στιγμή…"
+  },
+  "workingArtist": {
+    "message": "Το Downtify ακολουθεί αυτόν τον καλλιτέχνη…"
+  },
+  "workingAlbum": {
+    "message": "Το άλμπουμ στέλνεται στο Downtify…"
+  },
+  "workingTrack": {
+    "message": "Το τραγούδι στέλνεται στο Downtify…"
+  },
+  "workingPlaylist": {
+    "message": "Η λίστα στέλνεται στο Downtify…"
+  },
+  "workingWatch": {
+    "message": "Το Downtify αρχίζει να παρακολουθεί αυτή τη λίστα…"
+  },
+  "followedTitle": {
+    "message": "Ακολουθείς πλέον: $1"
+  },
+  "followedTitleNoName": {
+    "message": "Ακολουθείς πλέον αυτόν τον καλλιτέχνη"
+  },
+  "followedDetail": {
+    "message": "Το Downtify ελέγχει τώρα τις κυκλοφορίες του."
+  },
+  "openWatches": {
+    "message": "Άνοιγμα Παρακολούθησης"
+  },
+  "alreadyFollowingTitle": {
+    "message": "Ακολουθείς ήδη αυτόν τον καλλιτέχνη"
+  },
+  "alreadyFollowingName": {
+    "message": "Ακολουθείς ήδη: $1"
+  },
+  "alreadyFollowingDetail": {
+    "message": "Το Downtify τον παρακολουθεί ήδη."
+  },
+  "watchingTitle": {
+    "message": "Παρακολουθείται πλέον: $1"
+  },
+  "watchingTitleNoName": {
+    "message": "Αυτή η λίστα παρακολουθείται πλέον"
+  },
+  "watchingDetail": {
+    "message": "Το Downtify κατεβάζει τώρα τα τραγούδια της, και αργότερα όσα προστεθούν."
+  },
+  "alreadyWatchingTitle": {
+    "message": "Αυτή η λίστα παρακολουθείται ήδη"
+  },
+  "alreadyWatchingName": {
+    "message": "Παρακολουθείται ήδη: $1"
+  },
+  "alreadyWatchingDetail": {
+    "message": "Το Downtify την κρατά ήδη ενημερωμένη."
+  },
+  "optionNewOnly": {
+    "message": "Μόνο νέες κυκλοφορίες"
+  },
+  "optionInterval": {
+    "message": "Έλεγχος"
+  },
+  "every15": {
+    "message": "Κάθε 15 λεπτά"
+  },
+  "every30": {
+    "message": "Κάθε 30 λεπτά"
+  },
+  "every60": {
+    "message": "Κάθε ώρα"
+  },
+  "every180": {
+    "message": "Κάθε 3 ώρες"
+  },
+  "every360": {
+    "message": "Κάθε 6 ώρες"
+  },
+  "every720": {
+    "message": "Κάθε 12 ώρες"
+  },
+  "every1440": {
+    "message": "Κάθε μέρα"
+  },
+  "every4320": {
+    "message": "Κάθε 3 μέρες"
+  },
+  "every10080": {
+    "message": "Κάθε εβδομάδα"
+  },
+  "every20160": {
+    "message": "Κάθε 2 εβδομάδες"
+  },
+  "every43200": {
+    "message": "Κάθε μήνα"
+  },
+  "everyMinutes": {
+    "message": "Κάθε $1 λεπτά"
+  },
+  "unfollow": {
+    "message": "Διακοπή ακολούθησης"
+  },
+  "stopWatching": {
+    "message": "Διακοπή παρακολούθησης"
+  },
+  "unfollowedTitle": {
+    "message": "Δεν ακολουθείς πια: $1"
+  },
+  "unfollowedTitleNoName": {
+    "message": "Δεν ακολουθείς πια αυτόν τον καλλιτέχνη"
+  },
+  "unwatchedTitle": {
+    "message": "Δεν παρακολουθείται πια: $1"
+  },
+  "unwatchedTitleNoName": {
+    "message": "Αυτή η λίστα δεν παρακολουθείται πια"
+  },
+  "unfollowedDetail": {
+    "message": "Ό,τι κατέβηκε μένει στη βιβλιοθήκη σου."
+  },
+  "followAgain": {
+    "message": "Ακολούθηση ξανά"
+  },
+  "watchAgain": {
+    "message": "Παρακολούθηση ξανά"
+  },
+  "thisAlbum": {
+    "message": "Αυτό το άλμπουμ"
+  },
+  "thisSong": {
+    "message": "Αυτό το τραγούδι"
+  },
+  "thisPlaylist": {
+    "message": "Αυτή η λίστα"
+  },
+  "inLibraryTitle": {
+    "message": "$1: ήδη στη βιβλιοθήκη σου"
+  },
+  "inLibraryDetail": {
+    "message": "Δεν υπάρχει τίποτα για λήψη."
+  },
+  "downloadingTitle": {
+    "message": "Λήψη: $1"
+  },
+  "downloadingTitleBy": {
+    "message": "Λήψη: $1 – $2"
+  },
+  "downloadedTitle": {
+    "message": "Η λήψη ολοκληρώθηκε: $1"
+  },
+  "downloadedTitleBy": {
+    "message": "Η λήψη ολοκληρώθηκε: $1 – $2"
+  },
+  "queuedCount": {
+    "message": "Τραγούδια στην ουρά: $1"
+  },
+  "ownedCount": {
+    "message": "Ήδη στη βιβλιοθήκη σου: $1"
+  },
+  "progressLine": {
+    "message": "Έτοιμα τραγούδια: $1 από $2"
+  },
+  "progressFailed": {
+    "message": "Απέτυχαν: $1"
+  },
+  "openQueue": {
+    "message": "Άνοιγμα ουράς"
+  },
+  "unreachableTitle": {
+    "message": "Το Downtify δεν είναι προσβάσιμο"
+  },
+  "unreachableDetail": {
+    "message": "Καμία απάντηση από $1. Είναι ανοιχτός ο διακομιστής και είναι σωστή η διεύθυνση;"
+  },
+  "settings": {
+    "message": "Ρυθμίσεις"
+  },
+  "gateTitle": {
+    "message": "Σε αυτή τη διεύθυνση απαντά κάτι άλλο"
+  },
+  "gateDetail": {
+    "message": "Ένας proxy μπροστά από το Downtify (π.χ. το Pangolin) ζητά πρώτα δική του σύνδεση, ή η διεύθυνση ανακατευθύνει (http αντί για https;). Συνδέσου στον proxy σε αυτόν τον browser ή δώσε του ένα διακριτικό πρόσβασης ως επιπλέον κεφαλίδες στις ρυθμίσεις."
+  },
+  "signedOutTitle": {
+    "message": "Συνδέσου πρώτα στο Downtify"
+  },
+  "signedOutDetail": {
+    "message": "Το κουμπί χρησιμοποιεί τη σύνδεσή σου στο Downtify σε αυτόν τον browser. Συνδέσου εκεί και πάτησε ξανά το κουμπί."
+  },
+  "openDowntify": {
+    "message": "Άνοιγμα Downtify"
+  },
+  "failedTitle": {
+    "message": "Κάτι δεν πήγε καλά"
+  },
+  "failedNoReason": {
+    "message": "Το Downtify δεν έδωσε αιτία."
+  },
+  "failedStatus": {
+    "message": "Το Downtify απάντησε με σφάλμα $1."
+  },
+  "noSongs": {
+    "message": "Το Downtify δεν βρήκε τραγούδια εκεί."
+  },
+  "askFollow": {
+    "message": "Ακολούθηση αυτού του καλλιτέχνη;"
+  },
+  "askAlbum": {
+    "message": "Λήψη αυτού του άλμπουμ;"
+  },
+  "askTrack": {
+    "message": "Λήψη αυτού του τραγουδιού;"
+  },
+  "askPlaylist": {
+    "message": "Λήψη ή παρακολούθηση αυτής της λίστας;"
+  },
+  "askPlaylistDetail": {
+    "message": "Η «Λήψη» κατεβάζει τα τραγούδια της μία φορά. Η «Παρακολούθηση» τα κατεβάζει επίσης, και αργότερα όσα προστεθούν."
+  },
+  "askPlaylistDownload": {
+    "message": "Λήψη αυτής της λίστας;"
+  },
+  "askPlaylistWatch": {
+    "message": "Παρακολούθηση αυτής της λίστας;"
+  },
+  "doFollow": {
+    "message": "Ακολούθηση"
+  },
+  "doDownload": {
+    "message": "Λήψη"
+  },
+  "doWatch": {
+    "message": "Παρακολούθηση"
+  },
+  "notMusicTitle": {
+    "message": "Άνοιξε έναν καλλιτέχνη, ένα άλμπουμ, ένα τραγούδι ή μια λίστα"
+  },
+  "notMusicDetail": {
+    "message": "Σε σελίδα του Spotify ή του YouTube Music, αυτό το κουμπί βάζει το Downtify να ακολουθήσει τον καλλιτέχνη ή να κατεβάσει το άλμπουμ, το τραγούδι ή τη λίστα."
+  },
+  "whatItDoes": {
+    "message": "Τι κάνει το κουμπί"
+  },
+  "menuSend": {
+    "message": "Αποστολή στο Downtify"
+  },
+  "stateFollowing": {
+    "message": "Το Downtify ακολουθεί ήδη αυτόν τον καλλιτέχνη"
+  },
+  "stateWatching": {
+    "message": "Το Downtify παρακολουθεί ήδη αυτή τη λίστα"
+  },
+  "stateInLibrary": {
+    "message": "Ήδη στη βιβλιοθήκη Downtify σου"
+  },
+  "notSetUpTitle": {
+    "message": "Πού είναι το Downtify σου;"
+  },
+  "notSetUpDetail": {
+    "message": "Γράψε μία φορά τη διεύθυνση του διακομιστή Downtify σου."
+  },
+  "headerNoName": {
+    "message": "Μια κεφαλίδα χρειάζεται όνομα."
+  },
+  "headerBadName": {
+    "message": "Το «$1» δεν είναι όνομα κεφαλίδας: μόνο γράμματα, ψηφία και παύλες."
+  },
+  "headerReserved": {
+    "message": "Την κεφαλίδα $1 την ορίζει ο ίδιος ο browser· μια επέκταση δεν μπορεί να την αλλάξει."
+  },
+  "headerNoValue": {
+    "message": "Δώσε τιμή στην κεφαλίδα $1 ή αφαίρεσέ την."
+  },
+  "headerBadValue": {
+    "message": "Η τιμή της κεφαλίδας $1 έχει χαρακτήρες που δεν επιτρέπονται σε κεφαλίδα."
+  },
+  "headerTwice": {
+    "message": "Η κεφαλίδα $1 υπάρχει δύο φορές."
+  },
+  "optionsTitle": {
+    "message": "Downtify Link"
+  },
+  "helpIntro": {
+    "message": "Πάτησε το κουμπί αυτής της επέκτασης στη γραμμή εργαλείων ενώ είναι ανοιχτή μια σελίδα του Spotify (open.spotify.com) ή του YouTube Music (music.youtube.com). Το τι γίνεται εξαρτάται από τη σελίδα:"
+  },
+  "helpArtistWhere": {
+    "message": "Σε σελίδα καλλιτέχνη"
+  },
+  "helpArtistWhat": {
+    "message": "Το Downtify ακολουθεί τον καλλιτέχνη: κατεβάζει τα άλμπουμ, τα single και τα EP του και συνεχίζει να ψάχνει για νέες κυκλοφορίες. Στο αναδυόμενο παράθυρο μπορείς μετά να επιλέξεις μόνο νέες κυκλοφορίες, να ορίσεις πόσο συχνά ελέγχει το Downtify ή να σταματήσεις να τον ακολουθείς. Θα βρεις τον καλλιτέχνη στο Downtify στην Παρακολούθηση."
+  },
+  "helpAlbumWhere": {
+    "message": "Σε σελίδα άλμπουμ"
+  },
+  "helpAlbumWhat": {
+    "message": "Το Downtify κατεβάζει το άλμπουμ, και το αναδυόμενο παράθυρο δείχνει πόσο έχει προχωρήσει η λήψη. Τα τραγούδια που έχει ήδη η βιβλιοθήκη σου παραλείπονται. Θα βρεις τη λήψη στο Downtify στην Ουρά."
+  },
+  "helpTrackWhere": {
+    "message": "Σε σελίδα τραγουδιού"
+  },
+  "helpTrackWhat": {
+    "message": "Το Downtify κατεβάζει το τραγούδι, εκτός αν το έχει ήδη η βιβλιοθήκη σου."
+  },
+  "helpPlaylistWhere": {
+    "message": "Σε σελίδα λίστας"
+  },
+  "helpPlaylistWhat": {
+    "message": "Το αναδυόμενο παράθυρο ρωτά: να κατεβούν τα τραγούδια της λίστας μία φορά, ή να την παρακολουθεί το Downtify και να κατεβάζει και όσα προστεθούν αργότερα. Πιο πάνω, στο «Τι κάνει ένα κλικ», μπορείς να ορίσεις μόνιμα ένα από τα δύο."
+  },
+  "helpLinkWhere": {
+    "message": "Σε σύνδεσμο, με δεξί κλικ"
+  },
+  "helpLinkWhat": {
+    "message": "Η «Αποστολή στο Downtify» στο μενού κάνει το ίδιο για έναν σύνδεσμο προς καλλιτέχνη, άλμπουμ, τραγούδι ή λίστα σε αυτούς τους δύο ιστότοπους, χωρίς να τον ανοίξεις."
+  },
+  "helpOtherWhere": {
+    "message": "Σε οποιαδήποτε άλλη σελίδα"
+  },
+  "helpOtherWhat": {
+    "message": "Δεν γίνεται τίποτα και δεν στέλνεται τίποτα: σε αναζήτηση, podcast ή οποιονδήποτε άλλο ιστότοπο."
+  },
+  "helpPrivacy": {
+    "message": "Το κουμπί κάνει κάτι μόνο όταν το πατάς, και στέλνει τότε τη διεύθυνση του καλλιτέχνη, του άλμπουμ, του τραγουδιού ή της λίστας στον διακομιστή Downtify σου και πουθενά αλλού. Μόνο αν ενεργοποιήσεις πιο πάνω τη σήμανση του κουμπιού, η επέκταση ρωτά τον διακομιστή Downtify σου για τις σελίδες αυτών των δύο ιστότοπων καθώς τις ανοίγεις."
+  },
+  "addressLabel": {
+    "message": "Διεύθυνση Downtify"
+  },
+  "addressHint": {
+    "message": "Χρησιμοποίησε τη διεύθυνση με την οποία ανοίγεις το Downtify σε αυτόν τον browser. Το κουμπί δουλεύει με τη σύνδεσή σου στο Downtify σε αυτόν τον browser, οπότε δεν έχει δικό του κωδικό ή κλειδί."
+  },
+  "headersHeading": {
+    "message": "Επιπλέον κεφαλίδες αιτήματος (προαιρετικά)"
+  },
+  "headersHint": {
+    "message": "Στέλνονται με κάθε αίτημα προς την παραπάνω διεύθυνση και πουθενά αλλού. Είναι για έναν proxy μπροστά από το Downtify που ζητά δική του σύνδεση: στο Pangolin φτιάξε έναν σύνδεσμο κοινής χρήσης (Shareable Link) για το Downtify και γράψε εδώ το διακριτικό πρόσβασής του· στο Cloudflare Access, ένα διακριτικό υπηρεσίας (Service Token). Αλλιώς άφησέ το κενό."
+  },
+  "headerNamePlaceholder": {
+    "message": "Όνομα"
+  },
+  "headerNameLabel": {
+    "message": "Όνομα κεφαλίδας"
+  },
+  "headerValuePlaceholder": {
+    "message": "Τιμή"
+  },
+  "headerValueLabel": {
+    "message": "Τιμή κεφαλίδας"
+  },
+  "removeHeader": {
+    "message": "Αφαίρεση"
+  },
+  "addHeader": {
+    "message": "Προσθήκη κεφαλίδας"
+  },
+  "presetButton": {
+    "message": "Πρότυπο: $1"
+  },
+  "showValues": {
+    "message": "Εμφάνιση τιμών"
+  },
+  "save": {
+    "message": "Αποθήκευση"
+  },
+  "saved": {
+    "message": "Αποθηκεύτηκε"
+  },
+  "notAnAddress": {
+    "message": "Αυτή δεν είναι διεύθυνση ιστού"
+  },
+  "permissionRefused": {
+    "message": "Χωρίς αυτή την άδεια το κουμπί δεν φτάνει στο Downtify"
+  },
+  "connectionHeading": {
+    "message": "Σύνδεση"
+  },
+  "stateNotSetUp": {
+    "message": "Δεν έχει ρυθμιστεί ακόμα"
+  },
+  "stateNeedsSave": {
+    "message": "Πάτησε «Αποθήκευση» και επίτρεψε την πρόσβαση σε αυτή τη διεύθυνση."
+  },
+  "stateChecking": {
+    "message": "Έλεγχος…"
+  },
+  "stateNoAnswer": {
+    "message": "Καμία απάντηση από $1. Είναι ανοιχτός ο διακομιστής;"
+  },
+  "stateGate": {
+    "message": "Στη διεύθυνση $1 απαντά κάτι άλλο: ένας proxy που ζητά πρώτα δική του σύνδεση ή μια ανακατεύθυνση (http αντί για https;). Συνδέσου στον proxy σε αυτόν τον browser ή πρόσθεσε παραπάνω το διακριτικό πρόσβασής του ως επιπλέον κεφαλίδες."
+  },
+  "stateNotDowntify": {
+    "message": "Η διεύθυνση $1 απαντά, αλλά όχι σαν διακομιστής Downtify."
+  },
+  "stateSignedOut": {
+    "message": "Το Downtify είναι εκεί, αλλά αυτός ο browser δεν είναι συνδεδεμένος. Άνοιξε το Downtify, συνδέσου και έλεγξε ξανά."
+  },
+  "stateReadyAs": {
+    "message": "Έτοιμο, συνδεδεμένος ως $1."
+  },
+  "stateReady": {
+    "message": "Έτοιμο."
+  },
+  "checkAgain": {
+    "message": "Έλεγχος ξανά"
+  },
+  "behaviourHeading": {
+    "message": "Τι κάνει ένα κλικ"
+  },
+  "appliesAtOnce": {
+    "message": "Οι αλλαγές εδώ ισχύουν αμέσως."
+  },
+  "prefNewOnly": {
+    "message": "Ακολούθηση καλλιτεχνών μόνο για νέες κυκλοφορίες"
+  },
+  "prefNewOnlyHint": {
+    "message": "Παραλείπει ό,τι έχει κυκλοφορήσει ως τώρα ένας καλλιτέχνης. Μπορείς να το αλλάξεις για κάθε καλλιτέχνη στο αναδυόμενο παράθυρο."
+  },
+  "prefInterval": {
+    "message": "Έλεγχος καλλιτεχνών και λιστών"
+  },
+  "prefPlaylist": {
+    "message": "Σε σελίδα λίστας"
+  },
+  "prefPlaylistAsk": {
+    "message": "Ερώτηση κάθε φορά"
+  },
+  "prefPlaylistDownload": {
+    "message": "Λήψη των τραγουδιών της μία φορά"
+  },
+  "prefPlaylistWatch": {
+    "message": "Παρακολούθηση: λήψη τώρα, και αργότερα ό,τι προστεθεί"
+  },
+  "prefConfirm": {
+    "message": "Ερώτηση πριν κάνει κάτι το κουμπί"
+  },
+  "prefConfirmHint": {
+    "message": "Το αναδυόμενο παράθυρο λέει τότε τι πρόκειται να κάνει και περιμένει το κλικ σου."
+  },
+  "prefState": {
+    "message": "Σήμανση του κουμπιού σε σελίδες που έχει ήδη το Downtify"
+  },
+  "prefStateHint": {
+    "message": "Ένα τικ στο κουμπί για καλλιτέχνη που ακολουθείς, λίστα που παρακολουθείς και άλμπουμ ή τραγούδι που υπάρχει στη βιβλιοθήκη σου. Για τον σκοπό αυτό η επέκταση ρωτά τον διακομιστή Downtify σου για κάθε τέτοια σελίδα του Spotify και του YouTube Music που ανοίγεις, οπότε ο browser θα σου ζητήσει να της επιτρέψεις να βλέπει αυτούς τους δύο ιστότοπους."
+  },
+  "prefStateRefused": {
+    "message": "Χωρίς πρόσβαση σε αυτούς τους δύο ιστότοπους δεν γίνεται σήμανση του κουμπιού."
+  },
+  "shortcutHeading": {
+    "message": "Συντόμευση πληκτρολογίου"
+  },
+  "shortcutCurrent": {
+    "message": "Το $1 κάνει το ίδιο με ένα κλικ στο κουμπί."
+  },
+  "shortcutNone": {
+    "message": "Δεν έχει οριστεί συντόμευση για το κουμπί."
+  },
+  "shortcutChange": {
+    "message": "Αλλαγή συντόμευσης"
+  },
+  "shortcutWhere": {
+    "message": "Ο browser σου την κρατά μαζί με τις άλλες συντομεύσεις των επεκτάσεων: ψάξε τες στη σελίδα επεκτάσεών του."
+  },
+  "appearanceHeading": {
+    "message": "Εμφάνιση"
+  },
+  "languageLabel": {
+    "message": "Γλώσσα"
+  },
+  "languageAuto": {
+    "message": "Η γλώσσα του browser"
+  },
+  "themeLabel": {
+    "message": "Θέμα"
+  },
+  "themeAuto": {
+    "message": "Όπως ο browser ή το σύστημα"
+  },
+  "themeLight": {
+    "message": "Φωτεινό"
+  },
+  "themeDark": {
+    "message": "Σκοτεινό"
+  },
+  "aboutLine": {
+    "message": "Downtify Link $1, συνοδευτικό εργαλείο για το Downtify, το αυτο-φιλοξενούμενο πρόγραμμα λήψης μουσικής."
+  },
+  "aboutLink": {
+    "message": "Το Downtify στο GitHub"
+  }
+}

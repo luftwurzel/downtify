@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Light or dark as the browser says, unless the settings name one
+         (theme.css, early.js). -->
+    <meta name="color-scheme" content="light dark" />
+    <title data-i18n="optionsTitle">Downtify Link</title>
+    <link rel="stylesheet" href="theme.css" />
+    <script src="early.js"></script>
+    <style>
+      body {
+        margin: 0;
+        background: var(--page);
+        color: var(--text);
+        accent-color: var(--accent);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 640px;
+        margin: 32px auto;
+        padding: 0 16px;
+      }
+      h1 {
+        font-size: 22px;
+        line-height: 1.25;
+        margin: 0 0 16px;
+      }
+      /* A card's title stands above the labels inside the card. */
+      h2 {
+        font-size: 17px;
+        line-height: 1.3;
+        margin: 0;
+      }
+      h3 {
+        font-size: 15px;
+        margin: 0 0 4px;
+      }
+      p {
+        color: var(--faint);
+        margin: 0;
+      }
+      a {
+        color: var(--link);
+      }
+      :focus-visible {
+        outline: 2px solid var(--link);
+        outline-offset: 2px;
+      }
+      section {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px;
+        margin-bottom: 16px;
+      }
+      label {
+        display: block;
+        font-weight: 600;
+        margin: 0 0 4px;
+      }
+      input[type='text'],
+      input[type='password'],
+      select {
+        box-sizing: border-box;
+        min-width: 0;
+        max-width: 100%;
+        padding: 8px 10px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--page);
+        color: var(--text);
+        font: inherit;
+      }
+      input[type='text'],
+      input[type='password'] {
+        width: 100%;
+      }
+      /* A list is as wide as its longest choice, not as the card. */
+      select {
+        min-width: min(100%, 16rem);
+      }
+      /* One setting: its label, the control, a hint. */
+      .pref {
+        margin-top: 16px;
+      }
+      .hint {
+        margin: 6px 0 0;
+        font-size: 14px;
+      }
+      h2 + .hint {
+        margin-top: 2px;
+      }
+      h3 + .hint {
+        margin-top: 0;
+      }
+      .toggle {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        margin: 0;
+      }
+      .toggle input {
+        flex: none;
+        width: 16px;
+        height: 16px;
+        margin: 3px 0 0;
+      }
+      /* What is said about a tick box starts where its label does. */
+      .toggle ~ .hint {
+        margin: 2px 0 0 24px;
+      }
+      button {
+        padding: 8px 16px;
+        /* Kept, so that every button is as tall as an outlined one. */
+        border: 1px solid transparent;
+        border-radius: 999px;
+        background: var(--accent);
+        color: var(--on-accent);
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+        transition:
+          background-color 150ms ease-out,
+          transform 100ms ease-out;
+      }
+      button.plain {
+        background: transparent;
+        color: var(--text);
+        border-color: var(--line);
+      }
+      @media (hover: hover) {
+        button:hover {
+          background: color-mix(in srgb, var(--accent) 88%, black);
+        }
+        button.plain:hover {
+          background: color-mix(in srgb, var(--text) 7%, transparent);
+        }
+      }
+      button:active {
+        transform: scale(0.97);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        button {
+          transition: none;
+        }
+        button:active {
+          transform: none;
+        }
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+      }
+      .pref > .actions {
+        margin-top: 8px;
+      }
+      /* The extra headers: closed unless there are some, or a proxy is in
+         the way (options.js). */
+      summary {
+        width: fit-content;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .extra {
+        display: grid;
+        gap: 12px;
+        margin-top: 8px;
+      }
+      .extra .hint {
+        margin: 0;
+      }
+      #headers {
+        display: grid;
+        gap: 8px;
+      }
+      #headers:empty {
+        display: none;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) auto;
+        gap: 8px;
+      }
+      @media (max-width: 480px) {
+        #headers {
+          gap: 16px;
+        }
+        .row {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .row button {
+          justify-self: start;
+        }
+      }
+      .check {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin: 0 0 0 auto;
+        font-weight: 400;
+        color: var(--faint);
+      }
+      /* The foot of the connection card: how it stands, and what to do. */
+      .foot {
+        margin-top: 16px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+      }
+      .foot .actions {
+        margin-top: 12px;
+      }
+      #state {
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+        color: var(--text);
+        overflow-wrap: anywhere;
+      }
+      #state::before {
+        content: '';
+        flex: none;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--faint);
+      }
+      #state.good {
+        color: var(--good);
+      }
+      #state.warn {
+        color: var(--warn);
+      }
+      #state.bad {
+        color: var(--bad);
+      }
+      #state.good::before,
+      #state.warn::before,
+      #state.bad::before {
+        background: currentColor;
+      }
+      #saved,
+      #prefs-saved {
+        color: var(--faint);
+      }
+      #saved {
+        font-size: 14px;
+      }
+      #saved.warn {
+        color: var(--warn);
+      }
+      #saved.bad {
+        color: var(--bad);
+      }
+      #state-note {
+        color: var(--warn);
+      }
+      dl {
+        margin: 0;
+      }
+      dt {
+        font-weight: 600;
+        margin-top: 12px;
+      }
+      dd {
+        margin: 2px 0 0;
+        color: var(--faint);
+      }
+      .note {
+        margin: 12px 0 0;
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+        font-size: 14px;
+      }
+      :target {
+        scroll-margin-top: 16px;
+      }
+      .about {
+        margin: 24px 0 0;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1 data-i18n="optionsTitle">Downtify Link</h1>
+
+      <section id="connection">
+        <h2 data-i18n="connectionHeading">Connection</h2>
+        <div class="pref">
+          <label for="url" data-i18n="addressLabel">Downtify address</label>
+          <input
+            id="url"
+            type="text"
+            placeholder="http://192.168.1.20:8000"
+            spellcheck="false"
+            autocomplete="off"
+          />
+          <p class="hint" data-i18n="addressHint">
+            Use the address you open Downtify with in this browser. The button
+            works with your Downtify sign-in in this browser, so it has no
+            password or key of its own.
+          </p>
+        </div>
+        <details id="extra" class="pref">
+          <summary data-i18n="headersHeading">
+            Extra request headers (optional)
+          </summary>
+          <div class="extra">
+            <p class="hint" data-i18n="headersHint">
+              Sent with every request to the address above, and nowhere else.
+              They are for a proxy in front of Downtify that wants its own
+              sign-in: with Pangolin, make a shareable link for Downtify and
+              enter its access token here; with Cloudflare Access, a service
+              token. Leave this empty otherwise.
+            </p>
+            <div id="headers"></div>
+            <div class="actions">
+              <button
+                id="add"
+                class="plain"
+                type="button"
+                data-i18n="addHeader"
+              >
+                Add a header
+              </button>
+              <label id="reveal-label" class="check" hidden>
+                <input id="reveal" type="checkbox" />
+                <span data-i18n="showValues">Show values</span>
+              </label>
+            </div>
+            <div id="presets" class="actions"></div>
+          </div>
+        </details>
+        <div class="foot">
+          <p id="state" role="status" data-i18n="stateNotSetUp">
+            Not set up yet
+          </p>
+          <div class="actions">
+            <button id="save" type="button" data-i18n="save">Save</button>
+            <button
+              id="check"
+              class="plain"
+              type="button"
+              data-i18n="checkAgain"
+            >
+              Check again
+            </button>
+            <button
+              id="open"
+              class="plain"
+              type="button"
+              data-i18n="openDowntify"
+              hidden
+            >
+              Open Downtify
+            </button>
+            <span id="saved" role="status"></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="behaviour">
+        <h2 data-i18n="behaviourHeading">What a click does</h2>
+        <p class="hint">
+          <span data-i18n="appliesAtOnce">Changes here apply at once.</span>
+          <span id="prefs-saved" role="status"></span>
+        </p>
+        <div class="pref">
+          <label class="toggle">
+            <input id="new-only" type="checkbox" />
+            <span data-i18n="prefNewOnly">
+              Follow artists for new releases only
+            </span>
+          </label>
+          <p class="hint" data-i18n="prefNewOnlyHint">
+            Leaves out what an artist has released so far. You can change it for
+            each artist in the popup.
+          </p>
+        </div>
+        <div class="pref">
+          <label for="interval" data-i18n="prefInterval">
+            Check followed artists and watched playlists
+          </label>
+          <select id="interval"></select>
+        </div>
+        <div class="pref">
+          <label for="playlist" data-i18n="prefPlaylist">
+            On a playlist's page
+          </label>
+          <select id="playlist">
+            <option value="ask" data-i18n="prefPlaylistAsk">
+              Ask each time
+            </option>
+            <option value="download" data-i18n="prefPlaylistDownload">
+              Download its songs once
+            </option>
+            <option value="watch" data-i18n="prefPlaylistWatch">
+              Watch it: download now, and later what is added
+            </option>
+          </select>
+        </div>
+        <div class="pref">
+          <label class="toggle">
+            <input id="confirm" type="checkbox" />
+            <span data-i18n="prefConfirm">Ask before the button acts</span>
+          </label>
+          <p class="hint" data-i18n="prefConfirmHint">
+            The popup then says what it is about to do and waits for your click.
+          </p>
+        </div>
+        <div class="pref">
+          <label class="toggle">
+            <input id="show-state" type="checkbox" />
+            <span data-i18n="prefState">
+              Mark the button on pages Downtify already has
+            </span>
+          </label>
+          <p class="hint" data-i18n="prefStateHint">
+            A check mark on the button for an artist you follow, a playlist you
+            watch, and an album or song that is in your library. For this the
+            extension asks your Downtify server about each such page of Spotify
+            and YouTube Music you open, so the browser will ask you to let it
+            see these two sites.
+          </p>
+          <p id="state-note" class="hint" role="status" hidden></p>
+        </div>
+        <div class="pref">
+          <h3 data-i18n="shortcutHeading">Keyboard shortcut</h3>
+          <p id="shortcut" class="hint"></p>
+          <div class="actions">
+            <button
+              id="shortcut-change"
+              class="plain"
+              type="button"
+              data-i18n="shortcutChange"
+            >
+              Change shortcut
+            </button>
+          </div>
+          <p id="shortcut-note" class="hint" role="status" hidden></p>
+        </div>
+      </section>
+
+      <section id="appearance">
+        <h2 data-i18n="appearanceHeading">Appearance</h2>
+        <div class="pref">
+          <label for="language" data-i18n="languageLabel">Language</label>
+          <select id="language"></select>
+        </div>
+        <div class="pref">
+          <label for="theme" data-i18n="themeLabel">Theme</label>
+          <select id="theme">
+            <option value="auto" data-i18n="themeAuto">
+              As the browser or the system
+            </option>
+            <option value="light" data-i18n="themeLight">Light</option>
+            <option value="dark" data-i18n="themeDark">Dark</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- The popup's "What the button does" link lands here. -->
+      <section id="what-it-does">
+        <h2 data-i18n="whatItDoes">What the button does</h2>
+        <p class="hint" data-i18n="helpIntro">
+          Click the button of this extension in the toolbar while a page of
+          Spotify (open.spotify.com) or YouTube Music (music.youtube.com) is
+          open. What happens depends on the page:
+        </p>
+        <dl>
+          <dt data-i18n="helpArtistWhere">On an artist's page</dt>
+          <dd data-i18n="helpArtistWhat">
+            Downtify follows the artist: it downloads their albums, singles and
+            EPs and keeps looking for new releases. The popup then lets you
+            choose new releases only, set how often Downtify checks, or
+            unfollow. You find the artist in Downtify under Monitor.
+          </dd>
+          <dt data-i18n="helpAlbumWhere">On an album's page</dt>
+          <dd data-i18n="helpAlbumWhat">
+            Downtify downloads the album, and the popup shows how far it is.
+            Songs your library already has are left out. You find the download
+            in Downtify under Queue.
+          </dd>
+          <dt data-i18n="helpTrackWhere">On a song's page</dt>
+          <dd data-i18n="helpTrackWhat">
+            Downtify downloads the song, unless your library already has it.
+          </dd>
+          <dt data-i18n="helpPlaylistWhere">On a playlist's page</dt>
+          <dd data-i18n="helpPlaylistWhat">
+            The popup asks: download its songs once, or have Downtify watch the
+            playlist and also download what is added later. Under "What a click
+            does" above you can settle on one of the two.
+          </dd>
+          <dt data-i18n="helpLinkWhere">On a link, with a right-click</dt>
+          <dd data-i18n="helpLinkWhat">
+            "Send to Downtify" in the menu does the same for a link to an
+            artist, album, song or playlist on these two sites, without opening
+            it.
+          </dd>
+          <dt data-i18n="helpOtherWhere">On any other page</dt>
+          <dd data-i18n="helpOtherWhat">
+            Nothing happens and nothing is sent: a search, a podcast, or any
+            other website.
+          </dd>
+        </dl>
+        <p class="note" data-i18n="helpPrivacy">
+          The button acts only when you click it, and sends the address of that
+          artist, album, song or playlist to your Downtify server and to no one
+          else. Only if you turn on the mark on the button above does the
+          extension ask your Downtify server about pages of these two sites as
+          you open them.
+        </p>
+      </section>
+
+      <p class="about">
+        <span id="about"></span>
+        <a
+          href="https://github.com/henriquesebastiao/downtify"
+          target="_blank"
+          rel="noreferrer"
+          data-i18n="aboutLink"
+          >Downtify on GitHub</a
+        >
+      </p>
+    </main>
+
+    <template id="row">
+      <div class="row">
+        <input
+          class="name"
+          type="text"
+          placeholder="Name"
+          aria-label="Header name"
+          data-i18n-placeholder="headerNamePlaceholder"
+          data-i18n-aria-label="headerNameLabel"
+          spellcheck="false"
+          autocomplete="off"
+          autocapitalize="off"
+        />
+        <input
+          class="value"
+          type="password"
+          placeholder="Value"
+          aria-label="Header value"
+          data-i18n-placeholder="headerValuePlaceholder"
+          data-i18n-aria-label="headerValueLabel"
+          spellcheck="false"
+          autocomplete="off"
+        />
+        <button class="plain remove" type="button" data-i18n="removeHeader">
+          Remove
+        </button>
+      </div>
+    </template>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

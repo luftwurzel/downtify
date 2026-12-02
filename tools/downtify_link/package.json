@@ -1,0 +1,10 @@
+{
+  "name": "downtify-link",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/",
+    "browser-check": "node browser_check/run.mjs",
+    "pack": "node pack.mjs"
+  }
+}

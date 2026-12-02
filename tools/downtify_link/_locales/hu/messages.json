@@ -1,0 +1,503 @@
+{
+  "langCode": {
+    "message": "hu"
+  },
+  "extName": {
+    "message": "Downtify Link"
+  },
+  "extDescription": {
+    "message": "Kattints rá a Spotify vagy YouTube Music oldalán: a Downtify követi az előadót, vagy letölti az albumot, számot, lejátszási listát."
+  },
+  "actionTitle": {
+    "message": "Downtify: az oldalon látható tartalom követése vagy letöltése"
+  },
+  "popupWait": {
+    "message": "Egy pillanat…"
+  },
+  "workingArtist": {
+    "message": "Előadó követése…"
+  },
+  "workingAlbum": {
+    "message": "Album küldése a Downtify-nak…"
+  },
+  "workingTrack": {
+    "message": "Szám küldése a Downtify-nak…"
+  },
+  "workingPlaylist": {
+    "message": "Lejátszási lista küldése a Downtify-nak…"
+  },
+  "workingWatch": {
+    "message": "Lejátszási lista figyelésének beállítása…"
+  },
+  "followedTitle": {
+    "message": "Követed: $1"
+  },
+  "followedTitleNoName": {
+    "message": "Követed ezt az előadót"
+  },
+  "followedDetail": {
+    "message": "A Downtify most átnézi a kiadásait."
+  },
+  "openWatches": {
+    "message": "Figyelő megnyitása"
+  },
+  "alreadyFollowingTitle": {
+    "message": "Már követed ezt az előadót"
+  },
+  "alreadyFollowingName": {
+    "message": "Már követed: $1"
+  },
+  "alreadyFollowingDetail": {
+    "message": "A Downtify már figyeli."
+  },
+  "watchingTitle": {
+    "message": "Figyeled: $1"
+  },
+  "watchingTitleNoName": {
+    "message": "Figyeled ezt a lejátszási listát"
+  },
+  "watchingDetail": {
+    "message": "A Downtify most letölti a számait, később pedig az újonnan hozzáadottakat is."
+  },
+  "alreadyWatchingTitle": {
+    "message": "Már figyeled ezt a lejátszási listát"
+  },
+  "alreadyWatchingName": {
+    "message": "Már figyeled: $1"
+  },
+  "alreadyWatchingDetail": {
+    "message": "A Downtify már naprakészen tartja."
+  },
+  "optionNewOnly": {
+    "message": "Csak új megjelenések"
+  },
+  "optionInterval": {
+    "message": "Ellenőrzés"
+  },
+  "every15": {
+    "message": "15 percenként"
+  },
+  "every30": {
+    "message": "30 percenként"
+  },
+  "every60": {
+    "message": "Óránként"
+  },
+  "every180": {
+    "message": "3 óránként"
+  },
+  "every360": {
+    "message": "6 óránként"
+  },
+  "every720": {
+    "message": "12 óránként"
+  },
+  "every1440": {
+    "message": "Naponta"
+  },
+  "every4320": {
+    "message": "3 naponta"
+  },
+  "every10080": {
+    "message": "Hetente"
+  },
+  "every20160": {
+    "message": "2 hetente"
+  },
+  "every43200": {
+    "message": "Havonta"
+  },
+  "everyMinutes": {
+    "message": "$1 percenként"
+  },
+  "unfollow": {
+    "message": "Követés megszüntetése"
+  },
+  "stopWatching": {
+    "message": "Figyelés leállítása"
+  },
+  "unfollowedTitle": {
+    "message": "Már nem követed: $1"
+  },
+  "unfollowedTitleNoName": {
+    "message": "Már nem követed ezt az előadót"
+  },
+  "unwatchedTitle": {
+    "message": "Már nem figyeled: $1"
+  },
+  "unwatchedTitleNoName": {
+    "message": "Már nem figyeled ezt a lejátszási listát"
+  },
+  "unfollowedDetail": {
+    "message": "Ami letöltődött, az a könyvtáradban marad."
+  },
+  "followAgain": {
+    "message": "Követés újra"
+  },
+  "watchAgain": {
+    "message": "Figyelés újra"
+  },
+  "thisAlbum": {
+    "message": "Ez az album"
+  },
+  "thisSong": {
+    "message": "Ez a szám"
+  },
+  "thisPlaylist": {
+    "message": "Ez a lejátszási lista"
+  },
+  "inLibraryTitle": {
+    "message": "$1 már a könyvtáradban van"
+  },
+  "inLibraryDetail": {
+    "message": "Nincs mit letölteni."
+  },
+  "downloadingTitle": {
+    "message": "Letöltés: $1"
+  },
+  "downloadingTitleBy": {
+    "message": "Letöltés: $2 – $1"
+  },
+  "downloadedTitle": {
+    "message": "Letöltve: $1"
+  },
+  "downloadedTitleBy": {
+    "message": "Letöltve: $2 – $1"
+  },
+  "queuedCount": {
+    "message": "Sorhoz adott számok: $1"
+  },
+  "ownedCount": {
+    "message": "Már a könyvtáradban: $1"
+  },
+  "progressLine": {
+    "message": "Kész számok: $1 / $2"
+  },
+  "progressFailed": {
+    "message": "Sikertelen: $1"
+  },
+  "openQueue": {
+    "message": "Sor megnyitása"
+  },
+  "unreachableTitle": {
+    "message": "A Downtify nem érhető el"
+  },
+  "unreachableDetail": {
+    "message": "Nincs válasz erről a címről: $1. Fut a szerver, és jó a cím?"
+  },
+  "settings": {
+    "message": "Beállítások"
+  },
+  "gateTitle": {
+    "message": "Ezen a címen valami más válaszol"
+  },
+  "gateDetail": {
+    "message": "Egy proxy a Downtify előtt (például a Pangolin) előbb saját bejelentkezést kér, vagy a cím átirányít (http https helyett?). Jelentkezz be a proxyba ebben a böngészőben, vagy a beállításokban add meg a hozzáférési tokenjét további fejlécként."
+  },
+  "signedOutTitle": {
+    "message": "Előbb jelentkezz be a Downtify-ba"
+  },
+  "signedOutDetail": {
+    "message": "Ez a gomb a böngészőben lévő Downtify-bejelentkezésedet használja. Jelentkezz be ott, aztán kattints újra a gombra."
+  },
+  "openDowntify": {
+    "message": "Downtify megnyitása"
+  },
+  "failedTitle": {
+    "message": "Ez nem sikerült"
+  },
+  "failedNoReason": {
+    "message": "A Downtify nem adott meg okot."
+  },
+  "failedStatus": {
+    "message": "A Downtify hibával válaszolt: $1."
+  },
+  "noSongs": {
+    "message": "A Downtify ott nem talált számokat."
+  },
+  "askFollow": {
+    "message": "Követni szeretnéd ezt az előadót?"
+  },
+  "askAlbum": {
+    "message": "Le szeretnéd tölteni ezt az albumot?"
+  },
+  "askTrack": {
+    "message": "Le szeretnéd tölteni ezt a számot?"
+  },
+  "askPlaylist": {
+    "message": "Letölteni vagy figyelni szeretnéd ezt a lejátszási listát?"
+  },
+  "askPlaylistDetail": {
+    "message": "A „Letöltés” egyszer tölti le a számait. A „Figyelés” szintén letölti őket, később pedig az újonnan hozzáadottakat is."
+  },
+  "askPlaylistDownload": {
+    "message": "Le szeretnéd tölteni ezt a lejátszási listát?"
+  },
+  "askPlaylistWatch": {
+    "message": "Figyelni szeretnéd ezt a lejátszási listát?"
+  },
+  "doFollow": {
+    "message": "Követés"
+  },
+  "doDownload": {
+    "message": "Letöltés"
+  },
+  "doWatch": {
+    "message": "Figyelés"
+  },
+  "notMusicTitle": {
+    "message": "Nyiss meg egy előadót, albumot, számot vagy lejátszási listát"
+  },
+  "notMusicDetail": {
+    "message": "A Spotify vagy a YouTube Music oldalain ezzel a gombbal a Downtify követni kezdi az előadót, vagy letölti az albumot, a számot vagy a lejátszási listát."
+  },
+  "whatItDoes": {
+    "message": "Mit csinál a gomb"
+  },
+  "menuSend": {
+    "message": "Küldés a Downtify-nak"
+  },
+  "stateFollowing": {
+    "message": "A Downtify már követi ezt az előadót"
+  },
+  "stateWatching": {
+    "message": "A Downtify már figyeli ezt a lejátszási listát"
+  },
+  "stateInLibrary": {
+    "message": "Már megvan a Downtify-könyvtáradban"
+  },
+  "notSetUpTitle": {
+    "message": "Hol fut a Downtify?"
+  },
+  "notSetUpDetail": {
+    "message": "Add meg egyszer a Downtify-szervered címét."
+  },
+  "headerNoName": {
+    "message": "A fejlécnek kell egy név."
+  },
+  "headerBadName": {
+    "message": "„$1” nem fejlécnév: csak betűk, számjegyek és kötőjelek lehetnek benne."
+  },
+  "headerReserved": {
+    "message": "Ezt a fejlécet maga a böngésző állítja be, bővítmény nem módosíthatja: $1."
+  },
+  "headerNoValue": {
+    "message": "Hiányzik az érték: $1. Adj meg egyet, vagy töröld a sort."
+  },
+  "headerBadValue": {
+    "message": "A fejléc értékében olyan karakterek vannak, amelyek fejlécben nem lehetnek: $1."
+  },
+  "headerTwice": {
+    "message": "Kétszer szerepel: $1."
+  },
+  "optionsTitle": {
+    "message": "Downtify Link"
+  },
+  "helpIntro": {
+    "message": "Kattints a bővítmény gombjára az eszköztáron, amikor a Spotify (open.spotify.com) vagy a YouTube Music (music.youtube.com) egy oldala van megnyitva. Hogy mi történik, az oldaltól függ:"
+  },
+  "helpArtistWhere": {
+    "message": "Egy előadó oldalán"
+  },
+  "helpArtistWhat": {
+    "message": "A Downtify követi az előadót: letölti az albumait, kislemezeit és EP-it, és folyamatosan keresi az új megjelenéseket. A felugró ablakban ezután kérheted, hogy csak az új megjelenéseket töltse le, beállíthatod, milyen gyakran ellenőrizzen a Downtify, vagy megszüntetheted a követést. Az előadót a Downtify-ban a Figyelő oldalon találod."
+  },
+  "helpAlbumWhere": {
+    "message": "Egy album oldalán"
+  },
+  "helpAlbumWhat": {
+    "message": "A Downtify letölti az albumot, a felugró ablak pedig mutatja, hol tart. A könyvtáradban már meglévő számokat kihagyja. A letöltést a Downtify-ban a Sor oldalon találod."
+  },
+  "helpTrackWhere": {
+    "message": "Egy szám oldalán"
+  },
+  "helpTrackWhat": {
+    "message": "A Downtify letölti a számot, hacsak nincs meg már a könyvtáradban."
+  },
+  "helpPlaylistWhere": {
+    "message": "Egy lejátszási lista oldalán"
+  },
+  "helpPlaylistWhat": {
+    "message": "A felugró ablak megkérdezi, hogy a Downtify egyszer töltse-e le a számait, vagy figyelje a lejátszási listát, és a később hozzáadottakat is töltse le. Fent, a „Mi történik kattintáskor” részben rögzítheted a kettő közül az egyiket."
+  },
+  "helpLinkWhere": {
+    "message": "Egy linken, jobb kattintással"
+  },
+  "helpLinkWhat": {
+    "message": "A menü „Küldés a Downtify-nak” pontja ugyanezt teszi egy előadóra, albumra, számra vagy lejátszási listára mutató linkkel ezen a két webhelyen, anélkül hogy megnyitnád."
+  },
+  "helpOtherWhere": {
+    "message": "Bármely más oldalon"
+  },
+  "helpOtherWhat": {
+    "message": "Nem történik semmi, és semmi sem megy el: legyen az egy keresés, egy podcast vagy bármely más weboldal."
+  },
+  "helpPrivacy": {
+    "message": "A gomb csak akkor tesz valamit, ha rákattintasz: ilyenkor az adott előadó, album, szám vagy lejátszási lista címét elküldi a Downtify-szerverednek, máshova semmit sem küld. A bővítmény csak akkor kérdezi meg a Downtify-szerveredet e két webhely általad megnyitott oldalairól, ha fent bekapcsolod a gomb megjelölését."
+  },
+  "addressLabel": {
+    "message": "Downtify-cím"
+  },
+  "addressHint": {
+    "message": "Azt a címet használd, amelyen ebben a böngészőben megnyitod a Downtify-t. A gomb a böngészőben lévő Downtify-bejelentkezéseddel működik, ezért nincs saját jelszava vagy kulcsa."
+  },
+  "headersHeading": {
+    "message": "További kérésfejlécek (nem kötelező)"
+  },
+  "headersHint": {
+    "message": "Minden kéréssel a fenti címre mennek, máshova nem. Olyan proxyhoz valók a Downtify előtt, amely saját bejelentkezést kér: a Pangolinban hozz létre megosztható linket (shareable link) a Downtify-hoz, és írd ide a hozzáférési tokenjét; a Cloudflare Access esetében egy szolgáltatástokent (service token) adj meg. Különben hagyd üresen."
+  },
+  "headerNamePlaceholder": {
+    "message": "Név"
+  },
+  "headerNameLabel": {
+    "message": "Fejléc neve"
+  },
+  "headerValuePlaceholder": {
+    "message": "Érték"
+  },
+  "headerValueLabel": {
+    "message": "Fejléc értéke"
+  },
+  "removeHeader": {
+    "message": "Eltávolítás"
+  },
+  "addHeader": {
+    "message": "Fejléc hozzáadása"
+  },
+  "presetButton": {
+    "message": "Előbeállítás: $1"
+  },
+  "showValues": {
+    "message": "Értékek megjelenítése"
+  },
+  "save": {
+    "message": "Mentés"
+  },
+  "saved": {
+    "message": "Mentve"
+  },
+  "notAnAddress": {
+    "message": "Ez nem webcím"
+  },
+  "permissionRefused": {
+    "message": "Enélkül az engedély nélkül a gomb nem éri el a Downtify-t"
+  },
+  "connectionHeading": {
+    "message": "Kapcsolat"
+  },
+  "stateNotSetUp": {
+    "message": "Még nincs beállítva"
+  },
+  "stateNeedsSave": {
+    "message": "Kattints a Mentés gombra, és engedélyezd a hozzáférést ehhez a címhez."
+  },
+  "stateChecking": {
+    "message": "Ellenőrzés…"
+  },
+  "stateNoAnswer": {
+    "message": "Nincs válasz erről a címről: $1. Fut a szerver?"
+  },
+  "stateGate": {
+    "message": "Valami más válaszol ezen a címen: $1. Egy proxy, amely előbb saját bejelentkezést kér, vagy egy átirányítás (http https helyett?). Jelentkezz be a proxyba ebben a böngészőben, vagy add meg fent a hozzáférési tokenjét további fejlécként."
+  },
+  "stateNotDowntify": {
+    "message": "Ez a cím válaszol, de nem úgy, mint egy Downtify-szerver: $1."
+  },
+  "stateSignedOut": {
+    "message": "A Downtify elérhető, de ez a böngésző nincs bejelentkezve. Nyisd meg a Downtify-t, jelentkezz be, majd ellenőrizd újra."
+  },
+  "stateReadyAs": {
+    "message": "Kész. Bejelentkezve: $1."
+  },
+  "stateReady": {
+    "message": "Kész."
+  },
+  "checkAgain": {
+    "message": "Ellenőrzés újra"
+  },
+  "behaviourHeading": {
+    "message": "Mi történik kattintáskor"
+  },
+  "appliesAtOnce": {
+    "message": "Az itteni módosítások azonnal életbe lépnek."
+  },
+  "prefNewOnly": {
+    "message": "Előadóknál csak az új megjelenések követése"
+  },
+  "prefNewOnlyHint": {
+    "message": "Kihagyja, amit az előadó eddig kiadott. A felugró ablakban előadónként módosíthatod."
+  },
+  "prefInterval": {
+    "message": "Követett előadók és figyelt lejátszási listák ellenőrzése"
+  },
+  "prefPlaylist": {
+    "message": "Egy lejátszási lista oldalán"
+  },
+  "prefPlaylistAsk": {
+    "message": "Rákérdezés minden alkalommal"
+  },
+  "prefPlaylistDownload": {
+    "message": "A számok egyszeri letöltése"
+  },
+  "prefPlaylistWatch": {
+    "message": "Figyelés: letöltés most, és később is, ha új szám kerül rá"
+  },
+  "prefConfirm": {
+    "message": "Rákérdezés, mielőtt a gomb bármit tenne"
+  },
+  "prefConfirmHint": {
+    "message": "A felugró ablak ilyenkor megmondja, mire készül, és megvárja a kattintásodat."
+  },
+  "prefState": {
+    "message": "A gomb megjelölése, ha az oldal már megvan a Downtify-ban"
+  },
+  "prefStateHint": {
+    "message": "Pipa kerül a gombra egy követett előadónál, egy figyelt lejátszási listánál, valamint olyan albumnál vagy számnál, amely már a könyvtáradban van. Ehhez a bővítmény a Spotify és a YouTube Music minden ilyen, általad megnyitott oldaláról megkérdezi a Downtify-szerveredet, ezért a böngésző engedélyt kér tőled, hogy a bővítmény láthassa ezt a két webhelyet."
+  },
+  "prefStateRefused": {
+    "message": "E két webhely elérése nélkül a gomb nem jelölhető meg."
+  },
+  "shortcutHeading": {
+    "message": "Billentyűparancs"
+  },
+  "shortcutCurrent": {
+    "message": "$1: ugyanazt teszi, mint egy kattintás a gombra."
+  },
+  "shortcutNone": {
+    "message": "A gombhoz nincs billentyűparancs beállítva."
+  },
+  "shortcutChange": {
+    "message": "Billentyűparancs módosítása"
+  },
+  "shortcutWhere": {
+    "message": "A böngésződ ezt a többi bővítmény billentyűparancsával együtt tárolja: keresd őket a bővítmények oldalán."
+  },
+  "appearanceHeading": {
+    "message": "Megjelenés"
+  },
+  "languageLabel": {
+    "message": "Nyelv"
+  },
+  "languageAuto": {
+    "message": "A böngésző nyelve"
+  },
+  "themeLabel": {
+    "message": "Téma"
+  },
+  "themeAuto": {
+    "message": "A böngésző vagy a rendszer szerint"
+  },
+  "themeLight": {
+    "message": "Világos"
+  },
+  "themeDark": {
+    "message": "Sötét"
+  },
+  "aboutLine": {
+    "message": "Downtify Link $1 – kiegészítő a saját szerveren futó Downtify zeneletöltőhöz."
+  },
+  "aboutLink": {
+    "message": "Downtify a GitHubon"
+  }
+}

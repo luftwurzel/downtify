@@ -34,6 +34,7 @@ downtify/
 frontend/              # Vue SPA (built into frontend/dist, served by FastAPI)
 docs/                  # Documentation: Markdown pages + VitePress site (docs/.vitepress)
 tests/                 # pytest suite (Python) + Vitest under frontend/ and docs/.vitepress/tests
+tools/                 # Stand-alone helpers; tools/downtify_link is the browser extension (own README, `node --test`)
 docker/                # Compose volumes (downloads/, data/, slskd/)
 ```
 
@@ -41,7 +42,7 @@ docker/                # Compose volumes (downloads/, data/, slskd/)
 
 ```bash
 make run        # uv run python main.py web   (dev backend on :8000)
-make test       # frontend + docs Vitest, then pytest -x -s -v
+make test       # frontend + docs Vitest, Downtify Link's node tests, then pytest -x -s -v
 make format     # ruff format + ruff --fix + prettier (frontend/src, docs/.vitepress)
 make lint       # ruff check + prettier --check
 make export     # regenerate requirements.txt from uv.lock (Docker build input)

@@ -1,0 +1,503 @@
+{
+  "langCode": {
+    "message": "fr"
+  },
+  "extName": {
+    "message": "Downtify Link"
+  },
+  "extDescription": {
+    "message": "Cliquez dessus sur une page de Spotify ou YouTube Music : Downtify suit l’artiste ou télécharge l’album, le titre ou la playlist."
+  },
+  "actionTitle": {
+    "message": "Downtify : suivre ou télécharger ce que montre cette page"
+  },
+  "popupWait": {
+    "message": "Un instant…"
+  },
+  "workingArtist": {
+    "message": "Abonnement à cet artiste…"
+  },
+  "workingAlbum": {
+    "message": "Envoi de cet album à Downtify…"
+  },
+  "workingTrack": {
+    "message": "Envoi de ce titre à Downtify…"
+  },
+  "workingPlaylist": {
+    "message": "Envoi de cette playlist à Downtify…"
+  },
+  "workingWatch": {
+    "message": "Downtify met cette playlist sous surveillance…"
+  },
+  "followedTitle": {
+    "message": "Vous suivez $1"
+  },
+  "followedTitleNoName": {
+    "message": "Vous suivez cet artiste"
+  },
+  "followedDetail": {
+    "message": "Downtify vérifie maintenant ses sorties."
+  },
+  "openWatches": {
+    "message": "Ouvrir Surveillance"
+  },
+  "alreadyFollowingTitle": {
+    "message": "Vous suivez déjà cet artiste"
+  },
+  "alreadyFollowingName": {
+    "message": "Vous suivez déjà $1"
+  },
+  "alreadyFollowingDetail": {
+    "message": "Downtify le surveille déjà."
+  },
+  "watchingTitle": {
+    "message": "Vous surveillez $1"
+  },
+  "watchingTitleNoName": {
+    "message": "Vous surveillez cette playlist"
+  },
+  "watchingDetail": {
+    "message": "Downtify télécharge ses titres maintenant, puis ceux qui y seront ajoutés."
+  },
+  "alreadyWatchingTitle": {
+    "message": "Vous surveillez déjà cette playlist"
+  },
+  "alreadyWatchingName": {
+    "message": "Vous surveillez déjà $1"
+  },
+  "alreadyWatchingDetail": {
+    "message": "Downtify la tient déjà à jour."
+  },
+  "optionNewOnly": {
+    "message": "Nouvelles sorties uniquement"
+  },
+  "optionInterval": {
+    "message": "Vérifier"
+  },
+  "every15": {
+    "message": "Toutes les 15 minutes"
+  },
+  "every30": {
+    "message": "Toutes les 30 minutes"
+  },
+  "every60": {
+    "message": "Chaque heure"
+  },
+  "every180": {
+    "message": "Toutes les 3 heures"
+  },
+  "every360": {
+    "message": "Toutes les 6 heures"
+  },
+  "every720": {
+    "message": "Toutes les 12 heures"
+  },
+  "every1440": {
+    "message": "Chaque jour"
+  },
+  "every4320": {
+    "message": "Tous les 3 jours"
+  },
+  "every10080": {
+    "message": "Chaque semaine"
+  },
+  "every20160": {
+    "message": "Toutes les 2 semaines"
+  },
+  "every43200": {
+    "message": "Chaque mois"
+  },
+  "everyMinutes": {
+    "message": "Toutes les $1 minutes"
+  },
+  "unfollow": {
+    "message": "Ne plus suivre"
+  },
+  "stopWatching": {
+    "message": "Arrêter la surveillance"
+  },
+  "unfollowedTitle": {
+    "message": "Vous ne suivez plus $1"
+  },
+  "unfollowedTitleNoName": {
+    "message": "Vous ne suivez plus cet artiste"
+  },
+  "unwatchedTitle": {
+    "message": "Vous ne surveillez plus $1"
+  },
+  "unwatchedTitleNoName": {
+    "message": "Vous ne surveillez plus cette playlist"
+  },
+  "unfollowedDetail": {
+    "message": "Ce qui a été téléchargé reste dans votre bibliothèque."
+  },
+  "followAgain": {
+    "message": "Suivre de nouveau"
+  },
+  "watchAgain": {
+    "message": "Surveiller de nouveau"
+  },
+  "thisAlbum": {
+    "message": "Cet album"
+  },
+  "thisSong": {
+    "message": "Ce titre"
+  },
+  "thisPlaylist": {
+    "message": "Cette playlist"
+  },
+  "inLibraryTitle": {
+    "message": "$1 est déjà dans votre bibliothèque"
+  },
+  "inLibraryDetail": {
+    "message": "Rien à télécharger."
+  },
+  "downloadingTitle": {
+    "message": "Téléchargement de $1"
+  },
+  "downloadingTitleBy": {
+    "message": "Téléchargement de $1 de $2"
+  },
+  "downloadedTitle": {
+    "message": "Téléchargement terminé : $1"
+  },
+  "downloadedTitleBy": {
+    "message": "Téléchargement terminé : $1 de $2"
+  },
+  "queuedCount": {
+    "message": "Titres dans la file : $1"
+  },
+  "ownedCount": {
+    "message": "Déjà dans votre bibliothèque : $1"
+  },
+  "progressLine": {
+    "message": "Titres terminés : $1 sur $2"
+  },
+  "progressFailed": {
+    "message": "Échecs : $1"
+  },
+  "openQueue": {
+    "message": "Ouvrir la file d’attente"
+  },
+  "unreachableTitle": {
+    "message": "Impossible de joindre Downtify"
+  },
+  "unreachableDetail": {
+    "message": "Pas de réponse de $1. Le serveur est-il allumé, et l’adresse est-elle la bonne ?"
+  },
+  "settings": {
+    "message": "Paramètres"
+  },
+  "gateTitle": {
+    "message": "Autre chose répond à cette adresse"
+  },
+  "gateDetail": {
+    "message": "Un proxy devant Downtify (Pangolin, par exemple) demande d’abord sa propre connexion, ou l’adresse redirige (http au lieu de https ?). Connectez-vous au proxy dans ce navigateur, ou donnez-lui un jeton d’accès sous forme d’en-têtes supplémentaires dans les paramètres."
+  },
+  "signedOutTitle": {
+    "message": "Connectez-vous d’abord à Downtify"
+  },
+  "signedOutDetail": {
+    "message": "Ce bouton utilise votre connexion à Downtify dans ce navigateur. Connectez-vous-y, puis cliquez de nouveau sur le bouton."
+  },
+  "openDowntify": {
+    "message": "Ouvrir Downtify"
+  },
+  "failedTitle": {
+    "message": "Ça n’a pas marché"
+  },
+  "failedNoReason": {
+    "message": "Downtify n’a donné aucune raison."
+  },
+  "failedStatus": {
+    "message": "Downtify a répondu avec l’erreur $1."
+  },
+  "noSongs": {
+    "message": "Downtify n’y a trouvé aucun titre."
+  },
+  "askFollow": {
+    "message": "Suivre cet artiste ?"
+  },
+  "askAlbum": {
+    "message": "Télécharger cet album ?"
+  },
+  "askTrack": {
+    "message": "Télécharger ce titre ?"
+  },
+  "askPlaylist": {
+    "message": "Télécharger ou surveiller cette playlist ?"
+  },
+  "askPlaylistDetail": {
+    "message": "« Télécharger » récupère ses titres une seule fois. « Surveiller » les récupère aussi, puis ceux qui y seront ajoutés."
+  },
+  "askPlaylistDownload": {
+    "message": "Télécharger cette playlist ?"
+  },
+  "askPlaylistWatch": {
+    "message": "Surveiller cette playlist ?"
+  },
+  "doFollow": {
+    "message": "Suivre"
+  },
+  "doDownload": {
+    "message": "Télécharger"
+  },
+  "doWatch": {
+    "message": "Surveiller"
+  },
+  "notMusicTitle": {
+    "message": "Ouvrez un artiste, un album, un titre ou une playlist"
+  },
+  "notMusicDetail": {
+    "message": "Sur une page de Spotify ou de YouTube Music, ce bouton demande à Downtify de suivre l’artiste, ou de télécharger l’album, le titre ou la playlist."
+  },
+  "whatItDoes": {
+    "message": "Ce que fait le bouton"
+  },
+  "menuSend": {
+    "message": "Envoyer à Downtify"
+  },
+  "stateFollowing": {
+    "message": "Downtify suit déjà cet artiste"
+  },
+  "stateWatching": {
+    "message": "Downtify surveille déjà cette playlist"
+  },
+  "stateInLibrary": {
+    "message": "Déjà dans votre bibliothèque Downtify"
+  },
+  "notSetUpTitle": {
+    "message": "Où se trouve Downtify ?"
+  },
+  "notSetUpDetail": {
+    "message": "Saisissez une fois l’adresse de votre serveur Downtify."
+  },
+  "headerNoName": {
+    "message": "Un en-tête doit avoir un nom."
+  },
+  "headerBadName": {
+    "message": "« $1 » n’est pas un nom d’en-tête : uniquement des lettres, des chiffres et des tirets."
+  },
+  "headerReserved": {
+    "message": "$1 est défini par le navigateur lui-même ; une extension ne peut pas le modifier."
+  },
+  "headerNoValue": {
+    "message": "Donnez une valeur à $1, ou supprimez-le."
+  },
+  "headerBadValue": {
+    "message": "La valeur de $1 contient des caractères interdits dans un en-tête."
+  },
+  "headerTwice": {
+    "message": "$1 figure deux fois."
+  },
+  "optionsTitle": {
+    "message": "Downtify Link"
+  },
+  "helpIntro": {
+    "message": "Cliquez sur le bouton de cette extension dans la barre d’outils pendant qu’une page de Spotify (open.spotify.com) ou de YouTube Music (music.youtube.com) est ouverte. Ce qui se passe dépend de la page :"
+  },
+  "helpArtistWhere": {
+    "message": "Sur la page d’un artiste"
+  },
+  "helpArtistWhat": {
+    "message": "Downtify suit l’artiste : il télécharge ses albums, singles et EP, et continue de chercher de nouvelles sorties. La fenêtre pop-up permet ensuite de choisir les nouvelles sorties uniquement, de régler la fréquence à laquelle Downtify vérifie, ou de ne plus suivre l’artiste. Vous retrouvez l’artiste dans Downtify, sous Surveillance."
+  },
+  "helpAlbumWhere": {
+    "message": "Sur la page d’un album"
+  },
+  "helpAlbumWhat": {
+    "message": "Downtify télécharge l’album, et la fenêtre pop-up montre où il en est. Les titres déjà présents dans votre bibliothèque sont ignorés. Vous retrouvez le téléchargement dans Downtify, sous File d’attente."
+  },
+  "helpTrackWhere": {
+    "message": "Sur la page d’un titre"
+  },
+  "helpTrackWhat": {
+    "message": "Downtify télécharge le titre, sauf s’il est déjà dans votre bibliothèque."
+  },
+  "helpPlaylistWhere": {
+    "message": "Sur la page d’une playlist"
+  },
+  "helpPlaylistWhat": {
+    "message": "La fenêtre pop-up demande : télécharger ses titres une seule fois, ou laisser Downtify surveiller la playlist et télécharger aussi ce qui y sera ajouté. Plus haut, sous « Ce que fait un clic », vous pouvez choisir l’un des deux une fois pour toutes."
+  },
+  "helpLinkWhere": {
+    "message": "Sur un lien, par un clic droit"
+  },
+  "helpLinkWhat": {
+    "message": "« Envoyer à Downtify » dans le menu fait la même chose pour un lien vers un artiste, un album, un titre ou une playlist de ces deux sites, sans l’ouvrir."
+  },
+  "helpOtherWhere": {
+    "message": "Sur toute autre page"
+  },
+  "helpOtherWhat": {
+    "message": "Il ne se passe rien et rien n’est envoyé : une recherche, un podcast ou n’importe quel autre site."
+  },
+  "helpPrivacy": {
+    "message": "Le bouton n’agit que lorsque vous cliquez dessus, et envoie l’adresse de l’artiste, de l’album, du titre ou de la playlist en question à votre serveur Downtify, et à personne d’autre. L’extension n’interroge votre serveur Downtify sur les pages de ces deux sites, à mesure que vous les ouvrez, que si vous activez plus haut la marque sur le bouton."
+  },
+  "addressLabel": {
+    "message": "Adresse de Downtify"
+  },
+  "addressHint": {
+    "message": "Utilisez l’adresse avec laquelle vous ouvrez Downtify dans ce navigateur. Le bouton s’appuie sur votre connexion à Downtify dans ce navigateur : il n’a donc ni mot de passe ni clé à lui."
+  },
+  "headersHeading": {
+    "message": "En-têtes de requête supplémentaires (facultatif)"
+  },
+  "headersHint": {
+    "message": "Envoyés avec chaque requête vers l’adresse ci-dessus, et nulle part ailleurs. Ils servent à un proxy devant Downtify qui demande sa propre connexion : dans Pangolin, créez un lien de partage (shareable link) pour Downtify et saisissez ici son jeton d’accès ; avec Cloudflare Access, un jeton de service (service token). Sinon, laissez vide."
+  },
+  "headerNamePlaceholder": {
+    "message": "Nom"
+  },
+  "headerNameLabel": {
+    "message": "Nom de l’en-tête"
+  },
+  "headerValuePlaceholder": {
+    "message": "Valeur"
+  },
+  "headerValueLabel": {
+    "message": "Valeur de l’en-tête"
+  },
+  "removeHeader": {
+    "message": "Supprimer"
+  },
+  "addHeader": {
+    "message": "Ajouter un en-tête"
+  },
+  "presetButton": {
+    "message": "Modèle : $1"
+  },
+  "showValues": {
+    "message": "Afficher les valeurs"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "saved": {
+    "message": "Enregistré"
+  },
+  "notAnAddress": {
+    "message": "Ce n’est pas une adresse web"
+  },
+  "permissionRefused": {
+    "message": "Sans cette autorisation, le bouton ne peut pas joindre Downtify"
+  },
+  "connectionHeading": {
+    "message": "Connexion"
+  },
+  "stateNotSetUp": {
+    "message": "Pas encore configuré"
+  },
+  "stateNeedsSave": {
+    "message": "Cliquez sur Enregistrer et autorisez l’accès à cette adresse."
+  },
+  "stateChecking": {
+    "message": "Vérification…"
+  },
+  "stateNoAnswer": {
+    "message": "Pas de réponse de $1. Le serveur est-il allumé ?"
+  },
+  "stateGate": {
+    "message": "Autre chose répond à $1 : un proxy qui demande d’abord sa propre connexion, ou une redirection (http au lieu de https ?). Connectez-vous au proxy dans ce navigateur, ou ajoutez son jeton d’accès ci-dessus sous forme d’en-têtes supplémentaires."
+  },
+  "stateNotDowntify": {
+    "message": "$1 répond, mais pas comme un serveur Downtify."
+  },
+  "stateSignedOut": {
+    "message": "Downtify répond, mais ce navigateur n’y est pas connecté. Ouvrez Downtify, connectez-vous, puis vérifiez de nouveau."
+  },
+  "stateReadyAs": {
+    "message": "Prêt, connecté en tant que $1."
+  },
+  "stateReady": {
+    "message": "Prêt."
+  },
+  "checkAgain": {
+    "message": "Vérifier de nouveau"
+  },
+  "behaviourHeading": {
+    "message": "Ce que fait un clic"
+  },
+  "appliesAtOnce": {
+    "message": "Ici, les modifications s’appliquent immédiatement."
+  },
+  "prefNewOnly": {
+    "message": "Suivre les artistes pour leurs nouvelles sorties uniquement"
+  },
+  "prefNewOnlyHint": {
+    "message": "Ignore ce que l’artiste a sorti jusqu’ici. Vous pouvez le modifier pour chaque artiste dans la fenêtre pop-up."
+  },
+  "prefInterval": {
+    "message": "Vérifier les artistes suivis et les playlists surveillées"
+  },
+  "prefPlaylist": {
+    "message": "Sur la page d’une playlist"
+  },
+  "prefPlaylistAsk": {
+    "message": "Demander à chaque fois"
+  },
+  "prefPlaylistDownload": {
+    "message": "Télécharger ses titres une seule fois"
+  },
+  "prefPlaylistWatch": {
+    "message": "La surveiller : télécharger maintenant, puis ce qui y sera ajouté"
+  },
+  "prefConfirm": {
+    "message": "Demander avant que le bouton n’agisse"
+  },
+  "prefConfirmHint": {
+    "message": "La fenêtre pop-up indique alors ce qu’elle s’apprête à faire et attend votre clic."
+  },
+  "prefState": {
+    "message": "Marquer le bouton sur les pages que Downtify a déjà"
+  },
+  "prefStateHint": {
+    "message": "Une coche sur le bouton pour un artiste que vous suivez, une playlist que vous surveillez, et un album ou un titre présent dans votre bibliothèque. Pour cela, l’extension interroge votre serveur Downtify sur chacune de ces pages de Spotify et de YouTube Music que vous ouvrez ; le navigateur vous demandera donc de l’autoriser à voir ces deux sites."
+  },
+  "prefStateRefused": {
+    "message": "Sans accès à ces deux sites, le bouton ne peut pas être marqué."
+  },
+  "shortcutHeading": {
+    "message": "Raccourci clavier"
+  },
+  "shortcutCurrent": {
+    "message": "$1 fait la même chose qu’un clic sur le bouton."
+  },
+  "shortcutNone": {
+    "message": "Aucun raccourci n’est défini pour le bouton."
+  },
+  "shortcutChange": {
+    "message": "Modifier le raccourci"
+  },
+  "shortcutWhere": {
+    "message": "Votre navigateur le conserve avec les raccourcis des autres extensions : cherchez-les sur sa page des extensions."
+  },
+  "appearanceHeading": {
+    "message": "Apparence"
+  },
+  "languageLabel": {
+    "message": "Langue"
+  },
+  "languageAuto": {
+    "message": "Langue du navigateur"
+  },
+  "themeLabel": {
+    "message": "Thème"
+  },
+  "themeAuto": {
+    "message": "Selon le navigateur ou le système"
+  },
+  "themeLight": {
+    "message": "Clair"
+  },
+  "themeDark": {
+    "message": "Sombre"
+  },
+  "aboutLine": {
+    "message": "Downtify Link $1, un compagnon de Downtify, le téléchargeur de musique auto-hébergé."
+  },
+  "aboutLink": {
+    "message": "Downtify sur GitHub"
+  }
+}

@@ -105,6 +105,7 @@ export default {
       'features/navidrome-ratings.md': 'Deezer 별점',
       'features/aurral.md': 'Aurral',
       'features/spotify-companion.md': 'Spotify 동반 확장',
+      'features/downtify-link.md': 'Downtify Link',
       'features/deemix.md': 'Deemix',
       'features/soundcloud.md': 'SoundCloud',
       'features/library-catalog.md': '라이브러리 카탈로그',

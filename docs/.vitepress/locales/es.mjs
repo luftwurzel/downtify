@@ -106,6 +106,7 @@ export default {
       'features/navidrome-ratings.md': 'Valoraciones de Deezer',
       'features/aurral.md': 'Aurral',
       'features/spotify-companion.md': 'Compañero de Spotify',
+      'features/downtify-link.md': 'Downtify Link',
       'features/deemix.md': 'Deemix',
       'features/soundcloud.md': 'SoundCloud',
       'features/library-catalog.md': 'Catálogo de la biblioteca',
